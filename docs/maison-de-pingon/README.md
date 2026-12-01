@@ -1,19 +1,23 @@
-# Maison de Pingon — site dossier (GitHub Pages)
+# Maison de Pingon — monographie familiale (GitHub Pages)
 
-Site statique privé du dossier ANF.
+Site statique : arbre interactif, récit, preuves, dossier ANF.
 
-## Activer Pages (privé)
+## Pages
 
-1. Repo **privé** `Archopoia/ai-assistant` (ou fork privé).
-2. Settings → Pages → Source: **Deploy from a branch**.
-3. Branch: `main` (après merge) ou cette branche ; folder: `/docs`.
-4. URL locale au site: `/maison-de-pingon/` (ex. `https://<org>.github.io/ai-assistant/maison-de-pingon/`).
+| Page | Rôle |
+|------|------|
+| `index.html` | Accueil + dossier ANF rendu |
+| `arbre.html` | Arbre familial (recherche, filtres, fiche) |
+| `monographie.html` | Récit / chronologie |
+| `preuves.html` | Captures 1789 & 1906 |
+| `data/family.json` | Données de l’arbre |
 
-Sur dépôt privé, Pages n’est visible qu’aux collaborateurs (GitHub Pro / Team selon le compte).
+## Live
 
-## Contenu
+- https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/
+- Arbre : `…/arbre.html`
 
-- `index.html` — dossier rendu
-- `preuves.html` — captures mariage 1789 + requête 1906
-- `pieces/` — images
-- `Dossier-ANF-Pingon.md` — source markdown
+## UX / design
+
+- Patterns type Geneanet / webtrees / [js_family_tree](https://github.com/BenPortner/js_family_tree)
+- Skills.sh : [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design), [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines)
