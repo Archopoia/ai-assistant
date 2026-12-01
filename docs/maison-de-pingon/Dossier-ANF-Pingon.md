@@ -42,13 +42,15 @@ Donc : **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés noble
 
 ## La lignée d’Aranc (vivante)
 
-Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues, Transcâble, Mécalac), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy). Ces dates viennent du croisement de l’arbre Geneanet de `lucile1950`, des notices nécrologiques (Figaro / DansNosCœurs) et, pour les fils, de la biographie de Jean et des registres d’entreprises.
+Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues, Transcâble, Mécalac), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
 
-La même arbre Geneanet remonte Pierre-Joseph jusqu’à Aranc : Joseph Pingon, marié en 1725 à Thérèse Mollie ; Claude François (1729–1799), cultivateur ; Augustin (1761–1844), cultivateur, marié en 1789 à Agathe Pingon ; Jean Marie ; Jean-Louis, né en 1825, marié à Claudine Henriette Brunet ; Jean Aimé Élysée (1854–1893) ; Clément ; Pierre-Joseph. Jean Julien, le prêtre de 1906, est le frère de Jean Aimé Élysée — donc le grand-oncle de Pierre-Joseph. La notice Noticia, qui distingue la maison anoblie en 1522 de ce qu’elle appelle une « famille homonyme non noble », place précisément Jean-Louis et Jean-Julien dans cette seconde catégorie.
+La chaîne Geneanet (faust3 / lucile1950) remonte à Aranc : **Joseph Pingon, marchand**, × Thérèse Mollie → Claude François × Suzanne Geneviève Cattin (**mariage à Jujurieux le 28 VIII 1758**, faust3) → Augustin (°4 VII 1761) × Agathe (22 VI 1789) → Jean Marie → Jean-Louis (1825–1905) × Claudine Henriette Brunet → Jean Aimé Élysée (1854–1893) et **Jean Julien** (°19 XI 1860) → Clément → Pierre-Joseph.
 
-Hors le BMS de 1789 collationné plus bas, les actes et les arbres du XIXe disent surtout **Pingon**, sans particule. Les métiers non plus ne parlent pas de seigneurie. En même temps, le village est celui dont les titres Prangin revendiquent l’origine, et la chapelle d’Aranc figure dans les papiers seigneuriaux. Homonymie, cousins éloignés, ou greffe tardive : les trois restent ouverts tant que la chaîne agnatique n’est pas prouvée.
+**Noticia** (fiche importée, non vérifiée) dit à la fois « Anobli en 1522. Maintenue noble en 1669 en Bresse. Preuves pour Malte en 1737 » **et** que la famille « n’appartient ni à la noblesse française ni à une noblesse étrangère », puis isole une « **Famille homonyme non noble** : Jean-Marie d’où Jean-Louis (1825-1905) … Jean-Aimé-Elysée (1854) et Jean-Julien (1860) ». C’est exactement la lignée vivante.
 
-Un personnage local change un peu le décor. Alexis Pingon, né en 1702 à Aranc, demi-frère de Joseph selon Geneanet, est vice-châtelain du marquisat de Rougemont et marchand. Thierry Faure David-Nillet, qui publie ses dépouillements sur la page associée aux Archives de l’Ain, rapporte qu’Alexis se noie dans l’Ain en 1764 et qu’**Augustin Pingon, chanoine de Lagnieu**, son neveu, accompagne le convoi avec Paul, fils du défunt. Le chanoine n’est donc pas un nom tombé du ciel savoyard : il appartient au même monde arancien. Qu’il soit frère de Claude François — comme le dira Jean Julien en 1906 — ou seulement cousin, c’est une autre question ; l’acte de décès à Lagnieu seul la tranche.
+Côté collatéraux : **Alexis** (°17 VII 1702), fils de Claude × Anne Jasseron (mariés 6 II 1691), petit-fils d’**Étienne** × Naillod — ligne faust3 **sans raccord** montré à Joseph. Le « demi-frère » Joseph/Alexis (lucile1950) n’est pas confirmé sur faust3. Alexis est vice-châtelain de Rougemont, marchand, noyé 1764 ; son neveu le **chanoine** Augustin accompagne le convoi (TFDN).
+
+La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard 1748–1819.
 
 ---
 
