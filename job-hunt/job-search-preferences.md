@@ -28,8 +28,9 @@
 - Draft **one** tailored cold email per target + lettre de motivation PDF when the office asks for PDFs
 - Tone: Swiss manners - short, formal (`Madame, Monsieur` / named), no chatty openers, no apology
 - Language of email = office language (FR or EN; never DE)
-- **Gmail drafts first** - human sends (do not send unless explicitly asked)
+- **Gmail drafts first** - send only when explicitly asked (batch send approved 2026-12-01 for CH patrimoine round)
 - Attach / link CV URL once published; PDFs in `job-hunt/outreach/`
+- Spoken short FR (`Bien à vous`), not stiff cover-letter boilerplate; still Swiss manners
 
 ## Channels
 - Office websites / carrière pages
