@@ -12,7 +12,11 @@
       "Ain Bugey Histoire — chapelle Saint-Michel (visite 1655)",
       "Geneawiki Aranc — maires Marius & Édouard Pingon",
       "Guichenon H 97 / Foras / Mareschal–Muratore",
-      "Noticia — distinction maison 1522 / « homonyme non noble »"
+      "Noticia — distinction maison 1522 / « homonyme non noble »",
+      "Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin Jujurieux 1758; Joseph marchand)",
+      "Noticia fiche Pingon (de) — anobli 1522 / maintenue 1669 / Malte 1737 ; fiche non vérifiée ; famille homonyme non noble",
+      "Foras via WP Armorial Savoie — Pingon-Cusy éteinte 1819",
+      "Inventaire Cusy IA74002481 — achat 10 III 1560, fief 12 III 1563"
     ]
   },
   "branches": [
@@ -54,11 +58,20 @@
       "branch": "aranc-medieval",
       "occupation": "Damoiseau",
       "summary": "Père de François. Cité dans le testament de 1424 (AD Rhône 1E2328). Qualité noble / damoiseau au lieu d’Aranc.",
-      "tags": ["1424", "souche Aranc", "1E2328"],
+      "tags": [
+        "1424",
+        "souche Aranc",
+        "1E2328"
+      ],
       "parents": [],
       "spouses": [],
-      "children": ["francois-1424", "jean-frere-francois"],
-      "sources": ["AD Rhône 1E2328"]
+      "children": [
+        "francois-1424",
+        "jean-frere-francois"
+      ],
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "francois-1424",
@@ -72,11 +85,20 @@
       "branch": "aranc-medieval",
       "occupation": "Noble d’Aranc",
       "summary": "Testament 1424 : legs à noble Pierre (secrétaire ducal, neveu) et à Jean (frère) ; héritier universel Antoine (fils). Reconnaissances de terres à Aranc.",
-      "tags": ["testament 1424", "noble"],
-      "parents": ["pierre-damoiseau"],
+      "tags": [
+        "testament 1424",
+        "noble"
+      ],
+      "parents": [
+        "pierre-damoiseau"
+      ],
       "spouses": [],
-      "children": ["antoine-fils-francois"],
-      "sources": ["AD Rhône 1E2328"]
+      "children": [
+        "antoine-fils-francois"
+      ],
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "jean-frere-francois",
@@ -90,11 +112,17 @@
       "branch": "aranc-medieval",
       "occupation": "",
       "summary": "Frère de François, cité au testament de 1424.",
-      "tags": ["1424"],
-      "parents": ["pierre-damoiseau"],
+      "tags": [
+        "1424"
+      ],
+      "parents": [
+        "pierre-damoiseau"
+      ],
       "spouses": [],
       "children": [],
-      "sources": ["AD Rhône 1E2328"]
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "pierre-secretaire",
@@ -108,11 +136,16 @@
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie",
       "summary": "Neveu de François (1424). Pont social vers le service ducal — lignée qui mène, selon l’inventaire, à Prangin / Cusy.",
-      "tags": ["secrétaire ducal", "pont Savoie"],
+      "tags": [
+        "secrétaire ducal",
+        "pont Savoie"
+      ],
       "parents": [],
       "spouses": [],
       "children": [],
-      "sources": ["AD Rhône 1E2328"]
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "antoine-fils-francois",
@@ -126,11 +159,17 @@
       "branch": "aranc-medieval",
       "occupation": "",
       "summary": "Fils et héritier universel de François (testament 1424).",
-      "tags": ["1424"],
-      "parents": ["francois-1424"],
+      "tags": [
+        "1424"
+      ],
+      "parents": [
+        "francois-1424"
+      ],
       "spouses": [],
       "children": [],
-      "sources": ["AD Rhône 1E2328"]
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "claude-benoit-pere",
@@ -144,11 +183,17 @@
       "branch": "aranc-medieval",
       "occupation": "Noble",
       "summary": "Père de Benoît. Cité comme « feu noble Claude de Pingon » dans une vente de curtil à Aranc (1E2328).",
-      "tags": ["noble"],
+      "tags": [
+        "noble"
+      ],
       "parents": [],
       "spouses": [],
-      "children": ["benoit-aranc"],
-      "sources": ["AD Rhône 1E2328"]
+      "children": [
+        "benoit-aranc"
+      ],
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "benoit-aranc",
@@ -162,11 +207,17 @@
       "branch": "aranc-medieval",
       "occupation": "Noble",
       "summary": "Achète à Benoît Blanc dit Barbier un curtil à Aranc, le pré de Salagnye et une demi-sétive à la Baratonière (87 l.t.).",
-      "tags": ["foncier Aranc"],
-      "parents": ["claude-benoit-pere"],
+      "tags": [
+        "foncier Aranc"
+      ],
+      "parents": [
+        "claude-benoit-pere"
+      ],
       "spouses": [],
       "children": [],
-      "sources": ["AD Rhône 1E2328"]
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "antoine-vicaire-1736",
@@ -179,11 +230,16 @@
       "branch": "collateral",
       "occupation": "Vicaire de Corlier (Dombes)",
       "summary": "Présent aux obsèques de Véronique de Grenaud (dame Rougemont) à Aranc, 6 IV 1736 — acte cité par Ain Bugey Histoire. Notabilité clericale locale.",
-      "tags": ["1736", "clergé"],
+      "tags": [
+        "1736",
+        "clergé"
+      ],
       "parents": [],
       "spouses": [],
       "children": [],
-      "sources": ["Ain Bugey Histoire / ADA BMS"]
+      "sources": [
+        "Ain Bugey Histoire / ADA BMS"
+      ]
     },
     {
       "id": "marius-maire",
@@ -196,11 +252,16 @@
       "branch": "aranc",
       "occupation": "Maire d’Aranc (1950–1953)",
       "summary": "Maire d’Aranc 1950–1953 (Geneawiki). Place le patronyme dans la notabilité municipale du XXe — sans preuve nobiliaire.",
-      "tags": ["maire", "XXe"],
+      "tags": [
+        "maire",
+        "XXe"
+      ],
       "parents": [],
       "spouses": [],
       "children": [],
-      "sources": ["Geneawiki 01012 Aranc"]
+      "sources": [
+        "Geneawiki 01012 Aranc"
+      ]
     },
     {
       "id": "edouard-maire",
@@ -213,11 +274,16 @@
       "branch": "aranc",
       "occupation": "Maire d’Aranc (1953–1965)",
       "summary": "Maire d’Aranc 1953–1965 (Geneawiki). Suite locale du nom ; rattachement exact à Pierre-Joseph à préciser.",
-      "tags": ["maire", "XXe"],
+      "tags": [
+        "maire",
+        "XXe"
+      ],
       "parents": [],
       "spouses": [],
       "children": [],
-      "sources": ["Geneawiki 01012 Aranc"]
+      "sources": [
+        "Geneawiki 01012 Aranc"
+      ]
     },
     {
       "id": "hiacynthe-sallenoves",
@@ -231,11 +297,18 @@
       "branch": "savoy",
       "occupation": "Chevalier, comte de Sallenôves",
       "summary": "Père d’Aimé-Vincent-Gaspard (contrat 1773). Marié à Louise-Catherine de Malyvert.",
-      "tags": ["Sallenôves", "1773"],
+      "tags": [
+        "Sallenôves",
+        "1773"
+      ],
       "parents": [],
       "spouses": [],
-      "children": ["aime-vincent"],
-      "sources": ["AD Rhône 1E2328"]
+      "children": [
+        "aime-vincent"
+      ],
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
     },
     {
       "id": "gaspard-chanoine-lyon",
@@ -249,27 +322,47 @@
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; chamarier (1779) ; vicaire général de Vienne",
       "summary": "Cœur du fonds 1E Rhône. Arrêté puis réfugié en Savoie en décembre 1790. Fin documentaire Ancien Régime de la maison titrée.",
-      "tags": ["1790", "Lyon"],
+      "tags": [
+        "1790",
+        "Lyon"
+      ],
       "parents": [],
       "spouses": [],
       "children": [],
-      "sources": ["AD Rhône inventaire Pingon de Prangin"]
+      "sources": [
+        "AD Rhône inventaire Pingon de Prangin"
+      ]
     },
     {
       "id": "alexis-1702",
       "given": "Alexis",
       "family": "Pingon",
-      "birth": "1702",
+      "birth": "1702-07-17",
       "death": "1764",
       "place": "Aranc",
       "sex": "M",
       "branch": "collateral",
       "occupation": "Vice-châtelain du marquisat de Rougemont ; marchand",
-      "summary": "Noyé dans l’Ain en 1764. Son neveu Augustin, chanoine de Lagnieu, accompagne le convoi avec Paul, fils du défunt.",
-      "tags": ["vice-châtelain", "Rougemont"],
-      "parents": [],
-      "spouses": [],
-      "children": ["paul-alexis"]
+      "summary": "Né 17 VII 1702 à Aranc (faust3). Fils de Claude Pingon × Anne Jasseron. Vice-châtelain du marquisat de Rougemont ; marchand ; noyé 1764 (TFDN). Neveu chanoine Augustin au convoi. Lignée Étienne → Claude — distincte de Joseph × Mollie sur faust3.",
+      "tags": [
+        "vice-châtelain",
+        "Rougemont"
+      ],
+      "parents": [
+        "claude-alexis-pere",
+        "anne-jasseron"
+      ],
+      "spouses": [
+        "louise-bied"
+      ],
+      "children": [
+        "paul-alexis",
+        "claude-fils-alexis"
+      ],
+      "sources": [
+        "Geneanet faust3",
+        "TFDN"
+      ]
     },
     {
       "id": "paul-alexis",
@@ -283,7 +376,9 @@
       "occupation": "",
       "summary": "Fils d’Alexis ; présent au convoi funèbre de 1764.",
       "tags": [],
-      "parents": ["alexis-1702"],
+      "parents": [
+        "alexis-1702"
+      ],
       "spouses": [],
       "children": []
     },
@@ -296,12 +391,24 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Cultivateur (tradition locale)",
-      "summary": "Souche documentée de la lignée vivante. Marié en 1725 à Thérèse Mollie. Demi-frère d’Alexis selon Geneanet.",
-      "tags": ["souche Aranc", "1725"],
+      "occupation": "Marchand (Geneanet faust3)",
+      "summary": "Souche documentée de la lignée vivante. Marié à Thérèse Mollie ; père de Claude François. Faust3 : marchand (pas cultivateur). Parents non renseignés sur faust3 — le lien « demi-frère d’Alexis » (lucile1950) n’est pas confirmé ici.",
+      "tags": [
+        "faust3",
+        "1725",
+        "marchand",
+        "souche Aranc"
+      ],
       "parents": [],
-      "spouses": ["therese-mollie"],
-      "children": ["claude-francois"]
+      "spouses": [
+        "therese-mollie"
+      ],
+      "children": [
+        "claude-francois"
+      ],
+      "sources": [
+        "Geneanet faust3"
+      ]
     },
     {
       "id": "therese-mollie",
@@ -316,8 +423,12 @@
       "summary": "Épouse de Joseph Pingon (mariage 1725).",
       "tags": [],
       "parents": [],
-      "spouses": ["joseph-mollie"],
-      "children": ["claude-francois"]
+      "spouses": [
+        "joseph-mollie"
+      ],
+      "children": [
+        "claude-francois"
+      ]
     },
     {
       "id": "claude-francois",
@@ -330,12 +441,29 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Cultivateur",
-      "summary": "Père d’Augustin. Dans l’acte de mariage de 1789 : « Sr Claude François de pingon ». Signe « De Pingon père ».",
-      "tags": ["de pingon 1789", "père 1789"],
-      "parents": ["joseph-mollie", "therese-mollie"],
-      "spouses": ["suzanne-cattin"],
-      "children": ["augustin-1761", "joseph-marie-1787"],
-      "sources": ["Mariage Aranc 22 VI 1789"]
+      "summary": "Marié le 28 août 1758 à Jujurieux avec Suzanne Geneviève Cattin (faust3). Père d’Augustin. Dans l’acte 1789 : « Sr Claude François de pingon ». Signe « De Pingon père ». Cultivateur dans la tradition ; à croiser avec BMS.",
+      "tags": [
+        "de pingon 1789",
+        "père 1789"
+      ],
+      "parents": [
+        "joseph-mollie",
+        "therese-mollie"
+      ],
+      "spouses": [
+        "suzanne-cattin"
+      ],
+      "children": [
+        "augustin-1761",
+        "joseph-marie-1787",
+        "jean-baptiste-cf",
+        "mamert-cf",
+        "marie-marguerite-cf"
+      ],
+      "sources": [
+        "Mariage Aranc 22 VI 1789",
+        "Geneanet faust3"
+      ]
     },
     {
       "id": "suzanne-cattin",
@@ -348,10 +476,17 @@
       "branch": "aranc",
       "occupation": "",
       "summary": "Mère d’Augustin. Stylée « damoiselle » dans l’acte de 1789.",
-      "tags": ["damoiselle"],
+      "tags": [
+        "damoiselle"
+      ],
       "parents": [],
-      "spouses": ["claude-francois"],
-      "children": ["augustin-1761", "joseph-marie-1787"]
+      "spouses": [
+        "claude-francois"
+      ],
+      "children": [
+        "augustin-1761",
+        "joseph-marie-1787"
+      ]
     },
     {
       "id": "augustin-1761",
@@ -365,11 +500,27 @@
       "branch": "aranc",
       "occupation": "Cultivateur",
       "summary": "Marié le 22 juin 1789 à Agathe Pingon. Corps de l’acte : « Sr Augustin de pingon ». Signature : « Augustin pingon » (sans de). Ancêtre sûr de la branche vivante.",
-      "tags": ["mariage 1789", "clé ANF"],
-      "parents": ["claude-francois", "suzanne-cattin"],
-      "spouses": ["agathe-pingon"],
-      "children": ["jean-marie"],
-      "sources": ["LOT2520 vue 108", "Requête 1906"]
+      "tags": [
+        "mariage 1789",
+        "clé ANF"
+      ],
+      "parents": [
+        "claude-francois",
+        "suzanne-cattin"
+      ],
+      "spouses": [
+        "agathe-pingon"
+      ],
+      "children": [
+        "jean-marie",
+        "mamert-aug",
+        "jean-claude-aug"
+      ],
+      "sources": [
+        "LOT2520 vue 108",
+        "Requête 1906",
+        "Geneanet faust3"
+      ]
     },
     {
       "id": "agathe-pingon",
@@ -382,12 +533,27 @@
       "sex": "F",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Épouse d’Augustin (22 VI 1789). « demoiselle Agathe de pingon », mineure, fille de feu [Pierre] Claude… Dispense 3e degré de consanguinité (lettres patentes 17 VI 1789). Signe « agathe pingon ».",
-      "tags": ["consanguinité 3e", "1789"],
-      "parents": ["claude-agathe-pere"],
-      "spouses": ["augustin-1761"],
-      "children": ["jean-marie"],
-      "sources": ["LOT2520 vue 108"]
+      "summary": "Épouse d’Augustin (22 VI 1789). Faust3 : fille de Claude Pingon (fils d’Alexis °1702) × Barbe Besson. Petite-fille du vice-châtelain Alexis — d’où la dispense de consanguinité au 3e degré avec Augustin (lignée Joseph). Corps de l’acte : demoiselle Agathe de pingon ; signature sans de.",
+      "tags": [
+        "petite-fille Alexis",
+        "1789",
+        "3e degré",
+        "consanguinité 3e"
+      ],
+      "parents": [
+        "claude-fils-alexis",
+        "barbe-besson"
+      ],
+      "spouses": [
+        "augustin-1761"
+      ],
+      "children": [
+        "jean-marie"
+      ],
+      "sources": [
+        "Geneanet faust3",
+        "LOT2520 vue 108"
+      ]
     },
     {
       "id": "claude-agathe-pere",
@@ -399,11 +565,16 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Père d’Agathe, déjà décédé en 1789. Lecture du prénom incertaine sur l’acte (Claude / Pierre Claude). La requête de 1906 dit Claude × Barbe Besson.",
-      "tags": ["lecture incertaine"],
+      "summary": "Identité incertaine sur le BMS 1789 (Claude / Pierre Claude). Faust3 pointe plutôt Claude fils d’Alexis comme père d’Agathe — à colliger sur l’acte.",
+      "tags": [
+        "supersédé faust3",
+        "lecture incertaine"
+      ],
       "parents": [],
       "spouses": [],
-      "children": ["agathe-pingon"]
+      "children": [
+        "agathe-pingon"
+      ]
     },
     {
       "id": "joseph-marie-1787",
@@ -417,8 +588,13 @@
       "branch": "aranc",
       "occupation": "",
       "summary": "Frère d’Augustin selon la requête de 1906, qui affirme qu’il fut inscrit sous « de Pingon ». À vérifier sur les registres.",
-      "tags": ["piste 1906"],
-      "parents": ["claude-francois", "suzanne-cattin"],
+      "tags": [
+        "piste 1906"
+      ],
+      "parents": [
+        "claude-francois",
+        "suzanne-cattin"
+      ],
       "spouses": [],
       "children": []
     },
@@ -434,7 +610,11 @@
       "branch": "collateral",
       "occupation": "Chanoine de Lagnieu",
       "summary": "Présenté en 1906 comme frère de Claude François. Faure David-Nillet le place neveu d’Alexis (1764). Extrait mortuaire « messire Augustin de Pingon » dans AD Rhône 1E2328 — même carton que les titres Prangin. À démêler d’Augustin cultivateur (†1844).",
-      "tags": ["chanoine", "ne pas confondre", "1E2328"],
+      "tags": [
+        "chanoine",
+        "ne pas confondre",
+        "1E2328"
+      ],
       "parents": [],
       "spouses": [],
       "children": []
@@ -451,9 +631,16 @@
       "occupation": "",
       "summary": "Fils d’Augustin et Agathe. Marié à Rosalie Bulliod. Père de Jean-Louis.",
       "tags": [],
-      "parents": ["augustin-1761", "agathe-pingon"],
-      "spouses": ["rosalie-bulliod"],
-      "children": ["jean-louis"]
+      "parents": [
+        "augustin-1761",
+        "agathe-pingon"
+      ],
+      "spouses": [
+        "rosalie-bulliod"
+      ],
+      "children": [
+        "jean-louis"
+      ]
     },
     {
       "id": "rosalie-bulliod",
@@ -468,24 +655,38 @@
       "summary": "Épouse de Jean Marie Pingon.",
       "tags": [],
       "parents": [],
-      "spouses": ["jean-marie"],
-      "children": ["jean-louis"]
+      "spouses": [
+        "jean-marie"
+      ],
+      "children": [
+        "jean-louis"
+      ]
     },
     {
       "id": "jean-louis",
       "given": "Jean-Louis",
       "family": "Pingon",
       "birth": "1825-01-25",
-      "death": "",
+      "death": "1905",
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Marié à Claudine Henriette Brunet. Père de Jean Aimé Élysée et de l’abbé Jean Julien. Noticia le range dans la famille « homonyme non noble ».",
-      "tags": ["Noticia"],
-      "parents": ["jean-marie", "rosalie-bulliod"],
-      "spouses": ["henriette-brunet"],
-      "children": ["jean-aime", "jean-julien"]
+      "summary": "Marié à Claudine Henriette Brunet. Père de Jean Aimé Élysée et de l’abbé Jean Julien. Noticia (1825–1905) le range dans la « famille homonyme non noble ».",
+      "tags": [
+        "Noticia"
+      ],
+      "parents": [
+        "jean-marie",
+        "rosalie-bulliod"
+      ],
+      "spouses": [
+        "henriette-brunet"
+      ],
+      "children": [
+        "jean-aime",
+        "jean-julien"
+      ]
     },
     {
       "id": "henriette-brunet",
@@ -500,8 +701,13 @@
       "summary": "Épouse de Jean-Louis Pingon.",
       "tags": [],
       "parents": [],
-      "spouses": ["jean-louis"],
-      "children": ["jean-aime", "jean-julien"]
+      "spouses": [
+        "jean-louis"
+      ],
+      "children": [
+        "jean-aime",
+        "jean-julien"
+      ]
     },
     {
       "id": "jean-aime",
@@ -515,27 +721,40 @@
       "occupation": "",
       "summary": "Frère de l’abbé Jean Julien. Père de Clément, grand-père de Pierre-Joseph.",
       "tags": [],
-      "parents": ["jean-louis", "henriette-brunet"],
+      "parents": [
+        "jean-louis",
+        "henriette-brunet"
+      ],
       "spouses": [],
-      "children": ["clement"]
+      "children": [
+        "clement"
+      ]
     },
     {
       "id": "jean-julien",
       "given": "Jean Julien",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1860",
+      "birth": "1860-11-19",
       "death": "1945",
       "place": "Bény (curé)",
       "sex": "M",
       "branch": "aranc",
       "occupation": "Prêtre — desservant de Vescours, puis curé de Bény (1916–1945)",
       "summary": "Obtient à Belley le 9 mai 1906 la rectification de son acte de naissance en « Jean Julien de Pingon ». Grand-oncle de Pierre-Joseph. Meurt DE PINGON (tombe / Geneawiki).",
-      "tags": ["1906", "particule civile"],
-      "parents": ["jean-louis", "henriette-brunet"],
+      "tags": [
+        "1906",
+        "particule civile"
+      ],
+      "parents": [
+        "jean-louis",
+        "henriette-brunet"
+      ],
       "spouses": [],
       "children": [],
-      "sources": ["Requête Belley 1906"]
+      "sources": [
+        "Requête Belley 1906"
+      ]
     },
     {
       "id": "clement",
@@ -549,9 +768,13 @@
       "occupation": "",
       "summary": "Père de Pierre-Joseph.",
       "tags": [],
-      "parents": ["jean-aime"],
+      "parents": [
+        "jean-aime"
+      ],
       "spouses": [],
-      "children": ["pierre-joseph"]
+      "children": [
+        "pierre-joseph"
+      ]
     },
     {
       "id": "pierre-joseph",
@@ -565,10 +788,18 @@
       "branch": "aranc",
       "occupation": "Ingénieur, industriel (grues, Transcâble, Mécalac)",
       "summary": "Père de Claude, Pierre et Jean. Usage mondain du « de » au XXe siècle.",
-      "tags": ["vivante"],
-      "parents": ["clement"],
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "clement"
+      ],
       "spouses": [],
-      "children": ["claude-pj", "pierre-1952", "jean-1952"]
+      "children": [
+        "claude-pj",
+        "pierre-1952",
+        "jean-1952"
+      ]
     },
     {
       "id": "claude-pj",
@@ -582,8 +813,12 @@
       "branch": "aranc",
       "occupation": "",
       "summary": "Fils de Pierre-Joseph.",
-      "tags": ["vivante"],
-      "parents": ["pierre-joseph"],
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "pierre-joseph"
+      ],
       "spouses": [],
       "children": []
     },
@@ -599,8 +834,12 @@
       "branch": "aranc",
       "occupation": "",
       "summary": "Fils de Pierre-Joseph. Porteur vivant du nom « de Pingon ».",
-      "tags": ["vivante"],
-      "parents": ["pierre-joseph"],
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "pierre-joseph"
+      ],
       "spouses": [],
       "children": []
     },
@@ -616,8 +855,12 @@
       "branch": "aranc",
       "occupation": "",
       "summary": "Fils de Pierre-Joseph. Porteur vivant du nom « de Pingon ».",
-      "tags": ["vivante"],
-      "parents": ["pierre-joseph"],
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "pierre-joseph"
+      ],
       "spouses": [],
       "children": []
     },
@@ -633,10 +876,16 @@
       "branch": "savoy",
       "occupation": "Secrétaire ducal, bourgeois de Chambéry",
       "summary": "Père d’Emmanuel-Philibert. Marié en secondes noces à Françoise de Chabeu.",
-      "tags": ["historique"],
+      "tags": [
+        "historique"
+      ],
       "parents": [],
-      "spouses": ["francoise-chabeu"],
-      "children": ["emmanuel-philibert"]
+      "spouses": [
+        "francoise-chabeu"
+      ],
+      "children": [
+        "emmanuel-philibert"
+      ]
     },
     {
       "id": "francoise-chabeu",
@@ -651,8 +900,12 @@
       "summary": "Seconde épouse de Louis II ; mère de Filiberto.",
       "tags": [],
       "parents": [],
-      "spouses": ["louis-ii"],
-      "children": ["emmanuel-philibert"]
+      "spouses": [
+        "louis-ii"
+      ],
+      "children": [
+        "emmanuel-philibert"
+      ]
     },
     {
       "id": "emmanuel-philibert",
@@ -666,10 +919,18 @@
       "branch": "savoy",
       "occupation": "Conseiller d’État, vice-chancelier de Savoie, baron de Cusy",
       "summary": "« Monsù Pingon ». Figure centrale. Invente une origine aixoise (critique Mareschal/Muratore). Preuves de Malte 1548–1549 pour la branche : château de Pingon à La Motte.",
-      "tags": ["Cusy", "Malte"],
-      "parents": ["louis-ii", "francoise-chabeu"],
+      "tags": [
+        "Cusy",
+        "Malte"
+      ],
+      "parents": [
+        "louis-ii",
+        "francoise-chabeu"
+      ],
       "spouses": [],
-      "children": ["berard"]
+      "children": [
+        "berard"
+      ]
     },
     {
       "id": "berard",
@@ -683,10 +944,16 @@
       "branch": "savoy",
       "occupation": "Baron de Cusy",
       "summary": "Tombeau à la Quaille. Suite des barons de Cusy.",
-      "tags": ["Cusy"],
-      "parents": ["emmanuel-philibert"],
+      "tags": [
+        "Cusy"
+      ],
+      "parents": [
+        "emmanuel-philibert"
+      ],
       "spouses": [],
-      "children": ["ayme"]
+      "children": [
+        "ayme"
+      ]
     },
     {
       "id": "ayme",
@@ -700,8 +967,12 @@
       "branch": "savoy",
       "occupation": "Baron de Cusy",
       "summary": "Inhumé à Cusy, chapelle Saint-Georges. Marié à Suzanne de Montmayeur.",
-      "tags": ["Cusy"],
-      "parents": ["berard"],
+      "tags": [
+        "Cusy"
+      ],
+      "parents": [
+        "berard"
+      ],
       "spouses": [],
       "children": []
     },
@@ -710,18 +981,318 @@
       "given": "Aimé-Vincent-Gaspard",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
-      "death": "",
+      "birth": "1748",
+      "death": "1819",
       "place": "Prangin / Sallenôves",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Prangin",
-      "summary": "Marié en 1773 à Marie-Catherine de Bernard de Montessus. Fils d’Hiacynthe et Louise-Catherine de Malyvert. Chevalier SS. Maurice et Lazare. Inventaire AD Rhône : maison « originaire d’Aranc ».",
-      "tags": ["Prangin", "1773"],
-      "parents": ["hiacynthe-sallenoves"],
+      "summary": "Marié en 1773 à Marie-Catherine de Bernard de Montessus. Fils d’Hiacynthe. Selon Foras (WP Armorial), branche Pingon-Cusy éteinte en 1819 — Aimé-Vincent-Gaspard (1748–1819) cité comme dernier mâle de cette branche (à confirmer sur acte).",
+      "tags": [
+        "1773",
+        "Prangin",
+        "Foras",
+        "extinction 1819"
+      ],
+      "parents": [
+        "hiacynthe-sallenoves"
+      ],
       "spouses": [],
       "children": [],
-      "sources": ["AD Rhône 1E2328"]
+      "sources": [
+        "AD Rhône 1E2328"
+      ]
+    },
+    {
+      "id": "etienne-pingon",
+      "given": "Étienne",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Marié à Jeanne Antoinette Naillod (†1706). Père de Claude (mariage 1691). Souche Geneanet faust3 de la ligne Alexis — plus ancienne que Joseph sur cet arbre, sans parents connus.",
+      "tags": [
+        "faust3",
+        "pré-1700"
+      ],
+      "parents": [],
+      "spouses": [
+        "jeanne-naillod"
+      ],
+      "children": [
+        "claude-alexis-pere"
+      ],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "jeanne-naillod",
+      "given": "Jeanne Antoinette",
+      "family": "Naillod",
+      "birth": "",
+      "death": "1706",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse d’Étienne Pingon ; †1706 (faust3).",
+      "tags": [],
+      "parents": [],
+      "spouses": [
+        "etienne-pingon"
+      ],
+      "children": [
+        "claude-alexis-pere"
+      ],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "claude-alexis-pere",
+      "given": "Claude",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Marié le 6 février 1691 à Aranc avec Anne Jasseron. Père d’Alexis (1702) et Marie. Fils d’Étienne × Naillod.",
+      "tags": [
+        "1691"
+      ],
+      "parents": [
+        "etienne-pingon",
+        "jeanne-naillod"
+      ],
+      "spouses": [
+        "anne-jasseron"
+      ],
+      "children": [
+        "alexis-1702"
+      ],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "anne-jasseron",
+      "given": "Anne",
+      "family": "Jasseron",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse de Claude Pingon (6 II 1691). Mère d’Alexis.",
+      "tags": [],
+      "parents": [],
+      "spouses": [
+        "claude-alexis-pere"
+      ],
+      "children": [
+        "alexis-1702"
+      ],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "louise-bied",
+      "given": "Louise",
+      "family": "Bied Chartron",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse d’Alexis Pingon (faust3).",
+      "tags": [],
+      "parents": [],
+      "spouses": [
+        "alexis-1702"
+      ],
+      "children": [
+        "paul-alexis"
+      ],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "claude-fils-alexis",
+      "given": "Claude",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Fils d’Alexis × Louise Bied Chartron. Père d’Agathe (épouse 1789) selon faust3 — pont matrimonial entre ligne Alexis et ligne Joseph/Augustin.",
+      "tags": [],
+      "parents": [
+        "alexis-1702",
+        "louise-bied"
+      ],
+      "spouses": [
+        "barbe-besson"
+      ],
+      "children": [
+        "agathe-pingon"
+      ],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "jean-baptiste-cf",
+      "given": "Jean Baptiste",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Frère d’Augustin (faust3).",
+      "tags": [
+        "faust3"
+      ],
+      "parents": [
+        "claude-francois",
+        "suzanne-cattin"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "mamert-cf",
+      "given": "Mamert",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Frère d’Augustin (faust3).",
+      "tags": [
+        "faust3"
+      ],
+      "parents": [
+        "claude-francois",
+        "suzanne-cattin"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "marie-marguerite-cf",
+      "given": "Marie Marguerite",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Sœur d’Augustin (faust3).",
+      "tags": [
+        "faust3"
+      ],
+      "parents": [
+        "claude-francois",
+        "suzanne-cattin"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "mamert-aug",
+      "given": "Mamert",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Fils d’Augustin × Agathe (faust3).",
+      "tags": [],
+      "parents": [
+        "augustin-1761",
+        "agathe-pingon"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "jean-claude-aug",
+      "given": "Jean Claude",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Fils d’Augustin × Agathe (faust3).",
+      "tags": [],
+      "parents": [
+        "augustin-1761",
+        "agathe-pingon"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "barbe-besson",
+      "given": "Barbe",
+      "family": "Besson",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Mère d’Agathe (faust3 / requête 1906). Fille de Joseph Besson × Jeanne Baptiste Michaud.",
+      "tags": [
+        "1906"
+      ],
+      "parents": [],
+      "spouses": [
+        "claude-fils-alexis"
+      ],
+      "children": [
+        "agathe-pingon"
+      ],
+      "sources": [
+        "Geneanet faust3",
+        "Requête 1906"
+      ]
     }
   ],
   "focusLine": [

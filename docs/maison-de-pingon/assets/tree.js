@@ -111,6 +111,7 @@
       "francois-1424",
       "pierre-secretaire",
       "benoit-aranc",
+      "etienne-pingon",
       "alexis-1702",
       "chanoine-lagnieu",
       "antoine-vicaire-1736",
