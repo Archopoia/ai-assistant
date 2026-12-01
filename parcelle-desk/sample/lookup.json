@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "sample": true,
+  "queried_at": "2026-12-01T14:00:00+01:00",
+  "query": { "address": "12 rue de l'Yvette, 91430 Igny" },
+  "geocode": {
+    "label": "12 Rue de l'Yvette 91430 Igny",
+    "score": 0.97,
+    "lon": 2.22066,
+    "lat": 48.73697,
+    "citycode": "91312",
+    "ban_id": "91312_xxxx_00012",
+    "source": "sample"
+  },
+  "parcel": {
+    "idu": "91312000AE0290",
+    "commune": "Igny",
+    "section": "AE",
+    "number": "0290",
+    "area_m2": 563,
+    "lon": 2.22066,
+    "lat": 48.73697,
+    "source": "sample"
+  },
+  "zoning": {
+    "libelle": "UH",
+    "typezone": "U",
+    "libelong": "Zone urbaine d'habitat",
+    "document": "PLU Igny",
+    "source": "sample"
+  },
+  "risks": {
+    "commune": ["Inondation", "Mouvement de terrain"],
+    "seisme": "Zone de sismicité 1 (très faible)",
+    "radon": "Potentiel radon catégorie 2",
+    "source": "sample"
+  },
+  "dpe": {
+    "count": 2,
+    "latest": {
+      "etiquette_dpe": "D",
+      "etiquette_ges": "C",
+      "surface_habitable_logement": 98,
+      "date_etablissement_dpe": "2024-06-12"
+    },
+    "source": "sample"
+  },
+  "sales": {
+    "count": 3,
+    "items": [
+      {
+        "date": "2024-03-14",
+        "valeur": 420000,
+        "type": "Maison",
+        "surface": 95,
+        "distance_m": 45
+      },
+      {
+        "date": "2023-11-02",
+        "valeur": 385000,
+        "type": "Maison",
+        "surface": 88,
+        "distance_m": 120
+      },
+      {
+        "date": "2023-05-19",
+        "valeur": 510000,
+        "type": "Maison",
+        "surface": 112,
+        "distance_m": 180
+      }
+    ],
+    "source": "sample"
+  },
+  "pluia": {
+    "available": false,
+    "reason": "PLUIA_API_KEY manquante — données d'exemple ci-dessous",
+    "zone": "UH",
+    "key_rules": [
+      {
+        "label": "Hauteur maximale",
+        "value": "10 m (toiture à pente) / 7 m (terrasse)",
+        "assertion_label": "Exemple",
+        "is_verified": false,
+        "proof": { "page": 77, "excerpt": "Exemple — branchez votre clé Pluia pour des pages officielles.", "href": null }
+      },
+      {
+        "label": "Emprise au sol",
+        "value": "40 %",
+        "assertion_label": "Exemple",
+        "is_verified": false,
+        "proof": { "page": 87, "excerpt": "Exemple — branchez votre clé Pluia.", "href": null }
+      }
+    ]
+  },
+  "links": {
+    "geoportail": "https://www.geoportail-urbanisme.gouv.fr/",
+    "urbasim": "https://maxpyroli.github.io/urbasim/",
+    "pluia": "https://pluia.fr"
+  }
+}
