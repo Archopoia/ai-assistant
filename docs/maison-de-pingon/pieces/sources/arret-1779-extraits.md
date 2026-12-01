@@ -1,33 +1,44 @@
-# Arrêt Turin 19 janvier 1779 — extraits utiles (OCR)
+# Arrêt Turin 19 janvier 1779 — extraits (OCR IA)
 
-Source : Internet Archive `VEAE082423` (édition Maireisse, Turin). OCR bruité ; orthographe modernisée entre crochets quand nécessaire.
+Source colligée : Internet Archive [`VEAE082423`](https://archive.org/details/VEAE082423) — PDF texte 68 p. (`…_text.pdf`). Éd. Turin, François-Antoine Maireisse. OCR bruité ; formes modernisées entre crochets.
 
-## Ce que l’arrêt dit d’Aranc / Dôle
+## Dispositif (19 I 1779)
 
-Les suppliants (Gaspard Vincent de Pingon, seigneur de Prangin ; Gaspard, comte de Lyon) produisent notamment :
+Loisible à **Gaspard Vincent de Pingon de Prangin** (Ss. Maurice & Lazare) et **Gaspard de Pingon**, chanoine-comte de Lyon (oncle), de faire peindre / enregistrer les armes **pleines** de la branche aînée : *d’azur à la fasce d’or*. Pièces + arbre généalogique retenus au registre.
 
-1. Vie d’Emmanuel-Philibert (†1582) et sa généalogie / armoiries.
-2. Testament 20 mars 1534 de Louis II.
-3. Preuves de noblesse Charles (Ss. Maurice & Lazare).
-4. **Acte du 7 décembre 1445** : noble Pierre de Pingon, secrétaire ducal, avait un **oncle nommé noble François, résident à Aranc en Bugey**.
-5. Certificat qualité secrétaire ducal.
-6. Contrat 29 janvier 1457 : Pierre se dit **fils de noble Jean**.
-7. Contrat de mariage **3 janvier 1437** : noble **Antoine**, fils de noble **François de Pingon d’Aranc**, × Jeanne de Lyobard.
+## Schéma agnatique que l’arrêt assume
 
-### Souche des branches cadettes (selon l’arrêt)
+```
+Bermond de Pingon (chevalier d’Aix, 1332)   [légende aixoise — critique Mareschal]
+└── Pierre Ier  (= souche des deux cadettes, selon l’arrêt)
+    ├── Jean  → branche Savoie / Prangin (= suppliants 1779, devenue « aînée » après extinction Aix ~1566/1600)
+    │     └── … → Louis II → Emmanuel-Philibert → … → Gaspard / Gaspard-Vincent
+    └── François « d’Aranc » (Bugey)
+          ├── Antoine × Jeanne de Lyobard (cm 3 I 1437)
+          └── postérité qui « subsiste encore à Dôle » (Franche-Comté) — cadette (brisure)
+```
 
-> Pierre Ier est la souche des deux branches cadettes, savoir de celle de Savoie, qui a pour chef le susdit noble **Jean** de Pingon, de qui les seigneurs recourants descendent, et de celle dudit **François d’Aranc** de Pingon en Bugey, **qui subsiste encore à Dôle en Franche-Comté**.
+Pierre secrétaire ducal = **fils de Jean**, **neveu de François d’Aranc**.
 
-Conséquence pour la dig agnatique :
+## Pièces Aranc citées / retenues
 
-- L’État savoyard de 1779 rattache François d’Aranc à une postérité **Dôle**, pas à une lignée paysanne d’Aranc restée sur place.
-- La « généalogie Dôle fondatrice de la chapelle d’Aranc » (1E2328) est cohérente avec ce schéma : **Dôle = cadette d’Aranc titré**.
-- Cela **n’établit pas** (ni n’infirme) le lien Pigoz / Joseph × Mollie ↔ François 1424 ; ça précise le récit officiel de la maison titrée.
+| Date | Acte | Contenu utile |
+|------|------|----------------|
+| **3 I 1437** | cm (Chabodi not.) | Noble **Antoine**, fils de noble **François de Pingon d’Aranc**, × Jeanne de Lyobard |
+| **7 XII 1445** | vente (Billoeti not.) | Jean Siron → noble **Pierre** secrétaire ducal ; Pierre = **neveu** de François d’Aranc |
+| **29 I 1457** | donation (Chapuis not.) | Pierre secrétaire (se dit fils de **Jean**) → noble **Michel de Pingon, chapelain d’Aranc** |
+| 20 III 1534 | testament Louis II | Fils d’un autre Louis ; chaîne jusqu’à Pierre secrétaire |
+| 1573 | preuves noblesse Charles | Ss. Maurice & Lazare |
+| — | *Hic vita mea* | Vie d’EP ; généalogie + armes |
 
-### Supplique Dôle (10 avril 1779)
+**Michel chapelain d’Aranc (1457)** = présence institutionnelle Pingon à Aranc dès le XVe (chapellenie), parallèle à la chapelle Saint-Michel « possession Pingon d’Aranc » (1655) et aux recteurs Pigoz 1661 / praticien 1709. **Pas** une filiation vers Jean Pigoz, mais un levier d’archives (nominations / comptes de chapelle).
 
-Augustin Charles, Françoise Magdalaine & Anne Philippine Augustine de Pingon, **natifs et habitants à Dôle**, demandent l’impression de l’arrêt : l’agnation avec Prangin/Lyon y est dite **prouvée**, leur branche étant **cadette** (brisure), celle de Gaspard **aînée**.
+## Supplique Dôle (10 IV 1779)
 
-## Usage ANF
+**Augustin Charles**, Françoise Magdalaine & Anne Philippine Augustine de Pingon, **natifs / habitants à Dôle**, demandent l’impression de l’arrêt : agnation avec Prangin/Lyon dite **prouvée** ; eux = **cadette** (brisure), Prangin = aînée.
 
-Acte récognitif pour la **maison titrée** savoyarde (sous réserve de la légende aixoise). **Inutile** pour la branche vivante tant que la chaîne mâle Aranc cultivateurs ↔ Jean / François / Dôle / Cusy n’est pas jointe.
+## Usage pour la dig
+
+- Acte récognitif pour la **maison titrée** (sous réserve légende Aix).
+- Place la postérité de François d’Aranc à **Dôle**, pas chez les cultivateurs Pigoz restés à Aranc.
+- Pistes : AD Doubs/Jura (Dôle 1779) ; archives chapellenie Aranc / Michel 1457 ; croiser 1E2328 « généalogie Dôle fondatrice de la chapelle ».

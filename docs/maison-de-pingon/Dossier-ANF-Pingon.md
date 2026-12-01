@@ -56,7 +56,7 @@ Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 1
 
 **Pierre (°1952)** — oncle de Hugues ; chercheur indépendant. Communication TCD 16 IX 2022 (remplace Hugues au programme) ; chapitre Peter Lang 2026 (DOI 10.3726/b22895), section « **Descendance postérieure** ». **PDF paywall** ; résumé Gmail `Pingon - Colloque.pdf` à récupérer. Tradition familiale (2022) affirme une descendance d’Emmanuel-Philibert — assertion, pas preuve ANF.
 
-**Arrêt Turin 19 I 1779** (IA VEAE082423) : François d’Aranc = oncle de Pierre secrétaire ; sa postérité titrée « **subsiste encore à Dôle** » (cadette) ; Prangin/Lyon = aînée via Jean. Cohérent avec la généalogie Dôle / chapelle (1E2328). N’accroche **pas** automatiquement les Pigoz d’Aranc.
+**Arrêt Turin 19 I 1779** (IA VEAE082423, colligé) : François d’Aranc = oncle de Pierre secrétaire ; postérité titrée « **subsiste encore à Dôle** » (cadette) ; Prangin/Lyon = aînée via Jean. **29 I 1457** : donation de Pierre à **Michel de Pingon, chapelain d’Aranc** — présence chapellenie XVe. Cohérent 1E2328. N’accroche **pas** les Pigoz. Notes : `pieces/sources/arret-1779-extraits.md`.
 
 La chaîne Geneanet (faust3 / lucile1950) remonte à Aranc : **Joseph Pingon, marchand**, × Thérèse Mollie → Claude François × Suzanne Geneviève Cattin (**mariage à Jujurieux le 28 VIII 1758**, faust3) → Augustin (°4 VII 1761) × Agathe (22 VI 1789) → Jean Marie → Jean-Louis (1825–1905) × Claudine Henriette Brunet → Jean Aimé Élysée (1854–1893) et **Jean Julien** (°19 XI 1860) → Clément → Pierre-Joseph.
 
