@@ -46,11 +46,11 @@ Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 1
 
 La chaîne Geneanet (faust3 / lucile1950) remonte à Aranc : **Joseph Pingon, marchand**, × Thérèse Mollie → Claude François × Suzanne Geneviève Cattin (**mariage à Jujurieux le 28 VIII 1758**, faust3) → Augustin (°4 VII 1761) × Agathe (22 VI 1789) → Jean Marie → Jean-Louis (1825–1905) × Claudine Henriette Brunet → Jean Aimé Élysée (1854–1893) et **Jean Julien** (°19 XI 1860) → Clément → Pierre-Joseph.
 
-**Noticia** (fiche importée, non vérifiée) dit à la fois « Anobli en 1522. Maintenue noble en 1669 en Bresse. Preuves pour Malte en 1737 » **et** que la famille « n’appartient ni à la noblesse française ni à une noblesse étrangère », puis isole une « **Famille homonyme non noble** : Jean-Marie d’où Jean-Louis (1825-1905) … Jean-Aimé-Elysée (1854) et Jean-Julien (1860) ». C’est exactement la lignée vivante. Lecture 2026-12-01 : la « preuve Malte 1737 » correspond à **Marie-François-Hyacinthe de Pingon** (°1720, Geneanet dubreuil) de la maison titrée — distincte des preuves 1548–1549 (Antoine, frère d’Emmanuel-Philibert, †1551).
+**Noticia** (fiche importée, non vérifiée) dit à la fois « Anobli en 1522. Maintenue noble en 1669 en Bresse. Preuves pour Malte en 1737 » **et** que la famille « n’appartient ni à la noblesse française ni à une noblesse étrangère », puis isole une « **Famille homonyme non noble** : Jean-Marie d’où Jean-Louis (1825-1905) … Jean-Aimé-Elysée (1854) et Jean-Julien (1860) ». C’est exactement la lignée vivante. Lecture 2026-12-01 : la « preuve Malte 1737 » vise **Marie-Hyacinthe de Pingon**, frère d’Hyacinthe × Malyvert et de Gaspard chanoine-comte — *Grand dictionnaire historique* 1759 (Wikisource) : chevalier de Malte, commandeur des Fluillets. Distinct des preuves 1548–1549 (Antoine †1551). La lignée Aranc apparaît aussi sous la forme **Pingon Mathieu Pigoz** (Geneanet dubreuil).
 
 Côté collatéraux : **Alexis** (°17 VII 1702), fils de Claude × Anne Jasseron (mariés 6 II 1691), petit-fils d’**Étienne** × Naillod — ligne faust3 **sans raccord** montré à Joseph. Le « demi-frère » Joseph/Alexis (lucile1950) n’est pas confirmé sur faust3. Alexis est vice-châtelain de Rougemont, marchand, noyé 1764 ; son neveu le **chanoine** Augustin accompagne le convoi (TFDN).
 
-La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard 1748–1819.
+La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard 1748–1819. Armes Foras : d’azur à une fasce d’or (cadette Cusy flanquée de deux pointes d’argent). Devise *Soli Deo Gloria*. Rietstap donne une variante écartelé en sautoir — à colliger sur Foras t. IV.
 
 ---
 

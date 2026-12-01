@@ -15,12 +15,16 @@
       "Noticia — distinction maison 1522 / « homonyme non noble »",
       "Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin Jujurieux 1758; Joseph marchand)",
       "Noticia fiche Pingon (de) — anobli 1522 / maintenue 1669 / Malte 1737 ; fiche non vérifiée ; famille homonyme non noble",
-      "Foras via WP Armorial Savoie — Pingon-Cusy éteinte 1819",
+      "Foras via WP Armorial Savoie — Pingon-Cusy éteinte 1819 ; armes d’azur à fasce d’or (cadette pointes d’argent) ; devise Soli Deo Gloria",
+      "État de Savoie PDF armoiries — confirmation blason Pingon / titres Sallenôves Cusy Prangin",
+      "Rietstap Armorial général — variante Pingon écartelé en sautoir (à croiser Foras t. IV)",
       "Inventaire Cusy IA74002481 — achat 10 III 1560, fief 12 III 1563",
-      "Geneanet dubreuil — Jean×Nalliod / Claude François praticien 1653 ; AVG †1819 Genève ; Hyacinthe Malte 1737",
+      "Geneanet dubreuil — Jean×Nalliod / Claude François praticien 1653 ; AVG †1819 Genève ; alias Pigoz ; Antoine 1680–1746 ; Claude×Savey",
       "Man8rove — Aimé-Vincent-Gaspard †1819 Geneva ; portrait Dupra 1774",
       "Martyrologe Goussancourt 1643 — Frère Antoine Pingon †1551 (Malte)",
-      "Faure David-Nillet — Antoine °28 II 1680 fils d’Estienne laboureur ; Antoine-François °1763 †Neyron 1802"
+      "Faure David-Nillet — Antoine °28 II 1680 fils d’Estienne laboureur ; Antoine-François °1763 †Neyron 1802",
+      "Wikisource Grand dictionnaire historique 1759 — Hyacinthe × Malyvert ; frère Marie-Hyacinthe chevalier de Malte / Fluillets",
+      "Geneanet dubreuil — forme PINGON MATHIEU PIGOZ ; Joseph ← Claude × Galeroz ; Antoine 1680–1746 ; remariage Claude × Marie Savey"
     ]
   },
   "branches": [
@@ -299,12 +303,12 @@
       "place": "Annecy → Rully / Sallenôves",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Chevalier, comte de Sallenôves ; chevalier de Malte (1737)",
-      "summary": "Père d’Aimé-Vincent-Gaspard (AD Rhône / Man8rove). Marié à Louise-Catherine de Malyvert. Dubreuil : °1720 Annecy, †1773 Rully ; « chevalier de Malte en 1737, commandeur des Échelles et des Feuillets en Bresse 1767 » — c’est très probablement la « preuve Malte 1737 » de Noticia (maison titrée, pas la lignée vivante). Fils d’Antoine (1672) × d’Arestel (dubreuil).",
+      "occupation": "Chevalier, comte de Sallenôves",
+      "summary": "Père d’Aimé-Vincent-Gaspard (AD Rhône / Man8rove / Wikisource 1759). Marié à Louise-Catherine de Malyvert de Conflans. Wikisource 1759 le distingue de son frère Marie-Hyacinthe, chevalier de Malte / commandeur des Fluillets — la claim Noticia « Malte 1737 » vise ce frère, pas le père d’AVG. Dubreuil fusionne parfois les deux sous Hyacinthe °1720.",
       "tags": [
         "Sallenôves",
-        "Malte 1737",
-        "Noticia"
+        "Malyvert",
+        "1759"
       ],
       "parents": [],
       "spouses": [
@@ -315,8 +319,34 @@
       ],
       "sources": [
         "AD Rhône 1E2328",
+        "Wikisource Dict. hist. 1759 Pingon",
         "Geneanet dubreuil",
         "Man8rove"
+      ]
+    },
+    {
+      "id": "marie-hyacinthe-malte",
+      "given": "Marie-Hyacinthe",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie / Bresse",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Chevalier de Malte ; capitaine de galères ; commandeur des Fluillets (Bresse)",
+      "summary": "Frère d’Hyacinthe × Malyvert et de Gaspard chanoine-comte de Lyon (Wikisource Grand dictionnaire historique, 1759, d’après mémoires de famille). Candidat direct de la « preuve Malte 1737 » Noticia / commandeur Fluillets. Celibat religieux de Malte — hors lignée AVG.",
+      "tags": [
+        "Malte",
+        "1737?",
+        "Fluillets",
+        "Noticia"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Wikisource Dict. hist. 1759 Pingon"
       ]
     },
     {
@@ -430,12 +460,13 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Marchand",
-      "summary": "Marié le 18 VI 1725 à Vieu-d’Izenave avec Thérèse Mollie (lucile1950) ; père de Claude François °1729. Parents selon lucile1950 : Claude Pingon °1668 × Anne Galeroz Jasseron — d’où demi-frère d’Alexis (°1702, même père Claude × Anne Jasseron 6 II 1691). Faust3 confirme marchand × Mollie mais n’affiche pas les parents. À colliger sur BMS Vieu-d’Izenave / Aranc.",
+      "summary": "Marié en 1725 à Vieu-d’Izenave avec Thérèse Mollie (lucile1950 : 18 VI ; dubreuil). Marchand. Forme d’état civil sur dubreuil : PINGON MATHIEU PIGOZ. Parents (lucile1950 + dubreuil) : Claude °1668 × Anne Galeroz Jasseron †1706 — frère d’Alexis °1702. Enfants dubreuil : Claude François 1729–1799, Claude François 1732, André 1735. Faust3 omet les parents. À colliger BMS Vieu-d’Izenave (AD Ain catalogue commune).",
       "tags": [
         "lucile1950",
+        "dubreuil",
+        "Pigoz",
         "1725",
         "marchand",
-        "souche Aranc",
         "à colliger"
       ],
       "parents": [
@@ -446,11 +477,63 @@
         "therese-mollie"
       ],
       "children": [
-        "claude-francois"
+        "claude-francois",
+        "claude-francois-1732",
+        "andre-1735"
       ],
       "sources": [
         "Geneanet lucile1950",
+        "Geneanet dubreuil",
         "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "claude-francois-1732",
+      "given": "Claude François",
+      "family": "Pingon",
+      "birth": "1732",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Fils de Joseph × Mollie selon dubreuil (PINGON MATHIEU PIGOZ). Homonyme cadet du cultivateur °1729 — à ne pas confondre.",
+      "tags": [
+        "dubreuil",
+        "homonyme"
+      ],
+      "parents": [
+        "joseph-mollie",
+        "therese-mollie"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "andre-1735",
+      "given": "André",
+      "family": "Pingon",
+      "birth": "1735",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Fils de Joseph × Mollie (dubreuil).",
+      "tags": [
+        "dubreuil"
+      ],
+      "parents": [
+        "joseph-mollie",
+        "therese-mollie"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -1097,9 +1180,11 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Laboureur ; tailleur (lucile1950)",
-      "summary": "Marié en 1666 à Jeanne Antoinette Nalliod Lange (lucile1950 ; †1706 faust3). Père de Claude °1668. Faure : Antoine prêtre °28 II 1680, « fils d’Estienne, laboureur ». Parents lucile1950 : Jean-Antoine Pingon × Anne Morrier Mathieu (×1644). Si Joseph est bien fils de Claude, Étienne est l’arrière-grand-père de Claude François cultivateur — chaîne Geneanet, pas encore BMS.",
+      "summary": "Forme dubreuil : PINGON MATHIEU PIGOZ. ×1666 Jeanne Antoinette Nalliod Lange. Père de Claude °1668 et Antoine prêtre 1680–1746. Frères Félix (Corcelles) et Joseph (†1687). Chaîne Geneanet jusqu’à Jean Pigoz — pas encore BMS.",
       "tags": [
         "lucile1950",
+        "dubreuil",
+        "Pigoz",
         "pré-1700",
         "laboureur",
         "1666"
@@ -1117,8 +1202,34 @@
       ],
       "sources": [
         "Geneanet lucile1950",
+        "Geneanet dubreuil",
         "Geneanet faust3",
         "Faure David-Nillet (Antoine 1680)"
+      ]
+    },
+    {
+      "id": "jean-pigoz",
+      "given": "Jean",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Père de Jean-Antoine selon dubreuil (PINGON PIGOZ). Plus ancien maillon Geneanet de la chaîne vivante — épouse non nommée. À colliger BMS Aranc pré-1644.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "jean-antoine-pingon"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -1131,21 +1242,28 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Marié en 1644 à Anne Morrier Mathieu (lucile1950). Père d’Étienne †1705. Plus ancien Pingon de la chaîne vivante sur lucile1950 — à colliger sur BMS Aranc 1643+.",
+      "summary": "Forme dubreuil : PINGON PIGOZ. ×1644 Anne Morrier Mathieu Grand Benoit (†1690). Fils de Jean Pingon Pigoz. Enfants (dubreuil) : Félix 1644–1694 (laboureur Corcelles, testa 1670), Anthelmette 1647, Joseph 1649–1687, Josephte 1650, Étienne †1705, Benoit « Pingon Barbier », Claude.",
       "tags": [
         "lucile1950",
+        "dubreuil",
+        "Pigoz",
         "1644",
         "à colliger"
       ],
-      "parents": [],
+      "parents": [
+        "jean-pigoz"
+      ],
       "spouses": [
         "anne-morrier"
       ],
       "children": [
+        "felix-pigoz",
+        "joseph-1649",
         "etienne-pingon"
       ],
       "sources": [
-        "Geneanet lucile1950"
+        "Geneanet lucile1950",
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -1158,19 +1276,76 @@
       "sex": "F",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse de Jean-Antoine Pingon (×1644). †1690 (lucile1950).",
+      "summary": "Épouse de Jean-Antoine Pingon (×1644). Forme dubreuil : Morrier Mathieu Grand Benoit. Parents : Claude Morrier × Clauda Tenand. †1690.",
       "tags": [
-        "lucile1950"
+        "lucile1950",
+        "dubreuil"
       ],
       "parents": [],
       "spouses": [
         "jean-antoine-pingon"
       ],
       "children": [
+        "felix-pigoz",
+        "joseph-1649",
         "etienne-pingon"
       ],
       "sources": [
-        "Geneanet lucile1950"
+        "Geneanet lucile1950",
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "felix-pigoz",
+      "given": "Félix",
+      "family": "Pingon",
+      "birth": "1644",
+      "death": "1694",
+      "place": "Aranc (Corcelles)",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Laboureur de Corcelles",
+      "summary": "Frère aîné d’Étienne (dubreuil, Pigoz). Testa 1670. Unions : Félize Michaud 1681 ; Benoite Vincent 1685 ; Anthelma Michaud. Collatéral de la ligne Joseph — même Jean-Antoine.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "Corcelles"
+      ],
+      "parents": [
+        "jean-antoine-pingon",
+        "anne-morrier"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "joseph-1649",
+      "given": "Joseph",
+      "family": "Pingon",
+      "birth": "1649",
+      "death": "1687",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Laboureur",
+      "summary": "Frère d’Étienne (dubreuil Pigoz ; db8912 : °30 XI 1650 × Pierrette Vital 5 IX 1676 Lantenay †22 VI 1687). Homonyme à ne pas confondre avec Joseph marchand × Mollie 1725.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "homonyme"
+      ],
+      "parents": [
+        "jean-antoine-pingon",
+        "anne-morrier"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil",
+        "Geneanet db8912"
       ]
     },
     {
@@ -1178,25 +1353,53 @@
       "given": "Antoine",
       "family": "Pingon",
       "birth": "1680-02-28",
-      "death": "",
+      "death": "1746",
       "place": "Aranc",
       "sex": "M",
       "branch": "collateral",
       "occupation": "Prêtre ; vicaire de Corlier (piste 1736)",
-      "summary": "Né 28 II 1680 à Aranc, fils d’Estienne laboureur (Faure David-Nillet). Candidat fort pour l’« Antoine Pingon vicaire de Corlier » assistant aux obsèques de Véronique de Grenaud à Aranc le 6 IV 1736 (ain-bugey-histoire) — âge ~56. Pas de pont vers Joseph.",
+      "summary": "Né 28 II 1680 à Aranc, fils d’Estienne laboureur (Faure). Dubreuil : Antoine PINGON MATHIEU PIGOZ 1680–1746, frère de Claude °1668 (donc oncle de Joseph et Alexis), sans alliance. Candidat fort pour le vicaire de Corlier aux obsèques Grenaud 6 IV 1736 (âge ~56).",
       "tags": [
         "prêtre",
         "1680",
-        "Corlier?"
+        "1746",
+        "Corlier?",
+        "Pigoz"
       ],
       "parents": [
-        "etienne-pingon"
+        "etienne-pingon",
+        "jeanne-naillod"
       ],
       "spouses": [],
       "children": [],
       "sources": [
         "Faure David-Nillet",
+        "Geneanet dubreuil",
         "ain-bugey-histoire (vicaire 1736)"
+      ]
+    },
+    {
+      "id": "marie-savey",
+      "given": "Marie",
+      "family": "Savey",
+      "birth": "vers 1677",
+      "death": "1739",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Seconde épouse de Claude Pingon °1668 après † Anne Galeroz 1706 (dubreuil). Enfants : Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721 — demi-frères/sœurs de Joseph et Alexis.",
+      "tags": [
+        "dubreuil",
+        "remariage"
+      ],
+      "parents": [],
+      "spouses": [
+        "claude-alexis-pere"
+      ],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -1290,7 +1493,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier de Malte (langue d’Auvergne)",
-      "summary": "E-rara / Mémoires : « Antoine de Pingon, Chevalier de Malte en 1549 », fils de Louis de Pingon × Françoise de Chabeu (donc frère d’Emmanuel-Philibert). Martyrologe Goussancourt (1643) : Frère Antoine Pingon tué contre les Turcs en 1551. Preuves de Malte de la maison titrée = 1548–1549, distinctes de la « preuve 1737 » (Hyacinthe).",
+      "summary": "E-rara / Mémoires : « Antoine de Pingon, Chevalier de Malte en 1549 », fils de Louis de Pingon × Françoise de Chabeu (donc frère d’Emmanuel-Philibert). Martyrologe Goussancourt (1643) : Frère Antoine Pingon tué contre les Turcs en 1551. Preuves de Malte de la maison titrée = 1548–1549, distinctes de la « preuve 1737 » (Marie-Hyacinthe).",
       "tags": [
         "Malte",
         "1549",
@@ -1343,10 +1546,12 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Laboureur de Rougemont",
-      "summary": "Fils d’Étienne × Nalliod. Marié le 6 II 1691 à Aranc avec Anne Jasseron → Alexis °1702 (faust3 / lucile1950). lucile1950 lui donne aussi Joseph (marchand × Mollie 1725) via « Anne Galeroz Jasseron » 1673–1706 — probablement la même Anne (doublon onomastique). Si confirmé BMS : Joseph et Alexis sont frères / demi-frères ; la lignée vivante remonte à Jean-Antoine (×1644).",
+      "summary": "Fils d’Étienne × Nalliod. Forme dubreuil : PINGON MATHIEU PIGOZ. 1re épouse Anne Galeroz Jasseron †1706 → Joseph, Alexis °1702 et collatéraux. 2e épouse Marie Savey (†1739) → Louis, Denis, Chrisostome… (demi-fratrie). Faust3 ne rattache pas Joseph.",
       "tags": [
         "1691",
         "lucile1950",
+        "dubreuil",
+        "Pigoz",
         "pont Joseph–Alexis"
       ],
       "parents": [
@@ -1354,7 +1559,8 @@
         "jeanne-naillod"
       ],
       "spouses": [
-        "anne-jasseron"
+        "anne-jasseron",
+        "marie-savey"
       ],
       "children": [
         "joseph-mollie",
@@ -1362,6 +1568,7 @@
       ],
       "sources": [
         "Geneanet lucile1950",
+        "Geneanet dubreuil",
         "Geneanet faust3"
       ]
     },
