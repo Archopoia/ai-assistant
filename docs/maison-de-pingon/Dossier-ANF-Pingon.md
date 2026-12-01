@@ -38,7 +38,11 @@ La visite pastorale d’août **1655** (reprise par Ain Bugey Histoire) confirme
 
 **Levier agnatique 2026-12-01 :** Geneanet dubreuil note **Jean-Antoine Pingon Pigoz** (×1644 Boyeux, cm Rivat, testa 1648 ; ancêtre direct de Joseph × Mollie) comme **« recteur de la chapelle en 1661 »**. Le praticien Claude François (fils du greffier Jean × Nalliod) est noté **recteur de la même chapelle en 1709**. Même office / même chapelle → même « famille Pingon d’Aranc » que le fonds Rhône dit fondatrice.
 
-**Actes à colliger en salle (cotes trouvées) :** AD Ain, minutes **RIVAT Charles**, notaire à Boyeux-Saint-Jérôme — série `3 E 1774-1780` (**1644–1673**) : **`3 E 1774` = 1644–1646** (cm Jean-Antoine × Morrier) ; **`3 E 1775` = 1647–1649** (année du testament 1648). Filet : **Dubreuil Claude-Joseph** `3 E 1648-1680`. Ce n’est **pas** encore un acte père→fils 1424→1644, mais ce sont les premiers actes notariés primaires ciblables de la chaîne vivante.
+**Actes à colliger en salle (cotes trouvées) :** AD Ain, minutes **RIVAT Charles**, notaire à Boyeux-Saint-Jérôme — série `3 E 1774-1780` (**1644–1673**) : **`3 E 1774` = 1644–1646** (cm Jean-Antoine × Morrier) ; **`3 E 1775` = 1647–1649** (année du testament 1648). Filet : **Dubreuil Claude-Joseph** `3 E 1648-1680`.
+
+**1E2328 (inventaire PDF Rhône)** confirme textuellement la « généalogie de la maison de Pingon établie à Dôle… **fondatrice de la chapelle d’Aranc** », le testament 1424 (François → Antoine ; legs à Pierre secrétaire + frère **Jean**), et une vente à **noble Benoît de Pingon**, fils de feu noble Claude, par Benoît Blanc *dit Barbier* (laboureur d’Aranc). Piste onomastique seulement : dubreuil connaît un **Benoit Pingon Barbier**, fils de Jean-Antoine — même sobriquet, **pas** une filiation.
+
+Ce n’est **pas** encore un acte père→fils 1424→1644, mais ce sont les premiers actes notariés primaires ciblables de la chaîne vivante + le texte inventaire exact du pont chapelle.
 
 **Plafond vivant :** Jean Pigoz (dubreuil oc=2), parents inconnus. Souches parallèles Pigoz sur le même arbre (Grand Claude → Charles °1657 ; Pierre × David → Jean × Maygre 1662 Saint-Rambert) — non fusionnées. Alliance 1696 Charles × Benoite Pingon Mathieu (parents de Benoite absents).
 
