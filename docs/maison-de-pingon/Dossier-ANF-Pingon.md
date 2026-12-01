@@ -128,13 +128,14 @@ Rien de tout cela ne rend, à lui seul, Jean ou Pierre recevables à l’ANF. Ce
 
 ## Sources
 
-- Archives du Rhône, 1E2328–2397, fonds Pingon de Prangin (inventaire en ligne).  
+- Archives du Rhône, 1E2328–2397, fonds Pingon de Prangin (inventaire en ligne ; 1E2328 : Aranc XVe, chapelle, chanoine Lagnieu).  
 - Archives de l’Ain, sous-série 3 U, tribunal de Belley ; requête Jean Julien / Me Zina, 9 mai 1906 (scans dans `pieces/`).  
 - Archives de l’Ain, FRAD001_EC LOT2520 (Aranc 1787–1789), vue 108/118 = mariage 22 VI 1789 Augustin × Agathe ; cote inventaire 2 E 126 (`pieces/mariage-aranc-1789-*.webp`).  
 - Geneanet, arbre `lucile1950` (chaîne Aranc → Pierre-Joseph).  
-- Geneawiki, notice des curés de Bény (Jean Julien DE PINGON, 1916–1945).  
+- Geneawiki, notice des curés de Bény (Jean Julien DE PINGON, 1916–1945) ; maires Marius & Édouard Pingon.  
 - Noticia, notice *Pingon (de)*.  
-- Thierry Faure David-Nillet, notes publiées via la page des Archives départementales de l’Ain (Alexis †1764 ; présentation du jugement de 1906).  
+- Thierry Faure David-Nillet, notes (Alexis †1764 ; jugement 1906).  
+- Ain Bugey Histoire, « Histoire Aranc » — chapelle Saint-Michel (visite 1655) ; Antoine Pingon vicaire 1736.  
 - Foras, *Armorial et nobiliaire de Savoie*, t. IV ; Mareschal / Muratore ; monographie Guichenon H 97 dans le même store.
 
 Les cotes Malte, l’arrêt de 1779 et les transcriptions Guichenon restent dans les fichiers techniques du dossier de travail : ils documentent la maison historique, non la branche vivante.
