@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Arbre familial — Maison de Pingon</title>
+<meta name="robots" content="noindex,nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap-wide inner">
+    <a class="brand" href="index.html">Maison de Pingon<small>Monographie familiale</small></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html">Accueil</a>
+      <a href="arbre.html" aria-current="page">Arbre</a>
+      <a href="monographie.html">Récit</a>
+      <a href="preuves.html">Preuves</a>
+      <a href="index.html#dossier">Dossier ANF</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap-wide">
+    <span class="kicker">Arbre interactif · type Geneanet / webtrees</span>
+    <h1>Lignée d’Aranc, collatéraux, maison savoyarde</h1>
+    <p class="lede">Cliquez une personne pour ouvrir la notice. Filtrez par branche, cherchez un nom, suivez les liens parents / enfants. La ligne focus suit Joseph → Jean / Pierre.</p>
+    <div class="legend" aria-hidden="true">
+      <span><i style="background:#2f5d50"></i>Aranc (vivante)</span>
+      <span><i style="background:#4a5d73"></i>Collatéraux</span>
+      <span><i style="background:#6b3f24"></i>Savoyarde</span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap-wide">
+  <div class="tree-toolbar" role="toolbar" aria-label="Contrôles de l’arbre">
+    <label for="tree-search">Rechercher</label>
+    <input id="tree-search" type="search" placeholder="Augustin, 1906, Cusy…" autocomplete="off" />
+    <div id="branch-chips" class="chip-group" aria-label="Branches"></div>
+    <button type="button" class="btn btn-ghost" id="btn-focus-aranc">Focus Aranc</button>
+    <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Focus Savoie</button>
+    <button type="button" class="btn btn-ghost" id="btn-all">Tout</button>
+    <span id="tree-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
+  </div>
+
+  <div class="tree-app" aria-label="Visualisation de l’arbre">
+    <div class="tree-stage">
+      <div id="tree-canvas" class="tree-canvas"></div>
+    </div>
+    <aside id="tree-drawer" class="tree-drawer" tabindex="-1" aria-live="polite">
+      <p class="empty">Chargement de l’arbre…</p>
+    </aside>
+  </div>
+
+  <p class="note" style="margin-top:1.2rem">
+    UX inspirée des viewers Geneanet / webtrees / <a href="https://github.com/BenPortner/js_family_tree">js_family_tree</a> :
+    panneau de fiche, recherche, filtres de branche, deep-link <code>#id</code>.
+    Design guidé par <a href="https://www.skills.sh/anthropics/skills/frontend-design">frontend-design</a> et
+    <a href="https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines">web-design-guidelines</a> (skills.sh).
+  </p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-wide">Données : <code>data/family.json</code> · Sources AD Ain / requête 1906 / Geneanet / fonds Rhône.</div>
+</footer>
+<script src="assets/tree.js" defer></script>
+</body>
+</html>
