@@ -19,13 +19,13 @@
 Architecture & urbanisme · IA intégrée au projet
 
 ## One-liner (positioning)
-Architect / urbanist who ships études, monographies and elevations - and knows how to use AI and integrate AI solutions into urbanism, architecture and heritage.
+Architect / urbanist who ships historical and feasibility urban studies, operational phasing, massing plans, monographs and elevations - and knows how to use AI and integrate AI solutions into urbanism, architecture and heritage.
 
 ## One-liner (FR outreach)
-Je suis Suisse, actuellement assistant d'architecte chez Studios Arcas Paris (William Pesson). Études urbaines, monographies, élévations - et intégration de solutions IA dans l'urbanisme, l'architecture et le patrimoine. MPhil Applied Ethics, MBA Foresight Summa Cum Laude, triple bachelor. Disponible à partir de janvier 2027.
+Je suis Suisse, actuellement assistant d'architecte chez Studios Arcas Paris (William Pesson). Études urbaines historiques et de faisabilité, phasage, plans de masse, monographies, élévations - et intégration de solutions IA dans l'urbanisme, l'architecture et le patrimoine. MPhil Applied Ethics, MBA Foresight Summa Cum Laude, triple bachelor. Disponible à partir de janvier 2027.
 
 ## Credential stack
-1. **Studios Arcas, Paris** - assistant **now** under William Pesson (no start date in emails; no planned end date). Capacity spine: urban historical studies · meter-true elevations · sourced monographs · plan viewers · agency/client HTML sites.
+1. **Studios Arcas, Paris** - assistant **now** under William Pesson (no start date in emails; no planned end date). Capacity spine: historical urban studies · urban feasibility & operational phasing · mixed-use programming · massing / composition · meter-true elevations · heritage monographs · HTML deliverables.
 2. **MPhil Applied Ethics**, Linköping (2023-2025) - thesis *BIOCRACY* (DiVA) - keep off cold emails
 3. **MBA Foresight & Strategic Governance**, KSU Vilnius - Summa Cum Laude
 4. **B.S. Neuroscience · B.S. Biology · B.A. Anthropology**, University of Montana
@@ -34,6 +34,9 @@ Je suis Suisse, actuellement assistant d'architecte chez Studios Arcas Paris (Wi
 
 ## Capacity bullets (results, unnamed)
 - Historical urban studies: cadastres/archives/aerials, elevations, plan-guide intentions, design hypotheses, HTML album + document exports.
+- Urban feasibility / sector requalification under active occupancy: parcel diagnosis, mixed-use programming (housing + retail + parking), massing plan, composition schemas.
+- Operational phasing that keeps existing commerce running (logic of relocation without temporary buildings).
+- PLU / PLUi argumentation (modification / reclassification) for developer-city exchange; presentation boards / live planche decks.
 - Meter-true street elevations under locked regulatory envelope; optional AI façades under project constraints.
 - Heritage monographs: chronology, actors, iconography; HTML + archives pack.
 - Agency / monograph HTML sites from existing identity and corpus.
@@ -65,4 +68,4 @@ Je suis Suisse, actuellement assistant d'architecte chez Studios Arcas Paris (Wi
 **Disponible à partir de janvier 2027.**
 
 ## Standard email bio (reuse verbatim)
-Je suis Suisse. Je suis actuellement assistant d'architecte chez Studios Arcas Paris (William Pesson). Études urbaines historiques, monographies patrimoniales, élévations - et j'intègre des solutions IA dans l'urbanisme, l'architecture et le patrimoine. Formation : MPhil Applied Ethics, MBA Foresight Summa Cum Laude, triple bachelor (neurosciences, biologie, anthropologie).
+Je suis Suisse. Je suis actuellement assistant d'architecte chez Studios Arcas Paris (William Pesson). Études urbaines historiques et de faisabilité, phasage, plans de masse, monographies patrimoniales, élévations - et j'intègre des solutions IA dans l'urbanisme, l'architecture et le patrimoine. Formation : MPhil Applied Ethics, MBA Foresight Summa Cum Laude, triple bachelor (neurosciences, biologie, anthropologie).
