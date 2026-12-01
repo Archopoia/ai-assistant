@@ -36,6 +36,12 @@ L’inventaire en ligne des Archives du Rhône pour le fonds **Pingon de Prangin
 
 La visite pastorale d’août **1655** (reprise par Ain Bugey Histoire) confirme sur place : la deuxième chapelle de l’église d’Aranc, sous le vocable de **saint Michel**, est possession de la « famille PINGON d’Aranc ». En 1736, un **Antoine Pingon**, vicaire de Corlier, assiste aux obsèques de Véronique de Grenaud dans l’église.
 
+**Levier agnatique 2026-12-01 :** Geneanet dubreuil note **Jean-Antoine Pingon Pigoz** (×1644 Boyeux, cm Rivat, testa 1648 ; ancêtre direct de Joseph × Mollie) comme **« recteur de la chapelle en 1661 »**. Le praticien Claude François (fils du greffier Jean × Nalliod) est noté **recteur de la même chapelle en 1709**. Même office / même chapelle → même « famille Pingon d’Aranc » que le fonds Rhône dit fondatrice.
+
+**Acte à colliger en salle (cote trouvée) :** AD Ain, minutes **RIVAT Charles**, notaire à Boyeux-Saint-Jérôme — série `3 E 1774-1780` (**1644–1673**), dont **`3 E 1774` = 1644–1646**. C’est le registre du contrat de mariage 1644. Testament 1648 : suite Rivat et/ou **Dubreuil Claude-Joseph** `3 E 1648-1680`. Ce n’est **pas** encore un acte père→fils 1424→1644, mais c’est le premier acte notarié primaire ciblable de la chaîne vivante.
+
+**Plafond vivant :** Jean Pigoz (dubreuil oc=2), parents inconnus. Souches parallèles Pigoz sur le même arbre (Grand Claude → Charles °1657 ; Pierre × David → Jean × Maygre 1662 Saint-Rambert) — non fusionnées. Alliance 1696 Charles × Benoite Pingon Mathieu (parents de Benoite absents).
+
 Donc : **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**, et la maison titrée Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste dont une branche monte au service ducal, pendant qu’une autre (ou des homonymes) reste au village. Cela **ne prouve pas** que Joseph (1725) ou Claude François cultivateur descendent de François (1424). Entre les deux, la chaîne agnatique manque. Noticia range encore Jean-Louis / Jean-Julien dans une « famille homonyme non noble ».
 
 ---

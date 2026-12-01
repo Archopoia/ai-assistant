@@ -1227,10 +1227,11 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Père de Jean-Antoine selon dubreuil (PINGON PIGOZ). Plus ancien maillon Geneanet de la chaîne vivante — épouse non nommée. À colliger BMS Aranc pré-1644.",
+      "summary": "Père de Jean-Antoine (dubreuil oc=2). Plafond agnatique actuel de la ligne vivante : parents absents sur Geneanet ; épouse non nommée. Distinct du Jean×Maygre 1662 (fils de Pierre×David) et du greffier Jean×Nalliod. Priorité : BMS Aranc pré-1644 + sœur Jeanne Louise + testa fils 1648.",
       "tags": [
         "dubreuil",
         "Pigoz",
+        "plafond agnatique",
         "à colliger"
       ],
       "parents": [],
@@ -1248,17 +1249,18 @@
       "family": "Pingon",
       "birth": "",
       "death": "avant 1666",
-      "place": "Aranc",
+      "place": "Aranc / Boyeux-Saint-Jérôme",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "",
-      "summary": "Forme dubreuil : PINGON PIGOZ. ×1644 Anne Morrier Mathieu Grand Benoit (†1690). Fils de Jean Pingon Pigoz. Enfants (dubreuil) : Félix 1644–1694 (laboureur Corcelles, testa 1670), Anthelmette 1647, Joseph 1649–1687, Josephte 1650, Étienne †1705, Benoit « Pingon Barbier », Claude.",
+      "occupation": "Recteur de la chapelle (1661) ; tailleur d’habits ; laboureur",
+      "summary": "Forme dubreuil : PINGON PIGOZ. ×1644 à Boyeux-Saint-Jérôme Anne Morrier Mathieu Grand Benoit (cm notaire Rivat). Fils de Jean Pigoz. Note clé : « recteur de la chapelle en 1661 » — même chapelle Saint-Michel dite possession de la « famille Pingon d’Aranc » (visite 1655). Testa 1648 ; frère de Jeanne Louise. Enfants : Félix, Joseph, Étienne†1705… Pont institutionnel fort vers la souche de la chapelle / fonds Prangin — filiation agnatique encore à prouver par actes.",
       "tags": [
         "lucile1950",
         "dubreuil",
         "Pigoz",
+        "chapelle 1661",
         "1644",
-        "à colliger"
+        "pont chapelle"
       ],
       "parents": [
         "jean-pigoz"
@@ -1273,7 +1275,8 @@
       ],
       "sources": [
         "Geneanet lucile1950",
-        "Geneanet dubreuil"
+        "Geneanet dubreuil",
+        "AD Ain 3 E 1774 (Rivat Charles, Boyeux, 1644–1646) — cm à colliger"
       ]
     },
     {
@@ -1799,6 +1802,220 @@
       "sources": [
         "Geneanet faust3",
         "Requête 1906"
+      ]
+    },
+    {
+      "id": "grand-claude-pigoz",
+      "given": "Grand Claude",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Souche parallèle Pigoz (dubreuil sosa). Père de Claude × Benoite Dominique Savey. Parents inconnus. Non raccordé à Jean Pigoz (plafond de la ligne vivante). À croiser BMS / notaires Aranc XVIIe pour fusion éventuelle.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "souche parallèle",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "claude-pigoz-savey"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "claude-pigoz-savey",
+      "given": "Claude",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Fils de Grand Claude. × Benoite Dominique Savey. Père de Charles °1657 et Françoise °1647. Contemporain de Jean-Antoine (recteur 1661).",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "Savey"
+      ],
+      "parents": [
+        "grand-claude-pigoz"
+      ],
+      "spouses": [
+        "benoite-savey"
+      ],
+      "children": [
+        "charles-pigoz-1657"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "benoite-savey",
+      "given": "Benoite Dominique",
+      "family": "Savey",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse de Claude Pingon Pigoz (fils de Grand Claude). Homonymie Savey avec Marie Savey × Claude Pigoz (lignage Joseph).",
+      "tags": [
+        "dubreuil",
+        "Savey"
+      ],
+      "parents": [],
+      "spouses": [
+        "claude-pigoz-savey"
+      ],
+      "children": [
+        "charles-pigoz-1657"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "charles-pigoz-1657",
+      "given": "Charles",
+      "family": "Pingon Pigoz",
+      "birth": "1657",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Fils de Claude × Savey. ×1682 Jeanne Galeroz ; ×1696 Benoite Pingon Mathieu (parents absents sur dubreuil — alliance possible avec la souche Mathieu/Jean-Antoine). Descendance François °1698 etc. Pont d’alliance intra-Pigoz, pas preuve agnatique vers 1424.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "1696",
+        "alliance Mathieu"
+      ],
+      "parents": [
+        "claude-pigoz-savey",
+        "benoite-savey"
+      ],
+      "spouses": [
+        "benoite-pingon-mathieu"
+      ],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "benoite-pingon-mathieu",
+      "given": "Benoite",
+      "family": "Pingon Mathieu",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "×1696 Charles Pingon Pigoz. Parents non renseignés sur dubreuil. Hypothèse de travail : branche Mathieu Pigoz (Jean-Antoine / Félix) — à colliger BMS Aranc 1670–1696.",
+      "tags": [
+        "dubreuil",
+        "Mathieu",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [
+        "charles-pigoz-1657"
+      ],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "pierre-pigoz-david",
+      "given": "Pierre",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Bugey",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "× Clauda David. Père de Jean × Georgette Maygre (1662 Saint-Rambert-en-Bugey) + Clauda °1646 + Jeanne °1648. Collateral distinct du Jean Pigoz père de Jean-Antoine.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "Saint-Rambert"
+      ],
+      "parents": [],
+      "spouses": [
+        "clauda-david"
+      ],
+      "children": [
+        "jean-pigoz-maygre"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "clauda-david",
+      "given": "Clauda",
+      "family": "David",
+      "birth": "",
+      "death": "",
+      "place": "Bugey",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse de Pierre Pingon Pigoz.",
+      "tags": [
+        "dubreuil"
+      ],
+      "parents": [],
+      "spouses": [
+        "pierre-pigoz-david"
+      ],
+      "children": [
+        "jean-pigoz-maygre"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "jean-pigoz-maygre",
+      "given": "Jean",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Saint-Rambert-en-Bugey",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Fils de Pierre × Clauda David. ×1662 Georgette Maygre à Saint-Rambert ; fille Marguerite °1662. ≠ Jean Pigoz (oc=2) père de Jean-Antoine.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "1662",
+        "≠ plafond vivant"
+      ],
+      "parents": [
+        "pierre-pigoz-david",
+        "clauda-david"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
       ]
     }
   ],
