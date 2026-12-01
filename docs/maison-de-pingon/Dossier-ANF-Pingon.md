@@ -1,0 +1,124 @@
+# Maison de Pingon — dossier d’instruction ANF
+
+*Mis à jour le 1er décembre 2026, 18 h 15 (Europe/Paris).*
+
+---
+
+## Conclusion
+
+Il a existé une maison noble **de Pingon** en Savoie — La Motte, Cusy, puis Prangin et Sallenôves — solidement documentée du XVe siècle à la fin de l’Ancien Régime. Elle n’apparaît dans aucune liste moderne de noblesse subsistante.
+
+Les porteurs vivants du nom (Jean, Pierre, Hugues « de Pingon », descendants de Pierre-Joseph, 1922–1988) sortent d’une autre histoire : une lignée d’**Aranc**, dans le Bugey, faite de cultivateurs et d’artisans aux XVIIIe et XIXe siècles, puis d’un mécanicien et d’un ingénieur. Leur particule ne leur vient pas d’une maintenue nobiliaire. Elle a d’abord figuré dans le BMS d’Aranc — le mariage du **22 juin 1789** écrit déjà *de pingon* — puis a disparu de l’état civil post-révolutionnaire, avant qu’une **rectification** obtenue à Belley en **1906** par l’abbé Jean Julien Pingon, grand-oncle de Pierre-Joseph, ne la réintroduise dans les registres. Au XXe siècle, la famille a simplement continué d’user ce nom — sur les tombes, dans la presse, dans l’usage courant. Une éventuelle ordonnance de 1975 est parfois évoquée pour expliquer la généralisation des extraits « DE PINGON » ; **on n’en a pas encore la pièce**, seulement une piste à vérifier aux archives.
+
+Pour l’ANF, cela ne suffit pas. Particule civile et usage mondain ne remplacent pas une filiation agnatique noble. Sur ce que l’on peut produire aujourd’hui, un dépôt pour cette branche est inutile.
+
+---
+
+## La maison historique
+
+Ce que l’on sait de la maison savoyarde repose sur des sources classiques : les preuves de Malte de 1548–1549, l’article Pingon de l’*Armorial* de Foras, la critique de Mareschal (via Muratore) sur les origines, et surtout le fonds **Pingon de Prangin** conservé aux Archives du Rhône sous les cotes **1E2328 à 1E2397**.
+
+La famille sort du Bugey, sert les ducs de Savoie, tient Pingon à La Motte (auj. La Motte-Servolex), reçoit Cusy. Emmanuel-Philibert de Pingon (1525–1582) en est la figure connue. Ce n’est pas une chevalerie inventée pour Aix en 1225, ni le lignage napolitain Pignone : ce sont des secrétaires-notaires élevés par charges et seigneuries.
+
+En 1773, Aimé-Vincent-Gaspard de Pingon, comte de Sallenôves, se marie encore comme seigneur de Pingon, Marlioz et Prangin — le détail figure dans l’inventaire du fonds Rhône. Gaspard de Pingon, né en 1718, chanoine-comte de Lyon, gagne la Savoie en décembre 1790. Après quoi le fonds s’arrête, vers 1790, et la maison sort des catalogues de noblesse subsistante. Extinction en mâles ou simple silence documentaire : dans les deux cas, plus personne n’instruit cette maison au sens ANF.
+
+---
+
+## La lignée d’Aranc
+
+Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues, Transcâble, Mécalac), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy). Ces dates viennent du croisement de l’arbre Geneanet de `lucile1950`, des notices nécrologiques (Figaro / DansNosCœurs) et, pour les fils, de la biographie de Jean et des registres d’entreprises.
+
+La même arbre Geneanet remonte Pierre-Joseph jusqu’à Aranc : Joseph Pingon, marié en 1725 à Thérèse Mollie ; Claude François (1729–1799), cultivateur ; Augustin (1761–1844), cultivateur, marié en 1789 à Agathe Pingon ; Jean Marie ; Jean-Louis, né en 1825, marié à Claudine Henriette Brunet ; Jean Aimé Élysée (1854–1893) ; Clément ; Pierre-Joseph. Jean Julien, le prêtre de 1906, est le frère de Jean Aimé Élysée — donc le grand-oncle de Pierre-Joseph. La notice Noticia, qui distingue la maison anoblie en 1522 de ce qu’elle appelle une « famille homonyme non noble », place précisément Jean-Louis et Jean-Julien dans cette seconde catégorie.
+
+Hors le BMS de 1789 collationné plus bas, les actes et les arbres du XIXe disent surtout **Pingon**, sans particule. Les métiers non plus ne parlent pas de seigneurie. En même temps, le village est celui dont les titres Prangin revendiquent l’origine, et la chapelle d’Aranc figure dans les papiers seigneuriaux. Homonymie, cousins éloignés, ou greffe tardive : les trois restent ouverts tant que la chaîne agnatique n’est pas prouvée.
+
+Un personnage local change un peu le décor. Alexis Pingon, né en 1702 à Aranc, demi-frère de Joseph selon Geneanet, est vice-châtelain du marquisat de Rougemont et marchand. Thierry Faure David-Nillet, qui publie ses dépouillements sur la page associée aux Archives de l’Ain, rapporte qu’Alexis se noie dans l’Ain en 1764 et qu’**Augustin Pingon, chanoine de Lagnieu**, son neveu, accompagne le convoi avec Paul, fils du défunt. Le chanoine n’est donc pas un nom tombé du ciel savoyard : il appartient au même monde arancien. Qu’il soit frère de Claude François — comme le dira Jean Julien en 1906 — ou seulement cousin, c’est une autre question ; l’acte de décès à Lagnieu seul la tranche.
+
+---
+
+## Comment le « de » est rentré dans l’état civil
+
+### La requête du 9 mai 1906
+
+On dispose désormais de la pièce elle-même : la requête présentée au tribunal civil de Belley par Me Zina, avoué, pour Jean Julien, déjà stylé « de Pingon » dans l’exposé, prêtre desservant de Vescours. Les deux feuillets (timbre fiscal de 2 francs 10, cachet de l’avoué) sont archivés dans ce dossier sous `pieces/requete-belley-1906-p1.png` et `p2.png`. Ils viennent des Archives départementales de l’Ain, via la diffusion locale qui a d’abord signalé le jugement.
+
+Jean Julien demande, sur le fondement des articles 99 et 101 du Code civil, que son acte de naissance soit rectifié en **Jean Julien de Pingon**, que le jugement soit transcrit sur les registres d’Aranc, et qu’aucun extrait ne soit plus délivré sans cette formule.
+
+Pour y parvenir, il déroule sa filiation — la même que Geneanet jusqu’à Augustin : fils de Jean Louis Pingon et Henriette Brunet ; petit-fils de Jean Marie et Rosalie Bulliod, Jean Louis étant né à Aranc le 25 janvier 1825 ; arrière-petit-fils d’Augustin et Agathe, Jean Marie étant né le 1er prairial an III.
+
+Puis il avance ce qui porte vraiment le dossier. Le 22 juin 1789, à Aranc (Lagnieu a été biffé sur la minute), Augustin aurait épousé Agathe sous les noms **Augustin de Pingon** et **Agathe de Pingon** — lui fils de Claude François de Pingon et de demoiselle Geneviève Suzanne Cattin, elle fille de Claude de Pingon et de Barbe Besson — avec dispense de consanguinité au troisième degré. Ses frères Joseph Marie, né le 3 avril 1787, et Pierre, mort en 1854, auraient été inscrits eux aussi sous **de Pingon**. Enfin, le frère de Claude-François, chanoine de Lagnieu, aurait été inhumé sous le nom Augustin de Pingon. (La date de décès lue sur la minute — autour de 1781 — reste à vérifier sur l’original ; ce n’est en tout cas pas l’Augustin cultivateur mort en 1844.)
+
+### Collation du mariage d’Aranc, 22 juin 1789
+
+L’acte a été relu sur les images des Archives de l’Ain : **FRAD001_EC LOT2520**, Aranc 1787–1789, **vue 108/118** (registre paroissial correspondant à la cote inventaire **2 E 126**). Captures dans `pieces/mariage-aranc-1789-*.webp`.
+
+Le curé écrit bien la particule dans le corps de l’acte. Ouverture : *Aujourd’huy vingt deux juin mil sept cent quatre vingt neuf… Sr Augustin de pingon…* Parents de l’époux : *Sr Claude François de pingon… et… damoiselle Suzanne Geneviève Cattin*. Épouse : *demoiselle Agathe de pingon*, fille légitime mineure de feu Sr [Pierre] Claude […] et de Barbe [patronyme pâle ; la lecture « Besson » de 1906 n’est pas confirmée ici]. Dispense du **troisième degré** de consanguinité par lettres patentes du **17 juin** 1789. Consentement explicite du *Sr … François de pingon père dudit époux*.
+
+Les signatures disent autre chose. L’époux signe **Augustin pingon**, l’épouse **agathe pingon** — sans *de*. Au-dessous, le père signe **De Pingon père** (majuscule à *De*). Un témoin signe **NITELON** ; le curé paraphe à part.
+
+Donc la requête de 1906 **ne force pas** le texte du mariage sur le point décisif : en juin 1789, le registre paroissial d’Aranc porte déjà *de pingon* pour Augustin, Claude François et Agathe. Ce que l’on gagne : la chronologie « particule avant la Révolution → chute dans l’état civil → reprise 1906 » tient pour cet acte. Ce que l’on ne gagne pas : ni la noblesse, ni le lien agnatique avec Cusy/Prangin. Particule de style local (*Sr*, *demoiselle*, *de*) dans un BMS de Bugey n’est pas un acte récognitif.
+
+Le 9 mai 1906, à Belley, le président ordonne la communication au procureur de la République ; le tribunal enchaîne. La procédure aboutit à la rectification : Jean Julien meurt en 1945 curé de Bény sous le nom **DE PINGON**, ce que confirment Geneawiki et sa tombe. Une annotation marginale de novembre 1950 sur la requête paraît viser une mention ultérieure ; on n’en tire rien de plus sans le registre.
+
+### Ce que l’on ne tient pas encore
+
+On lit parfois qu’une **ordonnance du TGI de Belley du 25 février 1975** aurait porté en marge, sur l’acte ou les extraits de Jean-Louis, la forme DE PINGON. Cette date n’est pas dans la requête de 1906 ; elle n’apparaît pas non plus dans les inventaires en ligne des Archives de l’Ain. Tant qu’on n’a pas la pièce, on la laisse comme **piste**, pas comme fait. L’usage du *de* au XXe siècle se constate autrement — tombe de Jean Julien, presse sur Pierre-Joseph, état civil contemporain de Jean et Pierre — sans qu’il soit besoin d’invoquer 1975 pour l’essentiel.
+
+### Les Augustin à ne pas confondre
+
+L’aïeul sûr est Augustin, cultivateur, né en 1761 à Aranc, mort en 1844, marié en 1789 à Agathe, père de Jean Marie. À côté de lui, la requête de 1906 place un frère de Claude François, chanoine de Lagnieu, inhumé sous le nom Augustin de Pingon. Les Archives du Rhône, dans le carton 1E2328, conservent l’extrait mortuaire d’un **messire Augustin de Pingon**, chanoine de Lagnieu, parmi les titres de la maison Prangin ; Faure David-Nillet place un Augustin chanoine comme neveu d’Alexis en 1764. Ces mentions peuvent désigner le même homme, ou deux. La requête de 1906 les fait servir au même argument. L’instruction ANF, elle, exige de les démêler.
+
+---
+
+## Lecture d’ensemble : greffe plutôt qu’héritage
+
+La maison titrée se tait après la Révolution. À Aranc, une lignée Pingon continue. Au XVIIIe siècle, le village compte encore un vice-châtelain et un chanoine : ce n’est pas pure roture, ce n’est pas non plus la branche Cusy de Foras. Quand la lignée titrée s’éteint ou disparaît des listes, **Aranc décide de se rattacher**. Jean Julien instruit le dossier de 1906. Ses neveux et petits-neveux gardent le nom — et parfois, dans la presse, un « comte » qui n’a aucune valeur ANF.
+
+Ce n’est pas la noblesse éteinte qui adopte les cultivateurs. Ce sont les cultivateurs, par leur abbé, qui réclament le nom. Greffe onomastique volontaire, réussie en état civil, sans transmission prouvée de la qualité.
+
+---
+
+## Pourquoi une lignée bugiste « noble » ne collerait quand même pas à l’ANF
+
+La question n’est pas « avaient-ils un *de* ? » — en 1789, à Aranc, ils l’avaient. Elle n’est pas non plus « étaient-ils des gens considérés ? » — vice-châtelain, chanoine, *Sr*, *demoiselle*, dispense papale : ce n’est pas la roture de fond de village. La question ANF est plus étroite.
+
+L’association (statuts, art. 3) exige une filiation mâle légitime jusqu’à un **auteur** muni d’un **acte récognitif** de noblesse, puis une transmission régulière. Pas une atmosphère. Pas une particule. Pas une rectification d’état civil.
+
+Trois chemins, trois murs.
+
+**1. Si Aranc n’est qu’homonyme.** Alors la noblesse de Cusy/Prangin n’est pas la leur. Le *de* de 1789 est du style local — fréquent en Bugey pour des notables — sans lettre de noblesse, sans maintenue, sans admission à Malte pour *cette* souche. L’ANF n’admet pas une famille parce qu’elle « fait noble » dans les BMS.
+
+**2. Si Aranc est une branche cadette de la maison savoyarde.** Alors il faut la **chaîne agnatique** jusqu’à un auteur prouvé de cette maison (preuves Malte, Foras, fonds 1E Rhône). Or la chaîne vivante s’arrête, documentée, à Joseph × Mollie (1725) et Claude François cultivateur. Le pont vers Pingon-Cusy ou Pingon-Prangin n’est pas produit. Sans ce pont, la Savoie annexée en 1860 n’ouvre rien : on n’entre pas par le territoire, on entre par la filiation.
+
+**3. Si Aranc était une noblesse bugiste distincte, « effectivement » noble.** Le Bugey est français depuis **1601**. Ce n’est plus le régime savoyard. Il faudrait donc un acte récognitif *propre* à cette lignée (anoblissement, maintenue, jugement de noblesse, possession d’état nobiliaire continue au sens des juridictions d’Ancien Régime). On n’en a aucun. Un cultivateur marié en 1789 avec *de* dans la plume du curé, et des enfants inscrits Pingon au XIXe, ce n’est pas une possession d’état nobiliaire. Le jugement de Belley de **1906** remet une particule sur un acte de naissance : il ne reconnaît aucune noblesse.
+
+En résumé : même en poussant l’hypothèse favorable (« ils étaient bien de la race »), il manque l’acte qui fait l’auteur, ou le raccord qui mène à l’auteur déjà connu. L’ANF tranche sur des pièces, pas sur une vraisemblance historique. Tant que ces pièces manquent, le dépôt reste inutile — ce qui n’empêche pas l’histoire familiale d’être vraie, intéressante, et documentée par ailleurs.
+
+## Ce que l’ANF demanderait — et ce qui manque
+
+Les statuts (art. 3) veulent une noblesse française ou du pays d’origine pour les territoires annexés, une filiation mâle légitime jusqu’à un auteur muni d’un acte récognitif, et une transmission régulière. La Savoie entre dans le champ après 1860 ; encore faut-il rattacher le candidat à la maison savoyarde, non à une lignée bugiste rectifiée en 1906.
+
+Ici, la chaîne de père en fils est claire — mais elle mène à des Pingon d’Aranc dont la qualité noble n’est pas établie, tandis que les seigneurs de Prangin portent encore messire et *de* au même siècle. Le jugement de 1906 change un nom. Il ne crée pas un auteur noble.
+
+---
+
+## Ce qu’il reste à lire
+
+Le mariage de 1789 est collationné (voir plus haut). Restent les actes de Joseph Marie et de Pierre, pour voir s’ils portent vraiment *de* au XIXe siècle ; la fin du jugement de 1906 — le dispositif d’accord et les pièces jointes — au greffe civil de Belley (sous-série **3 U** des Archives de l’Ain) ; l’ordonnance de 1975, si elle existe ; le décès du chanoine à Lagnieu ; et Foras, tome IV, pour dater l’extinction des branches Cusy, Prangin et Sallenôves. Sur l’acte de 1789 lui-même : confirmer le patronyme de la mère d’Agathe et le prénom exact de son père (*Claude* / *Pierre Claude*).
+
+Rien de tout cela ne rend, à lui seul, Jean ou Pierre recevables à l’ANF. Cela permet seulement d’écrire l’histoire de la greffe sans flou.
+
+---
+
+## Sources
+
+- Archives du Rhône, 1E2328–2397, fonds Pingon de Prangin (inventaire en ligne).  
+- Archives de l’Ain, sous-série 3 U, tribunal de Belley ; requête Jean Julien / Me Zina, 9 mai 1906 (scans dans `pieces/`).  
+- Archives de l’Ain, FRAD001_EC LOT2520 (Aranc 1787–1789), vue 108/118 = mariage 22 VI 1789 Augustin × Agathe ; cote inventaire 2 E 126 (`pieces/mariage-aranc-1789-*.webp`).  
+- Geneanet, arbre `lucile1950` (chaîne Aranc → Pierre-Joseph).  
+- Geneawiki, notice des curés de Bény (Jean Julien DE PINGON, 1916–1945).  
+- Noticia, notice *Pingon (de)*.  
+- Thierry Faure David-Nillet, notes publiées via la page des Archives départementales de l’Ain (Alexis †1764 ; présentation du jugement de 1906).  
+- Foras, *Armorial et nobiliaire de Savoie*, t. IV ; Mareschal / Muratore ; monographie Guichenon H 97 dans le même store.
+
+Les cotes Malte, l’arrêt de 1779 et les transcriptions Guichenon restent dans les fichiers techniques du dossier de travail : ils documentent la maison historique, non la branche vivante.
