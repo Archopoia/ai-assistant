@@ -12,7 +12,7 @@
   /** @type {Record<string, any>} */
   let byId = {};
   /** @type {Set<string>} */
-  let activeBranches = new Set(["aranc", "collateral"]);
+  let activeBranches = new Set(["aranc", "collateral", "aranc-medieval"]);
   let selectedId = null;
 
   const years = (p) => {
@@ -107,7 +107,18 @@
   }
 
   function collateralStrip() {
-    const extras = ["alexis-1702", "chanoine-lagnieu", "aime-vincent", "emmanuel-philibert"]
+    const extras = [
+      "francois-1424",
+      "pierre-secretaire",
+      "benoit-aranc",
+      "alexis-1702",
+      "chanoine-lagnieu",
+      "antoine-vicaire-1736",
+      "emmanuel-philibert",
+      "aime-vincent",
+      "gaspard-chanoine-lyon",
+      "marius-maire",
+    ]
       .map((id) => byId[id])
       .filter((p) => p && visible(p));
     return extras;

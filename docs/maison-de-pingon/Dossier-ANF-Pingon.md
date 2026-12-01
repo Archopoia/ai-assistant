@@ -24,7 +24,23 @@ En 1773, Aimé-Vincent-Gaspard de Pingon, comte de Sallenôves, se marie encore 
 
 ---
 
-## La lignée d’Aranc
+## Le nœud Aranc (XVe → XVIIIe)
+
+L’inventaire en ligne des Archives du Rhône pour le fonds **Pingon de Prangin** (1E2328–2397) tranche un point longtemps flou : *« La famille est originaire d’Aranc, en Bugey, comme l’attestent les documents conservés dans le fonds. »* Dans le carton des titres de famille (1E2328) figurent notamment :
+
+- une reconnaissance de terres par **François** ou **Pierre** de Pingon, « du lieu d’Aranc », aussi au nom du neveu **Pierre**, secrétaire ducal de Savoie ;
+- le **testament de 1424** de *noble* François de Pingon, d’Aranc, fils de Pierre damoiseau — legs au neveu Pierre (secrétaire ducal) et au frère Jean ; héritier Antoine ;
+- une vente à *noble* **Benoît** de Pingon, fils de feu *noble* Claude, d’un curtil et de prés à Aranc (Salagnye, Baratonière) ;
+- l’extrait mortuaire de *messire* **Augustin de Pingon**, chanoine de Lagnieu ;
+- une « généalogie de la maison de Pingon établie à Dôle… **fondatrice de la chapelle d’Aranc** ».
+
+La visite pastorale d’août **1655** (reprise par Ain Bugey Histoire) confirme sur place : la deuxième chapelle de l’église d’Aranc, sous le vocable de **saint Michel**, est possession de la « famille PINGON d’Aranc ». En 1736, un **Antoine Pingon**, vicaire de Corlier, assiste aux obsèques de Véronique de Grenaud dans l’église.
+
+Donc : **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**, et la maison titrée Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste dont une branche monte au service ducal, pendant qu’une autre (ou des homonymes) reste au village. Cela **ne prouve pas** que Joseph (1725) ou Claude François cultivateur descendent de François (1424). Entre les deux, la chaîne agnatique manque. Noticia range encore Jean-Louis / Jean-Julien dans une « famille homonyme non noble ».
+
+---
+
+## La lignée d’Aranc (vivante)
 
 Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues, Transcâble, Mécalac), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy). Ces dates viennent du croisement de l’arbre Geneanet de `lucile1950`, des notices nécrologiques (Figaro / DansNosCœurs) et, pour les fils, de la biographie de Jean et des registres d’entreprises.
 
