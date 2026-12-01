@@ -533,13 +533,16 @@
       "sex": "F",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Épouse d’Augustin (22 VI 1789). « demoiselle Agathe de pingon », mineure, fille de feu [Pierre] Claude… Dispense 3e degré de consanguinité (lettres patentes 17 VI 1789). Signe « agathe pingon ».",
+      "summary": "Épouse d’Augustin (22 VI 1789). Faust3 : fille de Claude Pingon (fils d’Alexis °1702) × Barbe Besson. Petite-fille du vice-châtelain Alexis — d’où la dispense de consanguinité au 3e degré avec Augustin (lignée Joseph). Corps de l’acte : demoiselle Agathe de pingon ; signature sans de.",
       "tags": [
-        "consanguinité 3e",
-        "1789"
+        "petite-fille Alexis",
+        "1789",
+        "3e degré",
+        "consanguinité 3e"
       ],
       "parents": [
-        "claude-agathe-pere"
+        "claude-fils-alexis",
+        "barbe-besson"
       ],
       "spouses": [
         "augustin-1761"
@@ -548,6 +551,7 @@
         "jean-marie"
       ],
       "sources": [
+        "Geneanet faust3",
         "LOT2520 vue 108"
       ]
     },
@@ -561,8 +565,9 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Père d’Agathe, déjà décédé en 1789. Lecture du prénom incertaine sur l’acte (Claude / Pierre Claude). La requête de 1906 dit Claude × Barbe Besson.",
+      "summary": "Identité incertaine sur le BMS 1789 (Claude / Pierre Claude). Faust3 pointe plutôt Claude fils d’Alexis comme père d’Agathe — à colliger sur l’acte.",
       "tags": [
+        "supersédé faust3",
         "lecture incertaine"
       ],
       "parents": [],
@@ -1131,14 +1136,18 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Fils d’Alexis × Louise Bied Chartron (faust3).",
+      "summary": "Fils d’Alexis × Louise Bied Chartron. Père d’Agathe (épouse 1789) selon faust3 — pont matrimonial entre ligne Alexis et ligne Joseph/Augustin.",
       "tags": [],
       "parents": [
         "alexis-1702",
         "louise-bied"
       ],
-      "spouses": [],
-      "children": [],
+      "spouses": [
+        "barbe-besson"
+      ],
+      "children": [
+        "agathe-pingon"
+      ],
       "sources": [
         "Geneanet faust3"
       ]
@@ -1257,6 +1266,32 @@
       "children": [],
       "sources": [
         "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "barbe-besson",
+      "given": "Barbe",
+      "family": "Besson",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Mère d’Agathe (faust3 / requête 1906). Fille de Joseph Besson × Jeanne Baptiste Michaud.",
+      "tags": [
+        "1906"
+      ],
+      "parents": [],
+      "spouses": [
+        "claude-fils-alexis"
+      ],
+      "children": [
+        "agathe-pingon"
+      ],
+      "sources": [
+        "Geneanet faust3",
+        "Requête 1906"
       ]
     }
   ],
