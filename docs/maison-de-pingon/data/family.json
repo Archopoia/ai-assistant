@@ -956,9 +956,11 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Ingénieur, industriel (grues, Transcâble, Mécalac)",
-      "summary": "Père de Claude, Pierre et Jean. Usage mondain du « de » au XXe siècle.",
+      "summary": "Père de Claude, Pierre et Jean. Fondateur des grues Pingon (années 1950) puis de Mécalac (1974/75, Annecy-le-Vieux) ; †1988. Ne pas confondre avec son fils Pierre °1952 (généalogiste / conférencier TCD 2022).",
       "tags": [
-        "vivante"
+        "vivante",
+        "Mécalac",
+        "industriel"
       ],
       "parents": [
         "clement"
@@ -968,6 +970,10 @@
         "claude-pj",
         "pierre-1952",
         "jean-1952"
+      ],
+      "sources": [
+        "Dossier ANF / monographie familiale",
+        "WP Mécalac ; grutiers.net (Pingon / Mécalac)"
       ]
     },
     {
@@ -1001,16 +1007,24 @@
       "place": "",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "",
-      "summary": "Fils de Pierre-Joseph. Porteur vivant du nom « de Pingon ».",
+      "occupation": "Chercheur indépendant (généalogie / histoire familiale)",
+      "summary": "Fils de Pierre-Joseph. Porteur vivant du nom « de Pingon ». Auteur de la communication TCD 16 IX 2022 « Emmanuel Philibert de Pingon : généalogie familiale et carrière professionnelle » (Zoom), devenue le chapitre d’ouverture du volume Peter Lang 2026 (éd. A. Corey) — sections « Fin de vie et descendance », « Descendance directe », « Descendance postérieure ». Source critique à colliger pour toute claim agnatique Aranc↔Cusy ; texte intégral pas encore lu ici.",
       "tags": [
-        "vivante"
+        "vivante",
+        "auteur",
+        "généalogie familiale",
+        "TCD 2022",
+        "Peter Lang 2026"
       ],
       "parents": [
         "pierre-joseph"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "sources": [
+        "TCD French Dept Research Newsletter 2022–23 (programme 15–17 IX 2022)",
+        "Peter Lang DOI 10.3726/b22895 — Corey (éd.), Emmanuel-Philibert de Pingon… (2026), TOC chapitre Pierre de Pingon"
+      ]
     },
     {
       "id": "jean-1952",

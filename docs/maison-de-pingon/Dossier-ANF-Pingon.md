@@ -52,7 +52,9 @@ Donc : **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés noble
 
 ## La lignée d’Aranc (vivante)
 
-Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues, Transcâble, Mécalac), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
+Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues Pingon, Transcâble, fondateur de **Mécalac**), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
+
+**Pierre (°1952)** — chercheur indépendant sur la maison titrée. Communication Trinity College Dublin, 16 IX 2022 : « Emmanuel Philibert de Pingon : généalogie familiale et carrière professionnelle ». Chapitre d’ouverture du volume A. Corey (éd.), *Emmanuel-Philibert de Pingon (1525–1582) et son temps*, Peter Lang, 2026 (DOI 10.3726/b22895), avec sections « Descendance directe » / « **Descendance postérieure** ». **À colliger en priorité** pour toute claim de raccord Aranc vivante ↔ Cusy/Prangin ; le texte intégral n’est pas encore lu dans ce dossier — ne pas le confondre avec une preuve ANF tant que les pièces citées n’ont pas été contrôlées.
 
 La chaîne Geneanet (faust3 / lucile1950) remonte à Aranc : **Joseph Pingon, marchand**, × Thérèse Mollie → Claude François × Suzanne Geneviève Cattin (**mariage à Jujurieux le 28 VIII 1758**, faust3) → Augustin (°4 VII 1761) × Agathe (22 VI 1789) → Jean Marie → Jean-Louis (1825–1905) × Claudine Henriette Brunet → Jean Aimé Élysée (1854–1893) et **Jean Julien** (°19 XI 1860) → Clément → Pierre-Joseph.
 
