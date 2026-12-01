@@ -8,15 +8,24 @@
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
       "Requête Belley 9 V 1906 (Me Zina / Jean Julien)",
       "Geneanet lucile1950",
-      "AD Rhône 1E2328–2397 (Pingon de Prangin) — inventaire : origine Aranc, testament 1424",
+      "AD Rhône 1E2328–2397 (Pingon de Prangin) — inventaire : origine Aranc, testament 1424 ; baptême Claude-Antoine Étrepigney 1698 ; généalogie Dôle / chapelle",
+      "Arrêt Turin 19 I 1779 (IA VEAE082423) — François d’Aranc → Dôle ; Michel chapelain 1457",
       "Ain Bugey Histoire — chapelle Saint-Michel (visite 1655)",
       "Geneawiki Aranc — maires Marius & Édouard Pingon",
       "Guichenon H 97 / Foras / Mareschal–Muratore",
       "Noticia — distinction maison 1522 / « homonyme non noble »",
       "Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin Jujurieux 1758; Joseph marchand)",
       "Noticia fiche Pingon (de) — anobli 1522 / maintenue 1669 / Malte 1737 ; fiche non vérifiée ; famille homonyme non noble",
-      "Foras via WP Armorial Savoie — Pingon-Cusy éteinte 1819",
-      "Inventaire Cusy IA74002481 — achat 10 III 1560, fief 12 III 1563"
+      "Foras via WP Armorial Savoie — Pingon-Cusy éteinte 1819 ; armes d’azur à fasce d’or (cadette pointes d’argent) ; devise Soli Deo Gloria",
+      "État de Savoie PDF armoiries — confirmation blason Pingon / titres Sallenôves Cusy Prangin",
+      "Rietstap Armorial général — variante Pingon écartelé en sautoir (à croiser Foras t. IV)",
+      "Inventaire Cusy IA74002481 — achat 10 III 1560, fief 12 III 1563",
+      "Geneanet dubreuil — Jean×Nalliod / Claude François praticien 1653 ; AVG †1819 Genève ; alias Pigoz ; Antoine 1680–1746 ; Claude×Savey",
+      "Man8rove — Aimé-Vincent-Gaspard †1819 Geneva ; portrait Dupra 1774",
+      "Martyrologe Goussancourt 1643 — Frère Antoine Pingon †1551 (Malte)",
+      "Faure David-Nillet — Antoine °28 II 1680 fils d’Estienne laboureur ; Antoine-François °1763 †Neyron 1802",
+      "Wikisource Grand dictionnaire historique 1759 — Hyacinthe × Malyvert ; frère Marie-Hyacinthe chevalier de Malte / Fluillets",
+      "Geneanet dubreuil — forme PINGON MATHIEU PIGOZ ; Joseph ← Claude × Galeroz ; Antoine 1680–1746 ; remariage Claude × Marie Savey"
     ]
   },
   "branches": [
@@ -30,7 +39,7 @@
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
       "color": "#2f5d50",
-      "note": "Chaîne documentée jusqu’à Joseph × Mollie (1725). Particule en BMS 1789, reprise civile 1906. Pas de pont agnatique prouvé vers 1424/Cusy."
+      "note": "lucile1950 : Joseph ← Claude °1668 × Anne (Galeroz) Jasseron ← Étienne †1705 ← Jean-Antoine (×1644). Faust3 omet les parents de Joseph. Particule BMS 1789 ; Belley 1906. Pas de pont agnatique prouvé vers Cusy."
     },
     {
       "id": "savoy",
@@ -42,7 +51,13 @@
       "id": "collateral",
       "label": "Collatéraux d’Aranc",
       "color": "#4a5d73",
-      "note": "Alexis vice-châtelain, Agathe (épouse 1789), chanoine de Lagnieu, Antoine vicaire 1736 — même monde arancien."
+      "note": "Alexis vice-châtelain, Agathe (épouse 1789), chanoine de Lagnieu, Antoine °1680 / vicaire 1736, praticiens XVIIe (Jean×Nalliod) — même monde arancien."
+    },
+    {
+      "id": "dole",
+      "label": "Cadette Franche-Comté (Dôle / Étrepigney)",
+      "color": "#5c4a3a",
+      "note": "Arrêt 1779 : postérité de François d’Aranc « subsiste encore à Dôle ». 1E2328 : baptême Claude-Antoine °1698 Étrepigney (Jura, arr. Dole). ≠ ligne Pigoz vivante."
     }
   ],
   "people": [
@@ -111,17 +126,21 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "",
-      "summary": "Frère de François, cité au testament de 1424.",
+      "summary": "Frère de François (testament 1424). Selon arrêt 1779 = père de Pierre secrétaire et chef de la branche Savoie / Prangin (« aînée » après extinction Aix).",
       "tags": [
-        "1424"
+        "1424",
+        "arrêt 1779"
       ],
       "parents": [
         "pierre-damoiseau"
       ],
       "spouses": [],
-      "children": [],
+      "children": [
+        "pierre-secretaire"
+      ],
       "sources": [
-        "AD Rhône 1E2328"
+        "AD Rhône 1E2328",
+        "Arrêt Turin 19 I 1779"
       ]
     },
     {
@@ -135,16 +154,20 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie",
-      "summary": "Neveu de François (1424). Pont social vers le service ducal — lignée qui mène, selon l’inventaire, à Prangin / Cusy.",
+      "summary": "Fils de Jean (frère de François) selon arrêt 1779 ; neveu de François (1424 / 1445). Donation 29 I 1457 à Michel chapelain d’Aranc. Pont vers Prangin / Cusy.",
       "tags": [
         "secrétaire ducal",
-        "pont Savoie"
+        "pont Savoie",
+        "1457"
       ],
-      "parents": [],
+      "parents": [
+        "jean-frere-francois"
+      ],
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône 1E2328"
+        "AD Rhône 1E2328",
+        "Arrêt Turin 19 I 1779"
       ]
     },
     {
@@ -158,17 +181,149 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "",
-      "summary": "Fils et héritier universel de François (testament 1424).",
+      "summary": "Fils et héritier universel de François (testament 1424). Cm 3 I 1437 × Jeanne de Lyobard (Chabodi not. ; arrêt 1779).",
       "tags": [
-        "1424"
+        "1424",
+        "1437"
       ],
       "parents": [
         "francois-1424"
       ],
+      "spouses": [
+        "jeanne-lyobard"
+      ],
+      "children": [],
+      "sources": [
+        "AD Rhône 1E2328",
+        "Arrêt Turin 19 I 1779"
+      ]
+    },
+    {
+      "id": "jeanne-lyobard",
+      "given": "Jeanne",
+      "family": "de Lyobard",
+      "birth": "",
+      "death": "",
+      "place": "Bugey",
+      "sex": "F",
+      "branch": "aranc-medieval",
+      "occupation": "",
+      "summary": "Épouse d’Antoine de Pingon d’Aranc (cm 3 I 1437).",
+      "tags": [
+        "1437"
+      ],
+      "parents": [],
+      "spouses": [
+        "antoine-fils-francois"
+      ],
+      "children": [],
+      "sources": [
+        "Arrêt Turin 19 I 1779"
+      ]
+    },
+    {
+      "id": "michel-chapelain-1457",
+      "given": "Michel",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Chapelain d’Aranc",
+      "summary": "Bénéficiaire d’une donation de Pierre secrétaire (Chapuis not., 29 I 1457 ; arrêt 1779). Présence Pingon à la chapellenie d’Aranc au XVe — parallèle institutionnel à Saint-Michel 1655/1661. Filiation vers Pigoz non établie.",
+      "tags": [
+        "1457",
+        "chapellenie",
+        "levier"
+      ],
+      "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône 1E2328"
+        "Arrêt Turin 19 I 1779"
+      ]
+    },
+    {
+      "id": "jean-baptiste-etrepigney",
+      "given": "Jean-Baptiste",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Étrepigney (Jura, arr. Dole)",
+      "sex": "M",
+      "branch": "dole",
+      "occupation": "",
+      "summary": "Père de Claude-Antoine (bapt. 1698 Étrepigney). Extrait baptistaire dans AD Rhône 1E2328 — ancre documentaire de la cadette Franche-Comté / Dôle (arrêt 1779). À colliger BMS AD Jura.",
+      "tags": [
+        "1698",
+        "Étrepigney",
+        "Dôle",
+        "1E2328"
+      ],
+      "parents": [],
+      "spouses": [
+        "francoise-leschenard"
+      ],
+      "children": [
+        "claude-antoine-1698"
+      ],
+      "sources": [
+        "AD Rhône 1E2328 inventaire"
+      ]
+    },
+    {
+      "id": "francoise-leschenard",
+      "given": "Françoise",
+      "family": "Leschenard",
+      "birth": "",
+      "death": "",
+      "place": "Étrepigney / Franche-Comté",
+      "sex": "F",
+      "branch": "dole",
+      "occupation": "",
+      "summary": "Mère de Claude-Antoine de Pingon (bapt. 1698 Étrepigney).",
+      "tags": [
+        "1698"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-baptiste-etrepigney"
+      ],
+      "children": [
+        "claude-antoine-1698"
+      ],
+      "sources": [
+        "AD Rhône 1E2328 inventaire"
+      ]
+    },
+    {
+      "id": "claude-antoine-1698",
+      "given": "Claude-Antoine",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1698",
+      "death": "",
+      "place": "Étrepigney (Jura)",
+      "sex": "M",
+      "branch": "dole",
+      "occupation": "",
+      "summary": "Baptisé 1698 à Étrepigney (curé) ; fils de Jean-Baptiste × Françoise Leschenard. Extrait dans titres de famille 1E2328. Candidat pour remonter vers François d’Aranc / Dôle 1779 (Augustin Charles & sœurs).",
+      "tags": [
+        "1698",
+        "Étrepigney",
+        "cadette Dôle"
+      ],
+      "parents": [
+        "jean-baptiste-etrepigney",
+        "francoise-leschenard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "AD Rhône 1E2328 inventaire"
       ]
     },
     {
@@ -287,27 +442,85 @@
     },
     {
       "id": "hiacynthe-sallenoves",
-      "given": "Hiacynthe",
+      "given": "Marie-François-Hyacinthe (Hiacynthe)",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
-      "death": "avant 1773",
-      "place": "Sallenôves",
+      "birth": "1720",
+      "death": "1773",
+      "place": "Annecy → Rully / Sallenôves",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier, comte de Sallenôves",
-      "summary": "Père d’Aimé-Vincent-Gaspard (contrat 1773). Marié à Louise-Catherine de Malyvert.",
+      "summary": "Père d’Aimé-Vincent-Gaspard (AD Rhône / Man8rove / Wikisource 1759). Marié à Louise-Catherine de Malyvert de Conflans. Wikisource 1759 le distingue de son frère Marie-Hyacinthe, chevalier de Malte / commandeur des Fluillets — la claim Noticia « Malte 1737 » vise ce frère, pas le père d’AVG. Dubreuil fusionne parfois les deux sous Hyacinthe °1720.",
       "tags": [
         "Sallenôves",
-        "1773"
+        "Malyvert",
+        "1759"
       ],
       "parents": [],
-      "spouses": [],
+      "spouses": [
+        "louise-malyvert"
+      ],
       "children": [
         "aime-vincent"
       ],
       "sources": [
-        "AD Rhône 1E2328"
+        "AD Rhône 1E2328",
+        "Wikisource Dict. hist. 1759 Pingon",
+        "Geneanet dubreuil",
+        "Man8rove"
+      ]
+    },
+    {
+      "id": "marie-hyacinthe-malte",
+      "given": "Marie-Hyacinthe",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie / Bresse",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Chevalier de Malte ; capitaine de galères ; commandeur des Fluillets (Bresse)",
+      "summary": "Frère d’Hyacinthe × Malyvert et de Gaspard chanoine-comte de Lyon (Wikisource Grand dictionnaire historique, 1759, d’après mémoires de famille). Candidat direct de la « preuve Malte 1737 » Noticia / commandeur Fluillets. Celibat religieux de Malte — hors lignée AVG.",
+      "tags": [
+        "Malte",
+        "1737?",
+        "Fluillets",
+        "Noticia"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Wikisource Dict. hist. 1759 Pingon"
+      ]
+    },
+    {
+      "id": "louise-malyvert",
+      "given": "Louise-Catherine",
+      "family": "Malyvert",
+      "particle": "de",
+      "birth": "1721",
+      "death": "",
+      "place": "Conflans / Sallenôves",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Dame de Conflans",
+      "summary": "Épouse d’Hiacynthe ; mère d’Aimé-Vincent-Gaspard (Man8rove / dubreuil). La famille Malivert tient aussi Sallenove vers 1750 (contamine-sarzin).",
+      "tags": [
+        "Conflans"
+      ],
+      "parents": [],
+      "spouses": [
+        "hiacynthe-sallenoves"
+      ],
+      "children": [
+        "aime-vincent"
+      ],
+      "sources": [
+        "Man8rove",
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -315,22 +528,27 @@
       "given": "Gaspard",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1718",
+      "birth": "1718-02-06",
       "death": "après 1790",
       "place": "Lyon → Savoie",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Chanoine-comte de Lyon ; chamarier (1779) ; vicaire général de Vienne",
-      "summary": "Cœur du fonds 1E Rhône. Arrêté puis réfugié en Savoie en décembre 1790. Fin documentaire Ancien Régime de la maison titrée.",
+      "occupation": "Chanoine-comte de Lyon ; aumônier du roi de Sardaigne ; chamarier",
+      "summary": "Olivier (reliures armoriées) : fils d’Antoine × Gabrielle-Madeleine d’Arestel ; °6 II 1718 ; chanoine-comte Lyon 12 XI 1742 ; VG Cluse 1750 ; prieur Bard 1752 ; VG Vienne 1754 ; abbé St-Sauveur Blaye 1763 ; prieur Talard + aumônier roi Sardaigne 1765 ; grand-prêtre Lyon 1774 ; 1er aumônier & conseiller 1779 ; chamarier Lyon 1 XII 1779 ; VG Lyon 1788 ; arrêté puis réfugié Savoie XII 1790. Oncle d’AVG dans le dossier armes 1779 (Mola). Armes reliure : d’azur à la fasce d’or. Cœur du fonds 1E Rhône.",
       "tags": [
+        "1718",
+        "1779",
         "1790",
-        "Lyon"
+        "Lyon",
+        "aumônier"
       ],
       "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône inventaire Pingon de Prangin"
+        "Olivier Manuel reliures armoriées sér. 5 (IA manueldelamateur05oliv)",
+        "AD Rhône inventaire Pingon de Prangin",
+        "Wikisource Dict. hist. 1759"
       ]
     },
     {
@@ -343,10 +561,11 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Vice-châtelain du marquisat de Rougemont ; marchand",
-      "summary": "Né 17 VII 1702 à Aranc (faust3). Fils de Claude Pingon × Anne Jasseron. Vice-châtelain du marquisat de Rougemont ; marchand ; noyé 1764 (TFDN). Neveu chanoine Augustin au convoi. Lignée Étienne → Claude — distincte de Joseph × Mollie sur faust3.",
+      "summary": "Né 17 VII 1702 à Aranc (faust3). Fils de Claude Pingon °1668 × Anne Jasseron. Vice-châtelain du marquisat de Rougemont ; marchand ; noyé 1764 (TFDN). lucile1950 : frère / demi-frère de Joseph (marchand × Mollie) — même père Claude. Grand-père d’Agathe (épouse 1789).",
       "tags": [
         "vice-châtelain",
-        "Rougemont"
+        "Rougemont",
+        "frère Joseph?"
       ],
       "parents": [
         "claude-alexis-pere",
@@ -361,6 +580,7 @@
       ],
       "sources": [
         "Geneanet faust3",
+        "Geneanet lucile1950",
         "TFDN"
       ]
     },
@@ -391,23 +611,81 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Marchand (Geneanet faust3)",
-      "summary": "Souche documentée de la lignée vivante. Marié à Thérèse Mollie ; père de Claude François. Faust3 : marchand (pas cultivateur). Parents non renseignés sur faust3 — le lien « demi-frère d’Alexis » (lucile1950) n’est pas confirmé ici.",
+      "occupation": "Marchand",
+      "summary": "Marié en 1725 à Vieu-d’Izenave avec Thérèse Mollie (lucile1950 : 18 VI ; dubreuil). Marchand. Forme d’état civil sur dubreuil : PINGON MATHIEU PIGOZ. Parents (lucile1950 + dubreuil) : Claude °1668 × Anne Galeroz Jasseron †1706 — frère d’Alexis °1702. Enfants dubreuil : Claude François 1729–1799, Claude François 1732, André 1735. Faust3 omet les parents. À colliger BMS Vieu-d’Izenave (AD Ain catalogue commune).",
       "tags": [
-        "faust3",
+        "lucile1950",
+        "dubreuil",
+        "Pigoz",
         "1725",
         "marchand",
-        "souche Aranc"
+        "à colliger"
       ],
-      "parents": [],
+      "parents": [
+        "claude-alexis-pere",
+        "anne-jasseron"
+      ],
       "spouses": [
         "therese-mollie"
       ],
       "children": [
-        "claude-francois"
+        "claude-francois",
+        "claude-francois-1732",
+        "andre-1735"
       ],
       "sources": [
+        "Geneanet lucile1950",
+        "Geneanet dubreuil",
         "Geneanet faust3"
+      ]
+    },
+    {
+      "id": "claude-francois-1732",
+      "given": "Claude François",
+      "family": "Pingon",
+      "birth": "1732",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Fils de Joseph × Mollie selon dubreuil (PINGON MATHIEU PIGOZ). Homonyme cadet du cultivateur °1729 — à ne pas confondre.",
+      "tags": [
+        "dubreuil",
+        "homonyme"
+      ],
+      "parents": [
+        "joseph-mollie",
+        "therese-mollie"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "andre-1735",
+      "given": "André",
+      "family": "Pingon",
+      "birth": "1735",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Fils de Joseph × Mollie (dubreuil).",
+      "tags": [
+        "dubreuil"
+      ],
+      "parents": [
+        "joseph-mollie",
+        "therese-mollie"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -416,18 +694,28 @@
       "family": "Mollie",
       "birth": "",
       "death": "",
-      "place": "Aranc",
+      "place": "Corcelles / Vieu-d’Izenave",
       "sex": "F",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse de Joseph Pingon (mariage 1725).",
-      "tags": [],
+      "summary": "« De Corcelles » (dubreuil) ; × Joseph Pingon Mathieu Pigoz en 1725 à Vieu-d’Izenave (lucile1950 : 18 VI). Même hameau que Félix Pigoz laboureur. Enfants dubreuil : CF 1729–1799, CF 1732, André 1735. Acte : AD Ain LOT114983 (1721–1726).",
+      "tags": [
+        "1725",
+        "Corcelles",
+        "dubreuil"
+      ],
       "parents": [],
       "spouses": [
         "joseph-mollie"
       ],
       "children": [
-        "claude-francois"
+        "claude-francois",
+        "claude-francois-1732",
+        "andre-1735"
+      ],
+      "sources": [
+        "Geneanet lucile1950",
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -455,6 +743,7 @@
       ],
       "children": [
         "augustin-1761",
+        "antoine-francois-1763",
         "joseph-marie-1787",
         "jean-baptiste-cf",
         "mamert-cf",
@@ -462,7 +751,34 @@
       ],
       "sources": [
         "Mariage Aranc 22 VI 1789",
-        "Geneanet faust3"
+        "Geneanet faust3",
+        "Faure David-Nillet (14 enfants)"
+      ]
+    },
+    {
+      "id": "antoine-francois-1763",
+      "given": "Antoine François",
+      "family": "Pingon",
+      "birth": "1763-08-12",
+      "death": "1802-04-27",
+      "place": "Aranc → Neyron (Rhône)",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "3e des ~14 enfants de Claude François × Cattin (Faure). Noyé dans le Rhône à Neyron le 27 IV 1802 (AD Ain / Faure) — même motif de noyade que le collatéral Alexis en 1764.",
+      "tags": [
+        "noyade",
+        "1802"
+      ],
+      "parents": [
+        "claude-francois",
+        "suzanne-cattin"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Faure David-Nillet",
+        "AD Ain (acte Neyron cité)"
       ]
     },
     {
@@ -787,9 +1103,11 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Ingénieur, industriel (grues, Transcâble, Mécalac)",
-      "summary": "Père de Claude, Pierre et Jean. Usage mondain du « de » au XXe siècle.",
+      "summary": "Père de Claude, Pierre et Jean. Fondateur des grues Pingon (années 1950) puis de Mécalac (1974/75, Annecy-le-Vieux) ; †1988. Ne pas confondre avec son fils Pierre °1952 (généalogiste / conférencier TCD 2022).",
       "tags": [
-        "vivante"
+        "vivante",
+        "Mécalac",
+        "industriel"
       ],
       "parents": [
         "clement"
@@ -799,6 +1117,10 @@
         "claude-pj",
         "pierre-1952",
         "jean-1952"
+      ],
+      "sources": [
+        "Dossier ANF / monographie familiale",
+        "WP Mécalac ; grutiers.net (Pingon / Mécalac)"
       ]
     },
     {
@@ -832,16 +1154,26 @@
       "place": "",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "",
-      "summary": "Fils de Pierre-Joseph. Porteur vivant du nom « de Pingon ».",
+      "occupation": "Chercheur indépendant (généalogie / histoire familiale)",
+      "summary": "Fils de Pierre-Joseph ; oncle de Hugues. Remplace Hugues au colloque TCD 16 IX 2022 (Zoom) : « généalogie familiale et carrière professionnelle », chapitre Peter Lang 2026 (« Descendance postérieure »). PDF paywall ; Pingon-Colloque.pdf en Gmail Sent non encore colligé ici.",
       "tags": [
-        "vivante"
+        "vivante",
+        "auteur",
+        "généalogie familiale",
+        "TCD 2022",
+        "Peter Lang 2026"
       ],
       "parents": [
         "pierre-joseph"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "sources": [
+        "TCD French Dept Research Newsletter 2022–23",
+        "Peter Lang DOI 10.3726/b22895 (paywall)",
+        "Gmail Corey thread 29–31 VIII 2022 ; attachment Pingon - Colloque.pdf (Sent)",
+        "pieces/sources/README.md"
+      ]
     },
     {
       "id": "jean-1952",
@@ -875,7 +1207,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Secrétaire ducal, bourgeois de Chambéry",
-      "summary": "Père d’Emmanuel-Philibert. Marié en secondes noces à Françoise de Chabeu.",
+      "summary": "Père d’Emmanuel-Philibert et d’Antoine (Malte 1549). Marié en secondes noces à Françoise de Chabeu.",
       "tags": [
         "historique"
       ],
@@ -884,7 +1216,8 @@
         "francoise-chabeu"
       ],
       "children": [
-        "emmanuel-philibert"
+        "emmanuel-philibert",
+        "antoine-malte-1549"
       ]
     },
     {
@@ -897,14 +1230,15 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "",
-      "summary": "Seconde épouse de Louis II ; mère de Filiberto.",
+      "summary": "Seconde épouse de Louis II ; mère de Filiberto et d’Antoine chevalier de Malte.",
       "tags": [],
       "parents": [],
       "spouses": [
         "louis-ii"
       ],
       "children": [
-        "emmanuel-philibert"
+        "emmanuel-philibert",
+        "antoine-malte-1549"
       ]
     },
     {
@@ -983,72 +1317,398 @@
       "particle": "de",
       "birth": "1748",
       "death": "1819",
-      "place": "Prangin / Sallenôves",
+      "place": "Feuillasse / Genève",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Prangin",
-      "summary": "Marié en 1773 à Marie-Catherine de Bernard de Montessus. Fils d’Hiacynthe. Selon Foras (WP Armorial), branche Pingon-Cusy éteinte en 1819 — Aimé-Vincent-Gaspard (1748–1819) cité comme dernier mâle de cette branche (à confirmer sur acte).",
+      "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Prangin ; officier dragons",
+      "summary": "Fils d’Hiacynthe × Malyvert. Mariages Montessus 1773/76 ; Benoit de La Prunarède 1802. †1819 Genève. Portrait Dupra 1774. Foras extinction Cusy 1819. °1748 vs 1753. Identifié au « Gaspard Vincent de Pingon de Prangin » du dossier armes 19 I 1779 (Mola) : pétition avec son oncle Gaspard (aumônier / chanoine, Olivier) pour enregistrer d’azur à la fasce d’or pleine après extinction de l’aînée.",
       "tags": [
         "1773",
         "Prangin",
         "Foras",
-        "extinction 1819"
+        "extinction 1819",
+        "Genève"
       ],
       "parents": [
-        "hiacynthe-sallenoves"
+        "hiacynthe-sallenoves",
+        "louise-malyvert"
       ],
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône 1E2328"
+        "AD Rhône 1E2328",
+        "Man8rove",
+        "Geneanet dubreuil",
+        "Devos Revue savoisienne 1994",
+        "contamine-sarzin Sallenove"
       ]
     },
     {
       "id": "etienne-pingon",
-      "given": "Étienne",
+      "given": "Étienne (Estienne)",
       "family": "Pingon",
       "birth": "",
-      "death": "",
+      "death": "1705",
       "place": "Aranc",
       "sex": "M",
-      "branch": "collateral",
-      "occupation": "",
-      "summary": "Marié à Jeanne Antoinette Naillod (†1706). Père de Claude (mariage 1691). Souche Geneanet faust3 de la ligne Alexis — plus ancienne que Joseph sur cet arbre, sans parents connus.",
+      "branch": "aranc",
+      "occupation": "Laboureur ; tailleur (lucile1950)",
+      "summary": "Forme dubreuil : PINGON MATHIEU PIGOZ. ×1666 Jeanne Antoinette Nalliod Lange. Père de Claude °1668 et Antoine prêtre 1680–1746. Frères Félix (Corcelles) et Joseph (†1687). Chaîne Geneanet jusqu’à Jean Pigoz — pas encore BMS.",
       "tags": [
-        "faust3",
-        "pré-1700"
+        "lucile1950",
+        "dubreuil",
+        "Pigoz",
+        "pré-1700",
+        "laboureur",
+        "1666"
       ],
-      "parents": [],
+      "parents": [
+        "jean-antoine-pingon",
+        "anne-morrier"
+      ],
       "spouses": [
         "jeanne-naillod"
       ],
       "children": [
-        "claude-alexis-pere"
+        "claude-alexis-pere",
+        "antoine-1680"
       ],
       "sources": [
-        "Geneanet faust3"
+        "Geneanet lucile1950",
+        "Geneanet dubreuil",
+        "Geneanet faust3",
+        "Faure David-Nillet (Antoine 1680)"
+      ]
+    },
+    {
+      "id": "jean-pigoz",
+      "given": "Jean",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Père de Jean-Antoine (dubreuil oc=2). Plafond agnatique actuel de la ligne vivante : parents absents sur Geneanet ; épouse non nommée. Distinct du Jean×Maygre 1662 (fils de Pierre×David) et du greffier Jean×Nalliod. Priorité : BMS Aranc pré-1644 + sœur Jeanne Louise + testa fils 1648.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "plafond agnatique",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "jean-antoine-pingon"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "jean-antoine-pingon",
+      "given": "Jean-Antoine",
+      "family": "Pingon",
+      "birth": "",
+      "death": "avant 1666",
+      "place": "Aranc / Boyeux-Saint-Jérôme",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Recteur de la chapelle (1661) ; tailleur d’habits ; laboureur",
+      "summary": "Forme dubreuil : PINGON PIGOZ. ×1644 à Boyeux-Saint-Jérôme Anne Morrier Mathieu Grand Benoit (cm notaire Rivat). Fils de Jean Pigoz. Note clé : « recteur de la chapelle en 1661 » — même chapelle Saint-Michel dite possession de la « famille Pingon d’Aranc » (visite 1655). Testa 1648 ; frère de Jeanne Louise. Enfants : Félix, Joseph, Étienne†1705… Pont institutionnel fort vers la souche de la chapelle / fonds Prangin — filiation agnatique encore à prouver par actes.",
+      "tags": [
+        "lucile1950",
+        "dubreuil",
+        "Pigoz",
+        "chapelle 1661",
+        "1644",
+        "pont chapelle"
+      ],
+      "parents": [
+        "jean-pigoz"
+      ],
+      "spouses": [
+        "anne-morrier"
+      ],
+      "children": [
+        "felix-pigoz",
+        "joseph-1649",
+        "etienne-pingon"
+      ],
+      "sources": [
+        "Geneanet lucile1950",
+        "Geneanet dubreuil",
+        "AD Ain 3 E 1774 (Rivat Charles, Boyeux, 1644–1646) — cm à colliger"
+      ]
+    },
+    {
+      "id": "anne-morrier",
+      "given": "Anne",
+      "family": "Morrier Mathieu",
+      "birth": "1612",
+      "death": "1690",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Épouse de Jean-Antoine Pingon (×1644). Forme dubreuil : Morrier Mathieu Grand Benoit. Parents : Claude Morrier × Clauda Tenand. †1690.",
+      "tags": [
+        "lucile1950",
+        "dubreuil"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-antoine-pingon"
+      ],
+      "children": [
+        "felix-pigoz",
+        "joseph-1649",
+        "etienne-pingon"
+      ],
+      "sources": [
+        "Geneanet lucile1950",
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "felix-pigoz",
+      "given": "Félix",
+      "family": "Pingon",
+      "birth": "1644",
+      "death": "1694",
+      "place": "Aranc (Corcelles)",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Laboureur de Corcelles",
+      "summary": "Frère aîné d’Étienne (dubreuil, Pigoz). Testa 1670. Unions : Félize Michaud 1681 ; Benoite Vincent 1685 ; Anthelma Michaud. Collatéral de la ligne Joseph — même Jean-Antoine.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "Corcelles"
+      ],
+      "parents": [
+        "jean-antoine-pingon",
+        "anne-morrier"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "joseph-1649",
+      "given": "Joseph",
+      "family": "Pingon",
+      "birth": "1649",
+      "death": "1687",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Laboureur",
+      "summary": "Frère d’Étienne (dubreuil Pigoz ; db8912 : °30 XI 1650 × Pierrette Vital 5 IX 1676 Lantenay †22 VI 1687). Homonyme à ne pas confondre avec Joseph marchand × Mollie 1725.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "homonyme"
+      ],
+      "parents": [
+        "jean-antoine-pingon",
+        "anne-morrier"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil",
+        "Geneanet db8912"
+      ]
+    },
+    {
+      "id": "antoine-1680",
+      "given": "Antoine",
+      "family": "Pingon",
+      "birth": "1680-02-28",
+      "death": "1746",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Prêtre ; vicaire de Corlier (piste 1736)",
+      "summary": "Né 28 II 1680 à Aranc, fils d’Estienne laboureur (Faure). Dubreuil : Antoine PINGON MATHIEU PIGOZ 1680–1746, frère de Claude °1668 (donc oncle de Joseph et Alexis), sans alliance. Candidat fort pour le vicaire de Corlier aux obsèques Grenaud 6 IV 1736 (âge ~56).",
+      "tags": [
+        "prêtre",
+        "1680",
+        "1746",
+        "Corlier?",
+        "Pigoz"
+      ],
+      "parents": [
+        "etienne-pingon",
+        "jeanne-naillod"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Faure David-Nillet",
+        "Geneanet dubreuil",
+        "ain-bugey-histoire (vicaire 1736)"
+      ]
+    },
+    {
+      "id": "marie-savey",
+      "given": "Marie",
+      "family": "Savey",
+      "birth": "vers 1677",
+      "death": "1739",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Seconde épouse de Claude Pingon °1668 après † Anne Galeroz 1706 (dubreuil). Enfants : Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721 — demi-frères/sœurs de Joseph et Alexis.",
+      "tags": [
+        "dubreuil",
+        "remariage"
+      ],
+      "parents": [],
+      "spouses": [
+        "claude-alexis-pere"
+      ],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "jean-pingon-greffier",
+      "given": "Jean",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc / Châtillon",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Greffier curial, baronnie de Châtillon",
+      "summary": "Père de Claude François praticien (mariage 1653). Époux de Pernette Nalliod (dubreuil). Presence documentée du nom Pingon à Aranc au milieu du XVIIe — hors noblesse titrée, monde des greffiers/praticiens.",
+      "tags": [
+        "XVIIe",
+        "greffier",
+        "dubreuil"
+      ],
+      "parents": [],
+      "spouses": [
+        "pernette-nalliod"
+      ],
+      "children": [
+        "claude-francois-praticien"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "pernette-nalliod",
+      "given": "Pernette",
+      "family": "Nalliod",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse de Jean Pingon greffier (dubreuil). Même patronyme (variante) que Jeanne Antoinette Naillod, épouse d’Étienne — piste onomastique à colliger, pas une filiation.",
+      "tags": [
+        "Nalliod",
+        "XVIIe"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-pingon-greffier"
+      ],
+      "children": [
+        "claude-francois-praticien"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "claude-francois-praticien",
+      "given": "Claude François",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc / Châtillon-Varey",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Praticien d’Aranc ; curial de Châtillon-Cornelle ; greffier ; recteur de chapelle (1709)",
+      "summary": "Marié en 1653 à Saint-Jean-le-Vieux avec Anne Thollomond (acte notarial, dubreuil). Enfants : Marie (1657), Pierre (1660), Justine. Notes dubreuil : « recteur de la chapelle en 1709, frère de François, demeure Châtillon et Varey, greffier ». Ne pas confondre avec Claude François × Cattin (1729–1799).",
+      "tags": [
+        "praticien",
+        "1653",
+        "chapelle",
+        "ne pas confondre"
+      ],
+      "parents": [
+        "jean-pingon-greffier",
+        "pernette-nalliod"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "antoine-malte-1549",
+      "given": "Antoine",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "1551",
+      "place": "Malte / Levant",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Chevalier de Malte (langue d’Auvergne)",
+      "summary": "E-rara / Mémoires : « Antoine de Pingon, Chevalier de Malte en 1549 », fils de Louis de Pingon × Françoise de Chabeu (donc frère d’Emmanuel-Philibert). Martyrologe Goussancourt (1643) : Frère Antoine Pingon tué contre les Turcs en 1551. Preuves de Malte de la maison titrée = 1548–1549, distinctes de la « preuve 1737 » (Marie-Hyacinthe).",
+      "tags": [
+        "Malte",
+        "1549",
+        "1551"
+      ],
+      "parents": [
+        "louis-ii"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "e-rara Mémoires",
+        "Martyrologe Goussancourt 1643"
       ]
     },
     {
       "id": "jeanne-naillod",
       "given": "Jeanne Antoinette",
-      "family": "Naillod",
+      "family": "Nalliod Lange (Naillod)",
       "birth": "",
       "death": "1706",
       "place": "Aranc",
       "sex": "F",
-      "branch": "collateral",
+      "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse d’Étienne Pingon ; †1706 (faust3).",
-      "tags": [],
+      "summary": "Épouse d’Étienne Pingon (×1666 lucile1950) ; †1706 (faust3). Variantes Nalliod / Naillod / Nalliod Lange.",
+      "tags": [
+        "1666"
+      ],
       "parents": [],
       "spouses": [
         "etienne-pingon"
       ],
       "children": [
-        "claude-alexis-pere"
+        "claude-alexis-pere",
+        "antoine-1680"
       ],
       "sources": [
+        "Geneanet lucile1950",
         "Geneanet faust3"
       ]
     },
@@ -1056,50 +1716,63 @@
       "id": "claude-alexis-pere",
       "given": "Claude",
       "family": "Pingon",
-      "birth": "",
+      "birth": "1668",
       "death": "",
-      "place": "Aranc",
+      "place": "Aranc / Rougemont",
       "sex": "M",
-      "branch": "collateral",
-      "occupation": "",
-      "summary": "Marié le 6 février 1691 à Aranc avec Anne Jasseron. Père d’Alexis (1702) et Marie. Fils d’Étienne × Naillod.",
+      "branch": "aranc",
+      "occupation": "Laboureur de Rougemont",
+      "summary": "Fils d’Étienne × Nalliod. Forme dubreuil : PINGON MATHIEU PIGOZ. 1re épouse Anne Galeroz Jasseron †1706 → Joseph, Alexis °1702 et collatéraux. 2e épouse Marie Savey (†1739) → Louis, Denis, Chrisostome… (demi-fratrie). Faust3 ne rattache pas Joseph.",
       "tags": [
-        "1691"
+        "1691",
+        "lucile1950",
+        "dubreuil",
+        "Pigoz",
+        "pont Joseph–Alexis"
       ],
       "parents": [
         "etienne-pingon",
         "jeanne-naillod"
       ],
       "spouses": [
-        "anne-jasseron"
+        "anne-jasseron",
+        "marie-savey"
       ],
       "children": [
+        "joseph-mollie",
         "alexis-1702"
       ],
       "sources": [
+        "Geneanet lucile1950",
+        "Geneanet dubreuil",
         "Geneanet faust3"
       ]
     },
     {
       "id": "anne-jasseron",
-      "given": "Anne",
+      "given": "Anne (Galeroz) Jasseron",
       "family": "Jasseron",
-      "birth": "",
-      "death": "",
+      "birth": "1671/1673",
+      "death": "1706",
       "place": "Aranc",
       "sex": "F",
-      "branch": "collateral",
+      "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse de Claude Pingon (6 II 1691). Mère d’Alexis.",
-      "tags": [],
+      "summary": "Épouse de Claude Pingon (6 II 1691). Mère d’Alexis. Sur lucile1950, la mère de Joseph apparaît aussi comme « Anne Galeroz Jasseron » 1673–1706 — même femme très probable ; à vérifier sur l’acte.",
+      "tags": [
+        "1691",
+        "lucile1950"
+      ],
       "parents": [],
       "spouses": [
         "claude-alexis-pere"
       ],
       "children": [
+        "joseph-mollie",
         "alexis-1702"
       ],
       "sources": [
+        "Geneanet lucile1950",
         "Geneanet faust3"
       ]
     },
@@ -1292,6 +1965,220 @@
       "sources": [
         "Geneanet faust3",
         "Requête 1906"
+      ]
+    },
+    {
+      "id": "grand-claude-pigoz",
+      "given": "Grand Claude",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Souche parallèle Pigoz (dubreuil sosa). Père de Claude × Benoite Dominique Savey. Parents inconnus. Non raccordé à Jean Pigoz (plafond de la ligne vivante). À croiser BMS / notaires Aranc XVIIe pour fusion éventuelle.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "souche parallèle",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "claude-pigoz-savey"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "claude-pigoz-savey",
+      "given": "Claude",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Fils de Grand Claude. × Benoite Dominique Savey. Père de Charles °1657 et Françoise °1647. Contemporain de Jean-Antoine (recteur 1661).",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "Savey"
+      ],
+      "parents": [
+        "grand-claude-pigoz"
+      ],
+      "spouses": [
+        "benoite-savey"
+      ],
+      "children": [
+        "charles-pigoz-1657"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "benoite-savey",
+      "given": "Benoite Dominique",
+      "family": "Savey",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse de Claude Pingon Pigoz (fils de Grand Claude). Homonymie Savey avec Marie Savey × Claude Pigoz (lignage Joseph).",
+      "tags": [
+        "dubreuil",
+        "Savey"
+      ],
+      "parents": [],
+      "spouses": [
+        "claude-pigoz-savey"
+      ],
+      "children": [
+        "charles-pigoz-1657"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "charles-pigoz-1657",
+      "given": "Charles",
+      "family": "Pingon Pigoz",
+      "birth": "1657",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Fils de Claude × Savey. ×1682 Jeanne Galeroz ; ×1696 Benoite Pingon Mathieu (parents absents sur dubreuil — alliance possible avec la souche Mathieu/Jean-Antoine). Descendance François °1698 etc. Pont d’alliance intra-Pigoz, pas preuve agnatique vers 1424.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "1696",
+        "alliance Mathieu"
+      ],
+      "parents": [
+        "claude-pigoz-savey",
+        "benoite-savey"
+      ],
+      "spouses": [
+        "benoite-pingon-mathieu"
+      ],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "benoite-pingon-mathieu",
+      "given": "Benoite",
+      "family": "Pingon Mathieu",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "×1696 Charles Pingon Pigoz. Parents non renseignés sur dubreuil. Hypothèse de travail : branche Mathieu Pigoz (Jean-Antoine / Félix) — à colliger BMS Aranc 1670–1696.",
+      "tags": [
+        "dubreuil",
+        "Mathieu",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [
+        "charles-pigoz-1657"
+      ],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "pierre-pigoz-david",
+      "given": "Pierre",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Bugey",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "× Clauda David. Père de Jean × Georgette Maygre (1662 Saint-Rambert-en-Bugey) + Clauda °1646 + Jeanne °1648. Collateral distinct du Jean Pigoz père de Jean-Antoine.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "Saint-Rambert"
+      ],
+      "parents": [],
+      "spouses": [
+        "clauda-david"
+      ],
+      "children": [
+        "jean-pigoz-maygre"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "clauda-david",
+      "given": "Clauda",
+      "family": "David",
+      "birth": "",
+      "death": "",
+      "place": "Bugey",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Épouse de Pierre Pingon Pigoz.",
+      "tags": [
+        "dubreuil"
+      ],
+      "parents": [],
+      "spouses": [
+        "pierre-pigoz-david"
+      ],
+      "children": [
+        "jean-pigoz-maygre"
+      ],
+      "sources": [
+        "Geneanet dubreuil"
+      ]
+    },
+    {
+      "id": "jean-pigoz-maygre",
+      "given": "Jean",
+      "family": "Pingon Pigoz",
+      "birth": "",
+      "death": "",
+      "place": "Saint-Rambert-en-Bugey",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Fils de Pierre × Clauda David. ×1662 Georgette Maygre à Saint-Rambert ; fille Marguerite °1662. ≠ Jean Pigoz (oc=2) père de Jean-Antoine.",
+      "tags": [
+        "dubreuil",
+        "Pigoz",
+        "1662",
+        "≠ plafond vivant"
+      ],
+      "parents": [
+        "pierre-pigoz-david",
+        "clauda-david"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil"
       ]
     }
   ],

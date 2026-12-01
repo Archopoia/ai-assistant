@@ -36,21 +36,37 @@ L’inventaire en ligne des Archives du Rhône pour le fonds **Pingon de Prangin
 
 La visite pastorale d’août **1655** (reprise par Ain Bugey Histoire) confirme sur place : la deuxième chapelle de l’église d’Aranc, sous le vocable de **saint Michel**, est possession de la « famille PINGON d’Aranc ». En 1736, un **Antoine Pingon**, vicaire de Corlier, assiste aux obsèques de Véronique de Grenaud dans l’église.
 
+**Levier agnatique 2026-12-01 :** Geneanet dubreuil note **Jean-Antoine Pingon Pigoz** (×1644 Boyeux, cm Rivat, testa 1648 ; ancêtre direct de Joseph × Mollie) comme **« recteur de la chapelle en 1661 »**. Le praticien Claude François (fils du greffier Jean × Nalliod) est noté **recteur de la même chapelle en 1709**. Même office / même chapelle → même « famille Pingon d’Aranc » que le fonds Rhône dit fondatrice.
+
+**Actes à colliger en salle (cotes trouvées) :** AD Ain, minutes **RIVAT Charles**, notaire à Boyeux-Saint-Jérôme — série `3 E 1774-1780` (**1644–1673**) : **`3 E 1774` = 1644–1646** (cm Jean-Antoine × Morrier) ; **`3 E 1775` = 1647–1649** (année du testament 1648). Filet : **Dubreuil Claude-Joseph** `3 E 1648-1680`.
+
+**1E2328 (inventaire PDF Rhône)** confirme textuellement la « généalogie de la maison de Pingon établie à Dôle… **fondatrice de la chapelle d’Aranc** », le testament 1424 (François → Antoine ; legs à Pierre secrétaire + frère **Jean**), et une vente à **noble Benoît de Pingon**, fils de feu noble Claude, par Benoît Blanc *dit Barbier* (laboureur d’Aranc). Piste onomastique seulement : dubreuil connaît un **Benoit Pingon Barbier**, fils de Jean-Antoine — même sobriquet, **pas** une filiation.
+
+Ce n’est **pas** encore un acte père→fils 1424→1644, mais ce sont les premiers actes notariés primaires ciblables de la chaîne vivante + le texte inventaire exact du pont chapelle.
+
+**Plafond vivant :** Jean Pigoz (dubreuil oc=2), parents inconnus. Souches parallèles Pigoz sur le même arbre (Grand Claude → Charles °1657 ; Pierre × David → Jean × Maygre 1662 Saint-Rambert) — non fusionnées. Alliance 1696 Charles × Benoite Pingon Mathieu (parents de Benoite absents).
+
 Donc : **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**, et la maison titrée Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste dont une branche monte au service ducal, pendant qu’une autre (ou des homonymes) reste au village. Cela **ne prouve pas** que Joseph (1725) ou Claude François cultivateur descendent de François (1424). Entre les deux, la chaîne agnatique manque. Noticia range encore Jean-Louis / Jean-Julien dans une « famille homonyme non noble ».
 
 ---
 
 ## La lignée d’Aranc (vivante)
 
-Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues, Transcâble, Mécalac), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
+Pierre-Joseph Pingon naît à Lyon le 11 juin 1922, meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur, industriel (grues Pingon, Transcâble, fondateur de **Mécalac**), il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
+
+**Pierre (°1952)** — oncle de Hugues ; chercheur indépendant. Communication TCD 16 IX 2022 (remplace Hugues au programme) ; chapitre Peter Lang 2026 (DOI 10.3726/b22895), section « **Descendance postérieure** ». **PDF paywall** ; résumé Gmail `Pingon - Colloque.pdf` à récupérer. Tradition familiale (2022) affirme une descendance d’Emmanuel-Philibert — assertion, pas preuve ANF.
+
+**Arrêt Turin 19 I 1779** (IA VEAE082423, colligé) : François d’Aranc = oncle de Pierre secrétaire ; postérité titrée « **subsiste encore à Dôle** » (cadette) ; Prangin/Lyon = aînée via Jean. **29 I 1457** : donation de Pierre à **Michel de Pingon, chapelain d’Aranc** — présence chapellenie XVe. Cohérent 1E2328. N’accroche **pas** les Pigoz. Notes : `pieces/sources/arret-1779-extraits.md`.
+
+**Ancre Dôle 1698** (inventaire 1E2328) : baptême **Claude-Antoine**, fils de Jean-Baptiste de Pingon × Françoise Leschenard, curé d’**Étrepigney** (Jura, arr. Dole). Supplique 10 IV 1779 : Augustin Charles & sœurs. Voir `pieces/sources/dole-etrepigney-note.md`. La cadette Franche-Comté est le rival documenté de la ligne vivante pour l’héritage agnatique de François — toujours **sans** pont Pigoz.
 
 La chaîne Geneanet (faust3 / lucile1950) remonte à Aranc : **Joseph Pingon, marchand**, × Thérèse Mollie → Claude François × Suzanne Geneviève Cattin (**mariage à Jujurieux le 28 VIII 1758**, faust3) → Augustin (°4 VII 1761) × Agathe (22 VI 1789) → Jean Marie → Jean-Louis (1825–1905) × Claudine Henriette Brunet → Jean Aimé Élysée (1854–1893) et **Jean Julien** (°19 XI 1860) → Clément → Pierre-Joseph.
 
-**Noticia** (fiche importée, non vérifiée) dit à la fois « Anobli en 1522. Maintenue noble en 1669 en Bresse. Preuves pour Malte en 1737 » **et** que la famille « n’appartient ni à la noblesse française ni à une noblesse étrangère », puis isole une « **Famille homonyme non noble** : Jean-Marie d’où Jean-Louis (1825-1905) … Jean-Aimé-Elysée (1854) et Jean-Julien (1860) ». C’est exactement la lignée vivante.
+**Noticia** (fiche importée, non vérifiée) dit à la fois « Anobli en 1522. Maintenue noble en 1669 en Bresse. Preuves pour Malte en 1737 » **et** que la famille « n’appartient ni à la noblesse française ni à une noblesse étrangère », puis isole une « **Famille homonyme non noble** : Jean-Marie d’où Jean-Louis (1825-1905) … Jean-Aimé-Elysée (1854) et Jean-Julien (1860) ». C’est exactement la lignée vivante. Lecture 2026-12-01 : la « preuve Malte 1737 » vise **Marie-Hyacinthe de Pingon**, frère d’Hyacinthe × Malyvert et de Gaspard chanoine-comte — *Grand dictionnaire historique* 1759 (Wikisource) : chevalier de Malte, commandeur des Fluillets. Distinct des preuves 1548–1549 (Antoine †1551). La lignée Aranc apparaît aussi sous la forme **Pingon Mathieu Pigoz** (Geneanet dubreuil).
 
 Côté collatéraux : **Alexis** (°17 VII 1702), fils de Claude × Anne Jasseron (mariés 6 II 1691), petit-fils d’**Étienne** × Naillod — ligne faust3 **sans raccord** montré à Joseph. Le « demi-frère » Joseph/Alexis (lucile1950) n’est pas confirmé sur faust3. Alexis est vice-châtelain de Rougemont, marchand, noyé 1764 ; son neveu le **chanoine** Augustin accompagne le convoi (TFDN).
 
-La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard 1748–1819.
+La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard 1748–1819. Armes Foras : d’azur à une fasce d’or (cadette Cusy flanquée de deux pointes d’argent). Devise *Soli Deo Gloria*. Rietstap donne une variante écartelé en sautoir — à colliger sur Foras t. IV.
 
 ---
 
