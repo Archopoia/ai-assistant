@@ -381,22 +381,27 @@
       "given": "Gaspard",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1718",
+      "birth": "1718-02-06",
       "death": "après 1790",
       "place": "Lyon → Savoie",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Chanoine-comte de Lyon ; chamarier (1779) ; vicaire général de Vienne",
-      "summary": "Cœur du fonds 1E Rhône. Arrêté puis réfugié en Savoie en décembre 1790. Fin documentaire Ancien Régime de la maison titrée.",
+      "occupation": "Chanoine-comte de Lyon ; aumônier du roi de Sardaigne ; chamarier",
+      "summary": "Olivier (reliures armoriées) : fils d’Antoine × Gabrielle-Madeleine d’Arestel ; °6 II 1718 ; chanoine-comte Lyon 12 XI 1742 ; VG Cluse 1750 ; prieur Bard 1752 ; VG Vienne 1754 ; abbé St-Sauveur Blaye 1763 ; prieur Talard + aumônier roi Sardaigne 1765 ; grand-prêtre Lyon 1774 ; 1er aumônier & conseiller 1779 ; chamarier Lyon 1 XII 1779 ; VG Lyon 1788 ; arrêté puis réfugié Savoie XII 1790. Oncle d’AVG dans le dossier armes 1779 (Mola). Armes reliure : d’azur à la fasce d’or. Cœur du fonds 1E Rhône.",
       "tags": [
+        "1718",
+        "1779",
         "1790",
-        "Lyon"
+        "Lyon",
+        "aumônier"
       ],
       "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône inventaire Pingon de Prangin"
+        "Olivier Manuel reliures armoriées sér. 5 (IA manueldelamateur05oliv)",
+        "AD Rhône inventaire Pingon de Prangin",
+        "Wikisource Dict. hist. 1759"
       ]
     },
     {
@@ -542,23 +547,28 @@
       "family": "Mollie",
       "birth": "",
       "death": "",
-      "place": "Corcellette / Vieu-d’Izenave",
+      "place": "Corcelles / Vieu-d’Izenave",
       "sex": "F",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse de Joseph Pingon le 18 VI 1725 à Vieu-d’Izenave (lucile1950). Résidence notée Corcellette (Ain).",
+      "summary": "« De Corcelles » (dubreuil) ; × Joseph Pingon Mathieu Pigoz en 1725 à Vieu-d’Izenave (lucile1950 : 18 VI). Même hameau que Félix Pigoz laboureur. Enfants dubreuil : CF 1729–1799, CF 1732, André 1735. Acte : AD Ain LOT114983 (1721–1726).",
       "tags": [
-        "1725"
+        "1725",
+        "Corcelles",
+        "dubreuil"
       ],
       "parents": [],
       "spouses": [
         "joseph-mollie"
       ],
       "children": [
-        "claude-francois"
+        "claude-francois",
+        "claude-francois-1732",
+        "andre-1735"
       ],
       "sources": [
-        "Geneanet lucile1950"
+        "Geneanet lucile1950",
+        "Geneanet dubreuil"
       ]
     },
     {
@@ -1148,7 +1158,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Prangin ; officier dragons",
-      "summary": "Fils d’Hiacynthe × Malyvert. Mariage 1773/1776 (AD Rhône / Man8rove diverge) avec Marie-Catherine Bernard de Montessus ; 2e mariage 1802 Marie-Suzanne de Benoit de La Prunarède (dubreuil). Propriétaire du château de Sallenove en 1773. †1819 à Genève. Portrait Dupra 1774. Foras : extinction Cusy 1819. °1748 (Devos/Foras) vs 1753 (dubreuil). Probable « Gaspard Vincent de Pingon de Prangin » du dossier armes Chambre des Comptes 19 I 1779 (Mola) — enregistrement fasce d’or pleine après extinction aînée. Testament 1819.",
+      "summary": "Fils d’Hiacynthe × Malyvert. Mariages Montessus 1773/76 ; Benoit de La Prunarède 1802. †1819 Genève. Portrait Dupra 1774. Foras extinction Cusy 1819. °1748 vs 1753. Identifié au « Gaspard Vincent de Pingon de Prangin » du dossier armes 19 I 1779 (Mola) : pétition avec son oncle Gaspard (aumônier / chanoine, Olivier) pour enregistrer d’azur à la fasce d’or pleine après extinction de l’aînée.",
       "tags": [
         "1773",
         "Prangin",
