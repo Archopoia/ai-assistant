@@ -34,7 +34,7 @@
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
       "color": "#2f5d50",
-      "note": "Chaîne documentée jusqu’à Joseph × Mollie (1725). Particule en BMS 1789, reprise civile 1906. Pas de pont agnatique prouvé vers 1424/Cusy."
+      "note": "lucile1950 : Joseph ← Claude °1668 × Anne (Galeroz) Jasseron ← Étienne †1705 ← Jean-Antoine (×1644). Faust3 omet les parents de Joseph. Particule BMS 1789 ; Belley 1906. Pas de pont agnatique prouvé vers Cusy."
     },
     {
       "id": "savoy",
@@ -379,10 +379,11 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Vice-châtelain du marquisat de Rougemont ; marchand",
-      "summary": "Né 17 VII 1702 à Aranc (faust3). Fils de Claude Pingon × Anne Jasseron. Vice-châtelain du marquisat de Rougemont ; marchand ; noyé 1764 (TFDN). Neveu chanoine Augustin au convoi. Lignée Étienne → Claude — distincte de Joseph × Mollie sur faust3.",
+      "summary": "Né 17 VII 1702 à Aranc (faust3). Fils de Claude Pingon °1668 × Anne Jasseron. Vice-châtelain du marquisat de Rougemont ; marchand ; noyé 1764 (TFDN). lucile1950 : frère / demi-frère de Joseph (marchand × Mollie) — même père Claude. Grand-père d’Agathe (épouse 1789).",
       "tags": [
         "vice-châtelain",
-        "Rougemont"
+        "Rougemont",
+        "frère Joseph?"
       ],
       "parents": [
         "claude-alexis-pere",
@@ -397,6 +398,7 @@
       ],
       "sources": [
         "Geneanet faust3",
+        "Geneanet lucile1950",
         "TFDN"
       ]
     },
@@ -427,15 +429,19 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Marchand (Geneanet faust3)",
-      "summary": "Souche documentée de la lignée vivante. Marié à Thérèse Mollie ; père de Claude François. Faust3 : marchand (pas cultivateur). Parents non renseignés sur faust3 — le lien « demi-frère d’Alexis » (lucile1950) n’est pas confirmé ici.",
+      "occupation": "Marchand",
+      "summary": "Marié le 18 VI 1725 à Vieu-d’Izenave avec Thérèse Mollie (lucile1950) ; père de Claude François °1729. Parents selon lucile1950 : Claude Pingon °1668 × Anne Galeroz Jasseron — d’où demi-frère d’Alexis (°1702, même père Claude × Anne Jasseron 6 II 1691). Faust3 confirme marchand × Mollie mais n’affiche pas les parents. À colliger sur BMS Vieu-d’Izenave / Aranc.",
       "tags": [
-        "faust3",
+        "lucile1950",
         "1725",
         "marchand",
-        "souche Aranc"
+        "souche Aranc",
+        "à colliger"
       ],
-      "parents": [],
+      "parents": [
+        "claude-alexis-pere",
+        "anne-jasseron"
+      ],
       "spouses": [
         "therese-mollie"
       ],
@@ -443,6 +449,7 @@
         "claude-francois"
       ],
       "sources": [
+        "Geneanet lucile1950",
         "Geneanet faust3"
       ]
     },
@@ -452,18 +459,23 @@
       "family": "Mollie",
       "birth": "",
       "death": "",
-      "place": "Aranc",
+      "place": "Corcellette / Vieu-d’Izenave",
       "sex": "F",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse de Joseph Pingon (mariage 1725).",
-      "tags": [],
+      "summary": "Épouse de Joseph Pingon le 18 VI 1725 à Vieu-d’Izenave (lucile1950). Résidence notée Corcellette (Ain).",
+      "tags": [
+        "1725"
+      ],
       "parents": [],
       "spouses": [
         "joseph-mollie"
       ],
       "children": [
         "claude-francois"
+      ],
+      "sources": [
+        "Geneanet lucile1950"
       ]
     },
     {
@@ -1080,18 +1092,22 @@
       "given": "Étienne (Estienne)",
       "family": "Pingon",
       "birth": "",
-      "death": "",
+      "death": "1705",
       "place": "Aranc",
       "sex": "M",
-      "branch": "collateral",
-      "occupation": "Laboureur (Faure, pour Antoine 1680)",
-      "summary": "Marié à Jeanne Antoinette Naillod (†1706). Père de Claude (mariage 1691 → Alexis). Faure : Antoine prêtre °28 II 1680 à Aranc, « fils d’Estienne, laboureur » — très probablement le même Étienne. Pas de parents connus ; onomastique Nalliod/Naillod croise le couple Jean×Pernette Nalliod (praticiens XVIIe, dubreuil) sans filiation prouvée.",
+      "branch": "aranc",
+      "occupation": "Laboureur ; tailleur (lucile1950)",
+      "summary": "Marié en 1666 à Jeanne Antoinette Nalliod Lange (lucile1950 ; †1706 faust3). Père de Claude °1668. Faure : Antoine prêtre °28 II 1680, « fils d’Estienne, laboureur ». Parents lucile1950 : Jean-Antoine Pingon × Anne Morrier Mathieu (×1644). Si Joseph est bien fils de Claude, Étienne est l’arrière-grand-père de Claude François cultivateur — chaîne Geneanet, pas encore BMS.",
       "tags": [
-        "faust3",
+        "lucile1950",
         "pré-1700",
-        "laboureur"
+        "laboureur",
+        "1666"
       ],
-      "parents": [],
+      "parents": [
+        "jean-antoine-pingon",
+        "anne-morrier"
+      ],
       "spouses": [
         "jeanne-naillod"
       ],
@@ -1100,8 +1116,61 @@
         "antoine-1680"
       ],
       "sources": [
+        "Geneanet lucile1950",
         "Geneanet faust3",
         "Faure David-Nillet (Antoine 1680)"
+      ]
+    },
+    {
+      "id": "jean-antoine-pingon",
+      "given": "Jean-Antoine",
+      "family": "Pingon",
+      "birth": "",
+      "death": "avant 1666",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Marié en 1644 à Anne Morrier Mathieu (lucile1950). Père d’Étienne †1705. Plus ancien Pingon de la chaîne vivante sur lucile1950 — à colliger sur BMS Aranc 1643+.",
+      "tags": [
+        "lucile1950",
+        "1644",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [
+        "anne-morrier"
+      ],
+      "children": [
+        "etienne-pingon"
+      ],
+      "sources": [
+        "Geneanet lucile1950"
+      ]
+    },
+    {
+      "id": "anne-morrier",
+      "given": "Anne",
+      "family": "Morrier Mathieu",
+      "birth": "1612",
+      "death": "1690",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Épouse de Jean-Antoine Pingon (×1644). †1690 (lucile1950).",
+      "tags": [
+        "lucile1950"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-antoine-pingon"
+      ],
+      "children": [
+        "etienne-pingon"
+      ],
+      "sources": [
+        "Geneanet lucile1950"
       ]
     },
     {
@@ -1240,23 +1309,27 @@
     {
       "id": "jeanne-naillod",
       "given": "Jeanne Antoinette",
-      "family": "Naillod",
+      "family": "Nalliod Lange (Naillod)",
       "birth": "",
       "death": "1706",
       "place": "Aranc",
       "sex": "F",
-      "branch": "collateral",
+      "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse d’Étienne Pingon ; †1706 (faust3).",
-      "tags": [],
+      "summary": "Épouse d’Étienne Pingon (×1666 lucile1950) ; †1706 (faust3). Variantes Nalliod / Naillod / Nalliod Lange.",
+      "tags": [
+        "1666"
+      ],
       "parents": [],
       "spouses": [
         "etienne-pingon"
       ],
       "children": [
-        "claude-alexis-pere"
+        "claude-alexis-pere",
+        "antoine-1680"
       ],
       "sources": [
+        "Geneanet lucile1950",
         "Geneanet faust3"
       ]
     },
@@ -1264,15 +1337,17 @@
       "id": "claude-alexis-pere",
       "given": "Claude",
       "family": "Pingon",
-      "birth": "",
+      "birth": "1668",
       "death": "",
-      "place": "Aranc",
+      "place": "Aranc / Rougemont",
       "sex": "M",
-      "branch": "collateral",
-      "occupation": "",
-      "summary": "Marié le 6 février 1691 à Aranc avec Anne Jasseron. Père d’Alexis (1702) et Marie. Fils d’Étienne × Naillod.",
+      "branch": "aranc",
+      "occupation": "Laboureur de Rougemont",
+      "summary": "Fils d’Étienne × Nalliod. Marié le 6 II 1691 à Aranc avec Anne Jasseron → Alexis °1702 (faust3 / lucile1950). lucile1950 lui donne aussi Joseph (marchand × Mollie 1725) via « Anne Galeroz Jasseron » 1673–1706 — probablement la même Anne (doublon onomastique). Si confirmé BMS : Joseph et Alexis sont frères / demi-frères ; la lignée vivante remonte à Jean-Antoine (×1644).",
       "tags": [
-        "1691"
+        "1691",
+        "lucile1950",
+        "pont Joseph–Alexis"
       ],
       "parents": [
         "etienne-pingon",
@@ -1282,32 +1357,39 @@
         "anne-jasseron"
       ],
       "children": [
+        "joseph-mollie",
         "alexis-1702"
       ],
       "sources": [
+        "Geneanet lucile1950",
         "Geneanet faust3"
       ]
     },
     {
       "id": "anne-jasseron",
-      "given": "Anne",
+      "given": "Anne (Galeroz) Jasseron",
       "family": "Jasseron",
-      "birth": "",
-      "death": "",
+      "birth": "1671/1673",
+      "death": "1706",
       "place": "Aranc",
       "sex": "F",
-      "branch": "collateral",
+      "branch": "aranc",
       "occupation": "",
-      "summary": "Épouse de Claude Pingon (6 II 1691). Mère d’Alexis.",
-      "tags": [],
+      "summary": "Épouse de Claude Pingon (6 II 1691). Mère d’Alexis. Sur lucile1950, la mère de Joseph apparaît aussi comme « Anne Galeroz Jasseron » 1673–1706 — même femme très probable ; à vérifier sur l’acte.",
+      "tags": [
+        "1691",
+        "lucile1950"
+      ],
       "parents": [],
       "spouses": [
         "claude-alexis-pere"
       ],
       "children": [
+        "joseph-mollie",
         "alexis-1702"
       ],
       "sources": [
+        "Geneanet lucile1950",
         "Geneanet faust3"
       ]
     },
