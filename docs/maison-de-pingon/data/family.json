@@ -8,7 +8,8 @@
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
       "Requête Belley 9 V 1906 (Me Zina / Jean Julien)",
       "Geneanet lucile1950",
-      "AD Rhône 1E2328–2397 (Pingon de Prangin) — inventaire : origine Aranc, testament 1424",
+      "AD Rhône 1E2328–2397 (Pingon de Prangin) — inventaire : origine Aranc, testament 1424 ; baptême Claude-Antoine Étrepigney 1698 ; généalogie Dôle / chapelle",
+      "Arrêt Turin 19 I 1779 (IA VEAE082423) — François d’Aranc → Dôle ; Michel chapelain 1457",
       "Ain Bugey Histoire — chapelle Saint-Michel (visite 1655)",
       "Geneawiki Aranc — maires Marius & Édouard Pingon",
       "Guichenon H 97 / Foras / Mareschal–Muratore",
@@ -51,6 +52,12 @@
       "label": "Collatéraux d’Aranc",
       "color": "#4a5d73",
       "note": "Alexis vice-châtelain, Agathe (épouse 1789), chanoine de Lagnieu, Antoine °1680 / vicaire 1736, praticiens XVIIe (Jean×Nalliod) — même monde arancien."
+    },
+    {
+      "id": "dole",
+      "label": "Cadette Franche-Comté (Dôle / Étrepigney)",
+      "color": "#5c4a3a",
+      "note": "Arrêt 1779 : postérité de François d’Aranc « subsiste encore à Dôle ». 1E2328 : baptême Claude-Antoine °1698 Étrepigney (Jura, arr. Dole). ≠ ligne Pigoz vivante."
     }
   ],
   "people": [
@@ -119,17 +126,21 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "",
-      "summary": "Frère de François, cité au testament de 1424.",
+      "summary": "Frère de François (testament 1424). Selon arrêt 1779 = père de Pierre secrétaire et chef de la branche Savoie / Prangin (« aînée » après extinction Aix).",
       "tags": [
-        "1424"
+        "1424",
+        "arrêt 1779"
       ],
       "parents": [
         "pierre-damoiseau"
       ],
       "spouses": [],
-      "children": [],
+      "children": [
+        "pierre-secretaire"
+      ],
       "sources": [
-        "AD Rhône 1E2328"
+        "AD Rhône 1E2328",
+        "Arrêt Turin 19 I 1779"
       ]
     },
     {
@@ -143,16 +154,20 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie",
-      "summary": "Neveu de François (1424). Pont social vers le service ducal — lignée qui mène, selon l’inventaire, à Prangin / Cusy.",
+      "summary": "Fils de Jean (frère de François) selon arrêt 1779 ; neveu de François (1424 / 1445). Donation 29 I 1457 à Michel chapelain d’Aranc. Pont vers Prangin / Cusy.",
       "tags": [
         "secrétaire ducal",
-        "pont Savoie"
+        "pont Savoie",
+        "1457"
       ],
-      "parents": [],
+      "parents": [
+        "jean-frere-francois"
+      ],
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône 1E2328"
+        "AD Rhône 1E2328",
+        "Arrêt Turin 19 I 1779"
       ]
     },
     {
@@ -166,17 +181,149 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "",
-      "summary": "Fils et héritier universel de François (testament 1424).",
+      "summary": "Fils et héritier universel de François (testament 1424). Cm 3 I 1437 × Jeanne de Lyobard (Chabodi not. ; arrêt 1779).",
       "tags": [
-        "1424"
+        "1424",
+        "1437"
       ],
       "parents": [
         "francois-1424"
       ],
+      "spouses": [
+        "jeanne-lyobard"
+      ],
+      "children": [],
+      "sources": [
+        "AD Rhône 1E2328",
+        "Arrêt Turin 19 I 1779"
+      ]
+    },
+    {
+      "id": "jeanne-lyobard",
+      "given": "Jeanne",
+      "family": "de Lyobard",
+      "birth": "",
+      "death": "",
+      "place": "Bugey",
+      "sex": "F",
+      "branch": "aranc-medieval",
+      "occupation": "",
+      "summary": "Épouse d’Antoine de Pingon d’Aranc (cm 3 I 1437).",
+      "tags": [
+        "1437"
+      ],
+      "parents": [],
+      "spouses": [
+        "antoine-fils-francois"
+      ],
+      "children": [],
+      "sources": [
+        "Arrêt Turin 19 I 1779"
+      ]
+    },
+    {
+      "id": "michel-chapelain-1457",
+      "given": "Michel",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Chapelain d’Aranc",
+      "summary": "Bénéficiaire d’une donation de Pierre secrétaire (Chapuis not., 29 I 1457 ; arrêt 1779). Présence Pingon à la chapellenie d’Aranc au XVe — parallèle institutionnel à Saint-Michel 1655/1661. Filiation vers Pigoz non établie.",
+      "tags": [
+        "1457",
+        "chapellenie",
+        "levier"
+      ],
+      "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône 1E2328"
+        "Arrêt Turin 19 I 1779"
+      ]
+    },
+    {
+      "id": "jean-baptiste-etrepigney",
+      "given": "Jean-Baptiste",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Étrepigney (Jura, arr. Dole)",
+      "sex": "M",
+      "branch": "dole",
+      "occupation": "",
+      "summary": "Père de Claude-Antoine (bapt. 1698 Étrepigney). Extrait baptistaire dans AD Rhône 1E2328 — ancre documentaire de la cadette Franche-Comté / Dôle (arrêt 1779). À colliger BMS AD Jura.",
+      "tags": [
+        "1698",
+        "Étrepigney",
+        "Dôle",
+        "1E2328"
+      ],
+      "parents": [],
+      "spouses": [
+        "francoise-leschenard"
+      ],
+      "children": [
+        "claude-antoine-1698"
+      ],
+      "sources": [
+        "AD Rhône 1E2328 inventaire"
+      ]
+    },
+    {
+      "id": "francoise-leschenard",
+      "given": "Françoise",
+      "family": "Leschenard",
+      "birth": "",
+      "death": "",
+      "place": "Étrepigney / Franche-Comté",
+      "sex": "F",
+      "branch": "dole",
+      "occupation": "",
+      "summary": "Mère de Claude-Antoine de Pingon (bapt. 1698 Étrepigney).",
+      "tags": [
+        "1698"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-baptiste-etrepigney"
+      ],
+      "children": [
+        "claude-antoine-1698"
+      ],
+      "sources": [
+        "AD Rhône 1E2328 inventaire"
+      ]
+    },
+    {
+      "id": "claude-antoine-1698",
+      "given": "Claude-Antoine",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1698",
+      "death": "",
+      "place": "Étrepigney (Jura)",
+      "sex": "M",
+      "branch": "dole",
+      "occupation": "",
+      "summary": "Baptisé 1698 à Étrepigney (curé) ; fils de Jean-Baptiste × Françoise Leschenard. Extrait dans titres de famille 1E2328. Candidat pour remonter vers François d’Aranc / Dôle 1779 (Augustin Charles & sœurs).",
+      "tags": [
+        "1698",
+        "Étrepigney",
+        "cadette Dôle"
+      ],
+      "parents": [
+        "jean-baptiste-etrepigney",
+        "francoise-leschenard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "AD Rhône 1E2328 inventaire"
       ]
     },
     {

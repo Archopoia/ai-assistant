@@ -37,8 +37,17 @@ Pierre secrétaire ducal = **fils de Jean**, **neveu de François d’Aranc**.
 
 **Augustin Charles**, Françoise Magdalaine & Anne Philippine Augustine de Pingon, **natifs / habitants à Dôle**, demandent l’impression de l’arrêt : agnation avec Prangin/Lyon dite **prouvée** ; eux = **cadette** (brisure), Prangin = aînée.
 
+## Ancre Franche-Comté (hors arrêt, même dossier 1E2328)
+
+Inventaire AD Rhône **1E2328** (titres Pingon de Prangin) :
+
+- Extrait baptistaire de **Claude-Antoine**, fils de **Jean-Baptiste de Pingon** et **Françoise Leschenard**, par le curé d’**Étrepigney** (Jura, arr. Dole) — **1698**.
+- « Généalogie de la maison de Pingon établie à Dôle… fondatrice de la chapelle d’Aranc ».
+
+Pistes collatérales (≠ filiation) : Charlotte PINGON confirmée à Dole **12 VI 1700** (registre Menotey, AGGR) ; Jeanne Pingon ×1749 Lance à Falletans ; cluster moderne Baverans / Brevans / Authume / Dole.
+
 ## Usage pour la dig
 
 - Acte récognitif pour la **maison titrée** (sous réserve légende Aix).
 - Place la postérité de François d’Aranc à **Dôle**, pas chez les cultivateurs Pigoz restés à Aranc.
-- Pistes : AD Doubs/Jura (Dôle 1779) ; archives chapellenie Aranc / Michel 1457 ; croiser 1E2328 « généalogie Dôle fondatrice de la chapelle ».
+- Pistes : BMS AD Jura Étrepigney 1698 ; EC Dole Augustin Charles 1779 ; archives chapellenie Aranc / Michel 1457 ; lire en salle la « généalogie Dôle » de 1E2328.
