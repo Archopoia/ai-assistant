@@ -100,6 +100,8 @@ Donc la requête de 1906 **ne force pas** le texte du mariage sur le point déci
 
 **Complément 2026-12-02 (Jacquet inventaire Aranc 1990) :** dès **1790**, le greffe de la curialité du Marquisat de Rougemont mentionne un Sieur **C.F. Depingon, écuyer**, demeurant à Aranc (litige vs E. Grand de Nantua). Cohérent avec Claude François °1729–†1799. Un **J.B. Pingon** est juge de paix du canton en 1793–1799. Cela documente une **montée de style** (*Depingon* / *écuyer* / offices) dans la lignée vivante — toujours sans filiation prouvée vers Prangin/Cusy.
 
+**Parallèle 2026-12-02 — Saint-Romain-en-Gier :** maçons Pingon (Condrieu → Saint-Romain, particule marginale) ; en **1778** un Claude Pingon est appuyé par le chanoine **Gaspard de Pingon** (mansionnaire de Givors = Prangin °1718). La notice municipale refuse d’affirmer le lien de parenté. Même structure documentaire qu’Aranc : proximité onomastique / patronage titré **sans** chaîne agnatique. Foras t. IV art. *de Pingon* (p. 393–424) reste à colliger en salle.
+
 Le 9 mai 1906, à Belley, le président ordonne la communication au procureur de la République ; le tribunal enchaîne. La procédure aboutit à la rectification : Jean Julien meurt en 1945 curé de Bény sous le nom **DE PINGON**, ce que confirment Geneawiki et sa tombe. Une annotation marginale de novembre 1950 sur la requête paraît viser une mention ultérieure ; on n’en tire rien de plus sans le registre.
 
 ### Ce que l’on ne tient pas encore
