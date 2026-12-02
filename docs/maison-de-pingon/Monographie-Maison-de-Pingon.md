@@ -110,8 +110,9 @@ Quand les deux se contredisent, on garde le dossier d’enquête. On met l’arb
 ## Ce qu’il reste à vérifier sur place
 
 - L’article Pingon de Foras et de Mareschal, tome IV, en entier.
-- Les dossiers d’Aix (Mayol, Haitzé, et les autres), pour voir ce que valent vraiment les *Pigono*.
-- L’arrêt de Turin de 1779, en texte complet.
+- Mayol, acte du 5 août 1439 (Antoinette de Pingon et Arbaud d’Abbaco, via Lainé et Artefeuil). Aux AD 13, le répertoire des notaires est en ligne. La cote d’étude, si le nom sort, est un numéro en 300 E. Un protocole de 1439 n’est pas dans les tables alphabétiques. Voir `pieces/sources/ad13-gorse-2026-12-02.md`.
+- Les dossiers d’Aix (Haitzé, et les autres), pour voir ce que valent vraiment les *Pigono*.
+- L’arrêt de Turin de 1779 est déjà colligé sur Internet Archive. Les AD 13 n’en ont pas la copie. En 1779 la famille relevait de la Savoie, pas de la Cour des comptes d’Aix. Le contenu manquant se demande à Turin.
 - Les dossiers de la BnF, 524 et 525.
 - Les archives italiennes et maltaises, encore silencieuses.
 

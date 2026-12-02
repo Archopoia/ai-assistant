@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026 ~13h (Europe/Paris).
+Mise à jour : 2 déc. 2026, 15 h 32 (Europe/Paris).
 
 ## Colligés (notes dans ce dossier)
 
@@ -28,6 +28,7 @@ Mise à jour : 2 déc. 2026 ~13h (Europe/Paris).
 | Gaspard 1E2329 / 2331 / 2377 | Inventaire AD Rhône | [`gaspard-1e2329-2331-2377-note.md`](gaspard-1e2329-2331-2377-note.md) · [`extrait`](ad-rhone-1e2328-extrait-inventaire.md) |
 | Castin noblesse bugiste 1986 | *Le Bugey* n°73 ; AD73 PER634-22 | [`castin-noblesse-bugiste-note.md`](castin-noblesse-bugiste-note.md) |
 | Blason Pingon | Commons / Armorial de France | [`armorial-blason-pingon-note.md`](armorial-blason-pingon-note.md) · `../blason-pingon.png` |
+| AD 13, Gorse, 2 déc. 2026 | [archives13.fr](https://www.archives13.fr/) | [`ad13-gorse-2026-12-02.md`](ad13-gorse-2026-12-02.md). B 1356–1361 sans Pingon. Mayol 1439 : cote 300 E non relevée. L’arrêt de 1779 n’est pas à Aix |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
