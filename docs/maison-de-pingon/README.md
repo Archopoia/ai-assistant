@@ -1,23 +1,23 @@
 # Maison de Pingon — monographie familiale (GitHub Pages)
 
-Site statique. On y trouve l’arbre, les branches distinctes, le journal de recherche, les preuves, et le dossier ANF.
+Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les preuves et le journal restent à part.
 
 ## Pages
 
 | Page | Rôle |
 |------|------|
-| `index.html` | Accueil, avec le dossier ANF |
-| `arbre.html` | Arbre (4 branches, recherche, fiche) |
-| `branches.html` | Distinction A/B/C/D, et tableau des liens |
+| `index.html` | Renvoie au récit |
+| `monographie.html` | Récit. Sous-onglets : lignée savoyarde, lignée d’Aranc |
+| `branches.html` | Ancienne carte des branches. Renvoie au récit |
+| `arbre.html` | Arbre (fiches, recherche) |
 | `recherche.html` | Journal vivant des sources |
-| `monographie.html` | Récit |
-| `preuves.html` | **Galerie preuves** : images 1789/1906, PDF libres, aperçus Guichenon, notes — à remplir dès qu’une pièce arrive |
+| `preuves.html` | Galerie : images 1789/1906, PDF, aperçus Guichenon |
 | `data/family.json` | Données |
 
 ## Live
 
 - https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/
-- Branches : `…/branches.html`
+- Récit : `…/monographie.html`
 - Recherche : `…/recherche.html`
 
 ## Verdict recherche (2026-12-01)
