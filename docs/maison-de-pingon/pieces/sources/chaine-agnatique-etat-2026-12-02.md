@@ -88,11 +88,11 @@ Même office, pas même sang. Visite pastorale d’août 1655 : chapelle Saint-M
 
 `LOT2470`, 2 vues sur 2. Trop pâles. Aucun nom assuré.
 
-`LOT2471`, 38 vues sur 38. Plusieurs vues sont le même feuillet repris. Les lectures douteuses ne sont pas des actes distincts. Aucune ligne ne dit « fils de » pour un Pingon, un Pigoz, ou Jean-Antoine.
+`LOT2471`, 38 vues sur 38. Plusieurs vues sont le même feuillet repris. Les lectures douteuses ne sont pas des actes distincts. Aucune ligne sûre ne dit « fils de » un Pingon, un Pigoz, ou Jean-Antoine.
 
 La seule graphie que deux lectures de la même capture accordent est à la **vue 30/38** : un baptême où l’enfant est écrit **Joseph pigoz**. Le parrain et la marraine sont sur la ligne. Leurs noms ne s’accordent pas d’une lecture à l’autre. La date non plus : l’une lit le 28 mars 1649, l’autre le 16 mai. Une note en marge peut se lire « Antoyne pigoz ». Elle n’est pas rattachée comme père. Les parents de l’enfant ne sont pas lus.
 
-Ailleurs, « Benoit pingoz » et « Anthoyne pingoz » apparaissent en position de parrain ou de témoin, sur des vues pâles (notamment 4 et 28). Ce n’est pas une filiation. « Joseph Garay de Pougnenon », vue 35, se lit aussi bien comme un lieu. Ce n’est pas un Pingon assuré.
+Ailleurs, « Benoit pingoz » et « Anthoyne pingoz » apparaissent en position de parrain ou de témoin, sur des vues pâles (notamment 4 et 28). Ce n’est pas une filiation. À la vue 9, une marraine est lue « fille de Claude pingoz ». Claude y est le père de la marraine, pas celui de l’enfant. À la vue 27, une ligne douteuse se lit « fils de Claude (?)ingoy ». La première lettre manque. On ne la rattache pas au noble Claude de l’inventaire, ni à Jean-Antoine. « Joseph Garay de Pougnenon », vue 35, se lit aussi bien comme un lieu. Ce n’est pas un Pingon assuré.
 
 Les vues 12 à 21 et 25–26 ont été lues de moins près. Une seconde passe peut encore y trouver un nom. Ce que ces feuillets montrent déjà : le sobriquet **pigoz** est dans le registre d’Aranc à la fin des années 1640, au moment du mariage de Jean-Antoine à Boyeux (1644). Ils ne disent pas qui est son père.
 
