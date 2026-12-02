@@ -14,16 +14,13 @@ permissions:
   id-token: write
 
 concurrency:
-  # Do not cancel in-flight uploads: racing with github-pages-build-deployment
-  # previously left deploy-pages without a "github-pages" artifact.
+  # Serialize this workflow only. cancel-in-progress false avoids dropping
+  # the github-pages artifact mid-upload when dig merges land close together.
   group: pages-pingon-docs
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -56,6 +53,14 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
