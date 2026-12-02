@@ -14,8 +14,10 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  # Do not cancel in-flight uploads: racing with github-pages-build-deployment
+  # previously left deploy-pages without a "github-pages" artifact.
+  group: pages-pingon-docs
+  cancel-in-progress: false
 
 jobs:
   deploy:
