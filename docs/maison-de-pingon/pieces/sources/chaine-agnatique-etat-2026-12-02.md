@@ -38,7 +38,11 @@ Le texte OCR d’Internet Archive, `VEAE082423`, fichier `_djvu.txt`, a été re
 
 Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu, et Humbert dans une discussion sur l’an mil. Pas un Humbert Pingon. Une notice en ligne qui fait rendre les comptes de la châtellenie de Poncin en 1458–1459 par un Humbert Pingon cite la série B des Archives de la Côte-d’Or. Cette série, registre B 8240, est la comptabilité des sires de Thoire-Villars au XIVe siècle. Humbert y est le sire, pas un Pingon. Cette piste est écartée.
 
-L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le PDF texte d’Internet Archive, 68 pages, a été rouvert. Les pages qui portent la planche ne donnent qu’une vignette d’environ 480 pixels. Les enfants d’Antoine n’y sont pas lisibles. Le texte dit que la généalogie « résulte » des contrats cités.
+Les 68 scans JP2 d’Internet Archive (`VEAE082423`, `_jp2.zip`) ont été ouverts. Aucune page n’est un arbre de noms. La planche montre deux médailles et deux écus, légendés « branche aînée » et « branche cadette ». La légende parle d’une médaille chez Gaspard de Pingon. Elle ne nomme pas un fils d’Antoine d’Aranc.
+
+L’arrêt dit que l’arbre généalogique annexé sera retenu « dans le même registre », ou enregistré au choix des requérants (pages du texte OCR 12 et 62). Ce feuillet n’est pas dans le volume numérisé. Il est à demander au registre de l’arrêt, Chambre des comptes de Turin, 19 janvier 1779.
+
+Un autre arbre est seulement inventorié. Dans la preuve de Malte de feu Antoine de Pingon, chevalier, rôle du 6 septembre 1560, l’arrêt énumère « un arbre de descendance d’icelle maison, et agnation de Pingon », avec les titres en marge. Les premiers titres imprimés sont Jean, lettres de 1295, Bermond d’Aix, 23 juillet 1332, puis Louis et Peyret, fils de Bermond, 9 janvier 1337. L’arbre lui-même n’est pas reproduit. Cette liste ne donne pas un fils à l’Antoine d’Aranc de 1437.
 
 Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. La notice Wikipédia d’Emmanuel-Philibert, qui cite Foras t. IV p. 403, dit Pierre notaire de Poncin, appelé à Chambéry en 1448. C’est le secrétaire, neveu de François. La page n’a pas été lue dans Foras.
 
@@ -85,6 +89,8 @@ Lu à l’écran, pas dans les minutes.
 | AD Ain `3 E 1648-1680` | Filet. Dubreuil Claude-Joseph. | Idem. |
 | Donation 29 I 1457, notaire Chapuis | Déjà citée par l’arrêt. Pierre, fils de Jean, donne à Michel de Pingon, chapelain d’Aranc. | La chapellenie n’est pas une agnation. |
 | Contrat 3 I 1437, notaire Chabodi | Antoine, fils de François d’Aranc, épouse Jeanne de Lyobard. | C’est la maison titrée, côté Dôle ensuite. |
+| Registre de l’arrêt, Turin, 19 I 1779 | L’arbre généalogique annexé, retenu « dans le même registre ». Absent du volume numérisé. | Tant qu’il n’est pas lu, il ne nomme personne. Salle ou reproduction. |
+| Rôle de Malte, 6 IX 1560 | Arbre de descendance de la maison, titres en marge à partir de Jean, 1295. Non reproduit dans l’arrêt. | La liste imprimée ne donne pas un fils à Antoine d’Aranc. |
 
 Même office, pas même sang. Visite pastorale d’août 1655 : chapelle Saint-Michel, « possession de la famille PINGON d’Aranc ». Dubreuil note Jean-Antoine recteur en 1661, et le praticien Claude François recteur en 1709. Ces mentions orientent les nominations. Elles ne sont pas l’acte de nomination, et elles ne nomment pas le père de Jean Pigoz.
 
