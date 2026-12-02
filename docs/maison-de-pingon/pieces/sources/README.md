@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026 ~09h (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~11h (Europe/Zurich).
 
 ## Colligés (notes dans ce dossier)
 
@@ -22,6 +22,8 @@ Mise à jour : 2 déc. 2026 ~09h (Europe/Zurich).
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
 | Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md) |
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
+| REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
+| Baronnie Givors | AD Rhône 1E2333–2336 | [`givors-baronie-1e2333-note.md`](givors-baronie-1e2333-note.md) |
 
 Binaires non commités (taille) ; re-téléchargeables aux URLs ci-dessus.
 
