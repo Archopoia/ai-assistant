@@ -63,7 +63,7 @@ Lu à l’écran, pas dans les minutes.
 
 **Rivat.** Notice `3 E 1774-1780`, Charles Rivat, notaire à Boyeux-Saint-Jérôme, 1644–1673. Le détail donne `3 E 1774` = 1644–1646 et `3 E 1775` = 1647–1649. La colonne des vues est vide. Les minutes ne sont pas en ligne. Aucun nom de partie dans la notice.
 
-**Boyeux-Saint-Jérôme, état civil.** 177 réponses. La première page ne montre pas de registre des années 1640. Les pages 2 à 5 n’ont pas été ouvertes. On ne conclut pas à l’absence.
+**Boyeux-Saint-Jérôme, état civil.** 177 réponses, quatre pages, liste par dates. Les lignes Boyeux commencent aux tables décennales de 1792 – an X. Rien avant. Les pages 2 et 3 vont de 1899 à 1923. La page 4 a été vue jusqu’en 1928, pas jusqu’au bout : l’ordre chronologique empêche qu’un registre de 1644 y soit caché. Aucune vue de registre n’a été ouverte. Le relevé payant REGAIN `056a-M1643` couvre pourtant des mariages de Boyeux de 1643 à 1829. Le papier existe quelque part. Il n’est pas dans cette liste en ligne, sous ce nom de commune.
 
 **Recherche « Pingon », 33 notices.** Deux antérieures à 1644 nomment une personne. Aucune ne dit un fils d’Antoine d’Aranc, ni le père de Jean-Antoine.
 
