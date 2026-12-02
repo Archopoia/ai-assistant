@@ -215,11 +215,54 @@ main { padding: 1.6rem 0 3.5rem; }
   font-size: .78rem;
   cursor: pointer;
 }
-.chip[aria-pressed="true"] {
+.chip[aria-pressed="true"],
+.chip[aria-selected="true"] {
   background: var(--forest);
   border-color: var(--forest);
   color: #fff;
 }
+.line-tabs { margin: 1.4rem 0 1rem; }
+.line-tabs .chip {
+  font-family: var(--font-ui);
+  font-size: .95rem;
+  padding: .5rem 1rem;
+}
+.cite {
+  display: grid;
+  grid-template-columns: 148px 1fr;
+  gap: .75rem .9rem;
+  margin: .85rem 0 1.15rem;
+  padding: .75rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+.cite blockquote { margin: 0; }
+.cite blockquote p { margin: 0 0 .35rem; max-width: none; }
+.cite figcaption, .cite .cite-meta {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: .82rem;
+  color: var(--muted);
+}
+.cite img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  display: block;
+  background: #fff;
+}
+.cite-text { grid-template-columns: 1fr; }
+@media (max-width: 640px) {
+  .cite { grid-template-columns: 1fr; }
+  .cite img { height: 180px; }
+}
+.ligne-datee { margin: .4rem 0 0; padding-left: 1.15rem; }
+.ligne-datee li { margin: .28rem 0; }
+.ligne-datee small { color: var(--muted); font-family: var(--font-ui); }
 
 .tree-stage {
   position: relative;
