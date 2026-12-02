@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026 ~07h (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~09h (Europe/Zurich).
 
 ## Colligés (notes dans ce dossier)
 
@@ -19,6 +19,9 @@ Mise à jour : 2 déc. 2026 ~07h (Europe/Zurich).
 | Aranc BMS ARK (1730/1754) | AD Ain LOT2497 / LOT2502 | [`aranc-bms-ark-note.md`](aranc-bms-ark-note.md) |
 | Falletans 1749 | AD Jura `3E/383` | Jeanne × Lance — à colliger (voir dole note) |
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md) — C.F. Depingon écuyer ; J.B. JP |
+| Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
+| Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md) |
+| Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 
 Binaires non commités (taille) ; re-téléchargeables aux URLs ci-dessus.
 
