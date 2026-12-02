@@ -38,6 +38,8 @@ Le texte OCR d’Internet Archive, `VEAE082423`, fichier `_djvu.txt`, a été re
 
 Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu, et Humbert dans une discussion sur l’an mil. Pas un Humbert Pingon. Une notice en ligne qui fait rendre les comptes de la châtellenie de Poncin en 1458–1459 par un Humbert Pingon cite la série B des Archives de la Côte-d’Or. Cette série, registre B 8240, est la comptabilité des sires de Thoire-Villars au XIVe siècle. Humbert y est le sire, pas un Pingon. Cette piste est écartée.
 
+L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le texte dit que la généalogie « résulte » des contrats cités. Il ne donne pas les enfants d’Antoine.
+
 Les 68 scans JP2 d’Internet Archive (`VEAE082423`, `_jp2.zip`) ont été ouverts. Aucune page n’est un arbre de noms. La planche montre deux médailles et deux écus, légendés « branche aînée » et « branche cadette ». La légende parle d’une médaille chez Gaspard de Pingon. Elle ne nomme pas un fils d’Antoine d’Aranc.
 
 L’arrêt dit que l’arbre généalogique annexé sera retenu « dans le même registre », ou enregistré au choix des requérants (pages du texte OCR 12 et 62). Ce feuillet n’est pas dans le volume numérisé. Il est à demander au registre de l’arrêt, Chambre des comptes de Turin, 19 janvier 1779.
@@ -84,7 +86,7 @@ Lu à l’écran, pas dans les minutes.
 |------|--------------------|-----------------------------|
 | AD Ain `FRAD001_EC LOT2470` | Ouvert. 2 vues trop pâles. Aucun nom assuré. | Une seconde lecture en salle peut encore y trouver un nom. |
 | AD Ain `FRAD001_EC LOT2471` | Ouvert, 38 vues. « Joseph pigoz » à la vue 30. Pas de père lu. | Le sobriquet est au village en 1649. Il ne nomme pas le père de Jean-Antoine, ni un fils d’Antoine de 1437. |
-| AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Notice en ligne, **pas de visionneuse**. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins. | Relier Jean-Antoine à François de 1424. Salle seulement. |
+| AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Notice en ligne, **pas de visionneuse**. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins, chapelle, noblesse éventuelle. | Relier Jean-Antoine à François de 1424. Salle seulement. |
 | AD Ain `3 E 1775` | Même notaire, 1647–1649. Testament de 1648. Notice seule. | Idem. Salle seulement. |
 | AD Ain `3 E 1648-1680` | Filet. Dubreuil Claude-Joseph. | Idem. |
 | Donation 29 I 1457, notaire Chapuis | Déjà citée par l’arrêt. Pierre, fils de Jean, donne à Michel de Pingon, chapelain d’Aranc. | La chapellenie n’est pas une agnation. |
