@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~07h (Europe/Zurich).
 
 ## Colligés (notes dans ce dossier)
 
@@ -18,6 +18,7 @@ Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
 | Feuillets / Malte XVIII | AD Rhône 48H + Guigue | FMH commandeur 1762/1767 ; Échelles 1773 |
 | Aranc BMS ARK (1730/1754) | AD Ain LOT2497 / LOT2502 | [`aranc-bms-ark-note.md`](aranc-bms-ark-note.md) |
 | Falletans 1749 | AD Jura `3E/383` | Jeanne × Lance — à colliger (voir dole note) |
+| Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md) — C.F. Depingon écuyer ; J.B. JP |
 
 Binaires non commités (taille) ; re-téléchargeables aux URLs ci-dessus.
 

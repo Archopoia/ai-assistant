@@ -98,6 +98,8 @@ Les signatures disent autre chose. L’époux signe **Augustin pingon**, l’ép
 
 Donc la requête de 1906 **ne force pas** le texte du mariage sur le point décisif : en juin 1789, le registre paroissial d’Aranc porte déjà *de pingon* pour Augustin, Claude François et Agathe. Ce que l’on gagne : la chronologie « particule avant la Révolution → chute dans l’état civil → reprise 1906 » tient pour cet acte. Ce que l’on ne gagne pas : ni la noblesse, ni le lien agnatique avec Cusy/Prangin. Particule de style local (*Sr*, *demoiselle*, *de*) dans un BMS de Bugey n’est pas un acte récognitif.
 
+**Complément 2026-12-02 (Jacquet inventaire Aranc 1990) :** dès **1790**, le greffe de la curialité du Marquisat de Rougemont mentionne un Sieur **C.F. Depingon, écuyer**, demeurant à Aranc (litige vs E. Grand de Nantua). Cohérent avec Claude François °1729–†1799. Un **J.B. Pingon** est juge de paix du canton en 1793–1799. Cela documente une **montée de style** (*Depingon* / *écuyer* / offices) dans la lignée vivante — toujours sans filiation prouvée vers Prangin/Cusy.
+
 Le 9 mai 1906, à Belley, le président ordonne la communication au procureur de la République ; le tribunal enchaîne. La procédure aboutit à la rectification : Jean Julien meurt en 1945 curé de Bény sous le nom **DE PINGON**, ce que confirment Geneawiki et sa tombe. Une annotation marginale de novembre 1950 sur la requête paraît viser une mention ultérieure ; on n’en tire rien de plus sans le registre.
 
 ### Ce que l’on ne tient pas encore
