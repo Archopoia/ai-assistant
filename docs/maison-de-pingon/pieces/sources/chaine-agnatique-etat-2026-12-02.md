@@ -1,4 +1,4 @@
-# Chaîne agnatique — état de la preuve (2 déc. 2026, 12h40, Paris)
+# Chaîne agnatique — état de la preuve (2 déc. 2026, 12h55, Paris)
 
 Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
 
@@ -7,6 +7,24 @@ Relu sur les pièces déjà dans le dossier, plus les notices publiques atteinte
 Il n’y a pas d’acte de père à fils entre François, en 1424, et Jean-Antoine, en 1644. L’arrêt de Turin du 19 janvier 1779, colligé, envoie la postérité de François d’Aranc à **Dôle**, pas chez les Pigoz. Les actes récognitifs qui existent (preuves de Malte de 1548–1549, arrêt de 1779) sont ceux de la maison titrée. La ligne vivante n’y est pas raccordée.
 
 L’ANF demande une filiation mâle légitime jusqu’à un auteur muni d’un acte récognitif, puis une transmission régulière. 1789 est une particule de registre paroissial. 1906, pour ce qu’on en a, est une requête de rectification de nom. Ni l’une ni l’autre n’est un acte récognitif.
+
+## Inventaire imprimé, relu le 2 décembre 2026
+
+Deux PDF des Archives du Rhône.
+
+Le volume des pièces isolées ([media/002ae249](https://archives.rhone.fr/media/002ae249-ac75-493c-a081-922ac1344451.pdf), 520 pages) ne décrit pas les actes. À la cote `1E/2328-1E/2397` il dit seulement : « Pingon de Prangin. 1276–1790. Voir l’inventaire des fonds constitués. » La notice voisine `1E/2327 Pingeon`, 1628, est une sentence de la sénéchaussée de Lyon entre Catherine, Jean et Louise Pingeon sur l’hoirie de Geneviève Le Sauvage. Autre nom, autre lieu. Ce n’est pas Aranc.
+
+Le volume des fonds constitués ([media/3ec9b370](https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf), page de la cote 1E2328) donne l’analyse. Les seules filiations qu’elle nomme à Aranc sont celles-ci.
+
+- Reconnaissance de terres par François de Pingon ou Pierre de Pingon, son père, du lieu d’Aranc, en son nom et au nom de son neveu Pierre, secrétaire ducal, au profit de noble Jean Caron. Sans année dans l’analyse.
+- Testament de noble François de Pingon, d’Aranc, fils de Pierre de Pingon, damoiseau. Legs à noble Pierre, secrétaire, son neveu, et à Jean de Pingon, son frère. Héritier universel : **Antoine de Pingon, son fils** (1424).
+- Vente par Benoît Blanc, dit Barbier, laboureur d’Aranc, à **noble Benoît de Pingon, fils de feu noble Claude de Pingon** : un curtil au lieu, un pré « de Salagnye », une demi-sétive de pré « de la Baratonière », 87 livres tournois. Deuxième copie collationnée. **Aucune année** dans l’analyse. Le carton court de 1420 à 1789. Claude n’est pas dit fils d’Antoine, ni père de Jean-Antoine.
+- Extrait baptistaire de Claude-Antoine, fils de Jean-Baptiste de Pingon et de Françoise Leschenard, curé d’Étrepigney, 1698. C’est la Comté, pas le village.
+- « Généalogie de la maison de Pingon établie à Dôle en Franche-Comté, fondatrice de la chapelle d’Aranc. » La pièce est annoncée. Son texte n’est pas copié. Elle attribue la fondation à la maison de Dôle.
+- Extrait mortuaire de messire Augustin de Pingon, chanoine de Lagnieu. Sans année dans l’analyse.
+- Contrat de 1773 d’Aimé-Vincent-Gaspard, fils de feu Hiacynthe et de Louise-Catherine de Malyvert. Ligne titrée.
+
+Aucun de ces articles ne nomme un fils qui joigne Antoine, héritier en 1424, à Jean-Antoine, marié en 1644. Benoît, fils de Claude, est un noble acheteur à Aranc. Sans date et sans père de Claude, il reste dans le carton, pas dans la chaîne.
 
 ## Ce que l’inventaire dit, et ce qu’il ne dit pas
 

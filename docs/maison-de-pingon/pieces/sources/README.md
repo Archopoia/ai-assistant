@@ -21,7 +21,7 @@ Mise à jour : 2 déc. 2026 ~13h (Europe/Paris).
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md). C.F. Depingon, écuyer. J.B., juge de paix |
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
 | Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Non lu. 1819 contre 1823 |
-| Chaîne 1424–1644 | arrêt 1779 + 1E2328 + 3 E 1774/1775 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Pont non fait |
+| Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Fils à Aranc : Antoine (1424), Benoît fils de Claude (sans année). Pont non fait |
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
 | Baronnie Givors | AD Rhône 1E2333–2336 | [`givors-baronie-1e2333-note.md`](givors-baronie-1e2333-note.md) |
