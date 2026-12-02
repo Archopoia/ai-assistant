@@ -16,7 +16,10 @@ Source de la pagination : notices de libraires (Le Beau Livre, fascicules IV/26�
 ## État numérique
 
 - Gallica : les tomes **1** et **3** sont repérés. Le **tome IV n’est pas exploité ici**. L’accès Gallica est bloqué, ou le volume n’est pas numérisé dans cet environnement.
-- L’extinction de Cusy en **1819** (Aimé-Vincent-Gaspard) est déjà citée via l’armorial de Savoie sur Wikipédia, et via Devos. Elle est **à vérifier** sur le texte de Foras, tome IV, en salle ou sur PDF.
+- La notice Wikipédia d’Emmanuel-Philibert cite Foras, t. IV, **p. 403, 404, 406–407 et 411**, pour la généalogie du XVIe siècle. Ces pages n’ont pas été lues. Elles ne datent pas une extinction.
+- L’extinction de Cusy en **1819** est citée par l’armorial de Savoie sur Wikipédia, et par Devos, comme venant de Foras. La page n’est pas donnée, et le fascicule n’est pas sous les yeux.
+- Conflit, non tranché. Rhône Médiéval, d’après Michèle Brocard, *Châteaux et maisons fortes savoyards*, fait mourir Amédée-Gaspard en **1823** et léguer Sallenôves et Marlioz à Eugène de La Prunarède, beau-frère. Ce n’est pas Foras. 1819 et 1823 restent côte à côte.
+- Cusy, Prangin et Sallenôves sont des titres de la même ligne mâle. Foras, une fois lu, datera l’extinction de cette ligne, pas trois extinctions séparées.
 
 ## Suite
 
