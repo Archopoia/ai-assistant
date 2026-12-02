@@ -46,6 +46,7 @@
     <article class="card">
       <h2>Aranc (vivante)</h2>
       <p>Joseph épouse Mollie en 1725. Vient Claude François. Puis Augustin épouse Agathe en 1789, sous la forme <em>de pingon</em>. Plus loin, Pierre-Joseph, puis Jean, Pierre et Claude. La particule civile date de 1906.</p>
+      <p><a href="#aranc-recit">Lire ce récit</a></p>
     </article>
   </div>
 
@@ -58,6 +59,7 @@
     <li><strong>1922–</strong>. Pierre-Joseph, puis Jean, Pierre et Claude : usage contemporain du nom.</li>
   </ul>
 
+  <div class="prose" id="aranc-recit"></div>
   <div class="prose" id="texte">
     <!-- filled from markdown fetch if available; static fallback below -->
   </div>
@@ -73,12 +75,27 @@
 
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <script>
-fetch('Monographie-Maison-de-Pingon.md')
-  .then(r => r.text())
-  .then(md => {
-    document.getElementById('texte').innerHTML = marked.parse(md);
+function sliceAranc(md) {
+  const start = md.search(/^## Le nœud Aranc/m);
+  if (start < 0) return '';
+  const rest = md.slice(start);
+  const end = rest.search(/^## Sources\s*$/m);
+  return (end < 0 ? rest : rest.slice(0, end)).trim();
+}
+
+Promise.all([
+  fetch('Dossier-ANF-Pingon.md').then(r => r.text()),
+  fetch('Monographie-Maison-de-Pingon.md').then(r => r.text())
+])
+  .then(([dossier, mono]) => {
+    const aranc = sliceAranc(dossier);
+    document.getElementById('aranc-recit').innerHTML = aranc
+      ? marked.parse(aranc)
+      : '<p class="note">Le récit d’Aranc est dans le <a href="Dossier-ANF-Pingon.md">dossier</a>.</p>';
+    document.getElementById('texte').innerHTML = marked.parse(mono);
   })
   .catch(() => {
+    document.getElementById('aranc-recit').innerHTML = '<p class="note">Ouvrez le <a href="Dossier-ANF-Pingon.md">dossier</a>.</p>';
     document.getElementById('texte').innerHTML = '<p class="note">Ouvrez <a href="Monographie-Maison-de-Pingon.md">le Markdown</a>.</p>';
   });
 </script>
