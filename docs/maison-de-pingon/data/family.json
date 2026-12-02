@@ -153,12 +153,14 @@
       "place": "Aranc → Savoie",
       "sex": "M",
       "branch": "aranc-medieval",
-      "occupation": "Secrétaire ducal de Savoie",
-      "summary": "Fils de Jean (frère de François) selon arrêt 1779 ; neveu de François (1424 / 1445). Donation 29 I 1457 à Michel chapelain d’Aranc. Pont vers Prangin / Cusy.",
+      "occupation": "Secrétaire ducal de Savoie ; conseiller d’État ; chambellan",
+      "summary": "Fils de Jean (frère de François) selon arrêt 1779 ; neveu de François (1424 / 1445). Donation 29 I 1457 à Michel chapelain d’Aranc. Missel dominicain Chambéry : note f. 231 — offrande missel + calice **31 VIII 1467** à la chapelle des Dominicains par Pierre de Pingon, secrétaire / conseiller / chambellan de Blanche de Montferrat (BM Chambéry ; Heid-Guillaume). Pont vers Prangin / Cusy.",
       "tags": [
         "secrétaire ducal",
         "pont Savoie",
-        "1457"
+        "1457",
+        "1467",
+        "Chambéry"
       ],
       "parents": [
         "jean-frere-francois"
@@ -167,7 +169,8 @@
       "children": [],
       "sources": [
         "AD Rhône 1E2328",
-        "Arrêt Turin 19 I 1779"
+        "Arrêt Turin 19 I 1779",
+        "BM Chambéry Missale Praedicatorum / Heid-Guillaume 1998"
       ]
     },
     {
@@ -1323,7 +1326,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Feuillan, Prangin (Lochieu) ; coseigneur de Culoz ; officier dragons",
-      "summary": "Fils d’Hiacynthe × Malyvert. Mariages Montessus 1773/76 ; Benoit de La Prunarède 1802. †1819 Genève. Portrait Dupra 1774. Foras extinction Cusy 1819. °1748 vs 1753. Identifié au « Gaspard Vincent de Pingon de Prangin » du dossier armes 19 I 1779 (Mola). ABIS Belley : tuilerie La Palière (Lavours/Lochieu) bâtie 1722 sur terres de la Dame de Prangin ; bail AVG 1 I 1779 ; propriétaire déjà Joseph Cottin en 1818 — dispersion domaniale autour de l’extinction.",
+      "summary": "Fils d’Hiacynthe × Malyvert. Mariages Montessus 1773/76 ; Benoit de La Prunarède 1802. †1819 Genève. Portrait Dupra 1774. Foras extinction Cusy 1819. °1748 privilégié (titre Devos 1994) vs 1753 (dubreuil). Identifié au « Gaspard Vincent de Pingon de Prangin » du dossier armes 19 I 1779 (Mola). ABIS : La Palière 1722→AVG→Cottin 1818. Bio Révolution : Devos, « Les tribulations d’un gentilhomme savoyard… » RS 1994.",
       "tags": [
         "1773",
         "Prangin",
@@ -1331,7 +1334,8 @@
         "Foras",
         "extinction 1819",
         "Genève",
-        "La Palière"
+        "La Palière",
+        "Devos 1994"
       ],
       "parents": [
         "hiacynthe-sallenoves",
@@ -1343,7 +1347,8 @@
         "AD Rhône 1E2328",
         "Man8rove",
         "Geneanet dubreuil",
-        "Devos Revue savoisienne 1995",
+        "Devos Revue savoisienne 1994 (tribulations)",
+        "Devos Revue savoisienne 1995 (maison Pingon)",
         "contamine-sarzin Sallenove",
         "ABIS Belley tuilerie La Palière 2014"
       ]

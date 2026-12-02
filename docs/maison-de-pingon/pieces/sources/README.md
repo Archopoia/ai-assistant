@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026 ~01h (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~03h (Europe/Zurich).
 
 ## Colligés (notes dans ce dossier)
 
@@ -13,6 +13,7 @@ Mise à jour : 2 déc. 2026 ~01h (Europe/Zurich).
 | Vieu 1725 lacune AD | FranceGenWeb commune | [`vieu-1725-lacune-note.md`](vieu-1725-lacune-note.md) |
 | Feuillets / Malte | AD Rhône 1E2394 + Wikisource 1759 | François-Marie-Hyacinthe 1754–1786 |
 | La Palière / extinction | [ABIS Belley 2014](http://abisbelley.blogspot.com/2014/08/a-propos-de-la-tuilerie-de-la-paliere.html) | AVG titres Lochieu ; Cottin 1818 |
+| Devos / Mareschal / Calames | Sabaudia + Guichenon H 97 | [`devos-mareschal-calames-note.md`](devos-mareschal-calames-note.md) |
 
 Binaires non commités (taille) ; re-téléchargeables aux URLs ci-dessus.
 

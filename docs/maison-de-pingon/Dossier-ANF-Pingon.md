@@ -68,7 +68,9 @@ La chaîne Geneanet (faust3 / lucile1950) remonte à Aranc : **Joseph Pingon, ma
 
 Côté collatéraux : **Alexis** (°17 VII 1702), fils de Claude × Anne Jasseron (mariés 6 II 1691), petit-fils d’**Étienne** × Naillod — ligne faust3 **sans raccord** montré à Joseph. Le « demi-frère » Joseph/Alexis (lucile1950) n’est pas confirmé sur faust3. Alexis est vice-châtelain de Rougemont, marchand, noyé 1764 ; son neveu le **chanoine** Augustin accompagne le convoi (TFDN).
 
-La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard 1748–1819. Armes Foras : d’azur à une fasce d’or (cadette Cusy flanquée de deux pointes d’argent). Devise *Soli Deo Gloria*. Rietstap donne une variante écartelé en sautoir — à colliger sur Foras t. IV.
+La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard **1748–1819** (°1748 privilégié : titre Devos 1994). Armes Foras : d’azur à une fasce d’or (cadette Cusy flanquée de deux pointes d’argent). Devise *Soli Deo Gloria*. Rietstap donne une variante écartelé en sautoir — à colliger sur Foras t. IV (livraison 27 / p. ~398–424).
+
+**Collation salle (titrée)** : Devos, *Les tribulations… AVG* (RS 1994) + *La maison Pingon…* (RS 1995) ; Mareschal, *Quelques vieux papiers des Pingon* (Acad. Savoie 1890/1893, AD 73 PER747-40) ; Guichenon H 97 / Calames `27-18bis` Preuves du chevalier, `27-22` Mémoires, `27-23` Généalogie (Folia Montpellier — déjà listées dans la monographie).
 
 ---
 
