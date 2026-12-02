@@ -25,7 +25,7 @@ Mise à jour : 2 déc. 2026 ~11h (Europe/Zurich).
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
 | Baronnie Givors | AD Rhône 1E2333–2336 | [`givors-baronie-1e2333-note.md`](givors-baronie-1e2333-note.md) |
 
-Les binaires ne sont pas versés dans le dépôt, à cause de la taille. On peut les télécharger de nouveau aux adresses ci-dessus.
+PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
 ## Encore bloqués
 
