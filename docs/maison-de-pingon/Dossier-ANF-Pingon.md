@@ -86,7 +86,7 @@ Jean Julien demande, sur le fondement des articles 99 et 101 du Code civil, que 
 
 Pour y parvenir, il déroule sa filiation. C’est la même que Geneanet, jusqu’à Augustin. Il est fils de Jean Louis Pingon et d’Henriette Brunet. Il est petit-fils de Jean Marie et de Rosalie Bulliod. Jean Louis est né à Aranc le 25 janvier 1825. Il est arrière-petit-fils d’Augustin et d’Agathe. Jean Marie est né le 1er prairial an III.
 
-Puis il avance ce qui porte vraiment le dossier. Le 22 juin 1789, à Aranc, Lagnieu ayant été biffé sur la minute, Augustin aurait épousé Agathe sous les noms **Augustin de Pingon** et **Agathe de Pingon**. Lui serait fils de Claude François de Pingon et de demoiselle Geneviève Suzanne Cattin. Elle serait fille de Claude de Pingon et de Barbe Besson. Il y aurait dispense de consanguinité au troisième degré. Ses frères Joseph Marie, né le 3 avril 1787, et Pierre, mort en 1854, auraient été inscrits eux aussi sous **de Pingon**. Enfin, le frère de Claude-François, chanoine de Lagnieu, aurait été inhumé sous le nom Augustin de Pingon. La date de décès lue sur la minute, autour de 1781, reste à vérifier sur l’original. Ce n’est en tout cas pas l’Augustin cultivateur mort en 1844.
+Puis il avance ce qui porte vraiment le dossier. Le 22 juin 1789, à Aranc, Lagnieu ayant été biffé sur la minute, Augustin aurait épousé Agathe sous les noms **Augustin de Pingon** et **Agathe de Pingon**. Lui serait fils de Claude François de Pingon et de demoiselle Geneviève Suzanne Cattin. Elle serait fille de Claude de Pingon et de Barbe Besson. Il y aurait dispense de consanguinité au troisième degré. Ses frères Joseph Marie, né le 3 avril 1787, et Pierre, mort en 1854, auraient été inscrits eux aussi sous **de Pingon**. Enfin, le frère de Claude-François, chanoine de Lagnieu, aurait été inhumé sous le nom Augustin de Pingon. L’article 6 de la minute se lit « décédé en 1781 ». C’est l’allégation du requérant, pas le registre de sépulture, et pas l’extrait mortuaire annoncé dans le carton 1E2328. Ce n’est en tout cas pas l’Augustin cultivateur mort en 1844.
 
 ### Collation du mariage d’Aranc, 22 juin 1789
 
@@ -148,11 +148,17 @@ Ici, la chaîne de père en fils est claire. Elle mène pourtant à des Pingon d
 
 ---
 
-## Ce qu’il reste à lire
+## État de la preuve, 2 décembre 2026
 
-Le mariage de 1789 est collationné. Voir plus haut. Restent les actes de Joseph Marie et de Pierre, pour voir s’ils portent vraiment *de* au XIXe siècle. Reste la fin du jugement de 1906, le dispositif d’accord et les pièces jointes, au greffe civil de Belley, sous-série **3 U** des Archives de l’Ain. Reste l’ordonnance de 1975, si elle existe. Reste le décès du chanoine à Lagnieu. Reste Foras, tome IV, pour dater l’extinction des branches Cusy, Prangin et Sallenôves. Sur l’acte de 1789 lui-même, il faut confirmer le patronyme de la mère d’Agathe et le prénom exact de son père, *Claude* ou *Pierre Claude*.
+Le détail et les cotes sont dans `pieces/sources/chaine-agnatique-etat-2026-12-02.md`.
 
-Rien de tout cela ne rend, à lui seul, Jean ou Pierre recevables à l’ANF. Cela permet seulement d’écrire l’histoire de la greffe sans flou.
+Le pont de 1424 à 1644 n’est pas fait. L’arrêt de 1779 place la postérité de François à Dôle. Les premiers actes notariés primaires de la chaîne vivante restent à lire aux Archives de l’Ain : `3 E 1774`, contrat Rivat de 1644, et `3 E 1775`, testament de 1648. Ils peuvent dire qui était le père de Jean-Antoine. Ils ne peuvent pas, à eux seuls, rejoindre François. L’inventaire 1E2328 dit la maison de Dôle « fondatrice de la chapelle d’Aranc ». C’est la phrase d’inventaire. Ce n’est pas l’acte.
+
+La minute de 1906, article 6, date la mort du chanoine de Lagnieu de 1781. Le registre de sépulture et l’extrait du Rhône ne sont pas ouverts. Foras, tome IV, pages 393 à 424, n’est pas lu. Une notice dit l’extinction de Cusy en 1819. Brocard, repris par Rhône Médiéval, fait mourir Amédée-Gaspard en 1823 et passer Sallenôves et Marlioz à son beau-frère. Les deux dates restent en conflit. Cusy, Prangin et Sallenôves sont des titres d’une seule ligne, pas trois branches à éteindre séparément.
+
+Sur l’acte de 1789, une seconde lecture des mêmes vues ne fixe ni *Pierre* devant Claude, ni *Besson* après Barbe. Les actes de Joseph Marie, 3 avril 1787, et de Pierre, mort en 1854, ne sont pas ouverts. Le *de* du XIXe siècle reste l’affirmation de la requête. Le jugement de Belley s’arrête, sur le second feuillet, à l’ordonnance du 9 mai 1906 et à « Vu la requête ». Le dispositif est en sous-série 3 U, non vu.
+
+Rien de tout cela ne rend Jean ou Pierre recevables à l’ANF. L’acte récognitif, quand il existe, est celui de la maison titrée. La ligne vivante ne l’atteint pas.
 
 ---
 
