@@ -1,4 +1,4 @@
-# Chaîne agnatique — état de la preuve (2 déc. 2026, 12h55, Paris)
+# Chaîne agnatique — état de la preuve (2 déc. 2026, 13h00, Paris)
 
 Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
 
@@ -25,6 +25,22 @@ Le volume des fonds constitués ([media/3ec9b370](https://archives.rhone.fr/medi
 - Contrat de 1773 d’Aimé-Vincent-Gaspard, fils de feu Hiacynthe et de Louise-Catherine de Malyvert. Ligne titrée.
 
 Aucun de ces articles ne nomme un fils qui joigne Antoine, héritier en 1424, à Jean-Antoine, marié en 1644. Benoît, fils de Claude, est un noble acheteur à Aranc. Sans date et sans père de Claude, il reste dans le carton, pas dans la chaîne.
+
+## Arrêt de 1779, OCR intégral, 13h00
+
+Le texte OCR d’Internet Archive, `VEAE082423`, fichier `_djvu.txt`, a été relu en entier. « Aranc » y est écrit Arant. Les fils qu’il nomme sont ceux déjà colligés.
+
+- Noble Antoine, fils de noble François de Pingon d’Arant, épouse Jeanne de Lyobard le 3 janvier 1437, notaire Chabodi. C’est le seul fils de François que le livre nomme.
+- Pierre, secrétaire, est neveu de François et fils de Jean. Jean et François sont dits fils de Pierre Ier, lui-même fils de Bermond d’Aix en 1332. C’est la généalogie que l’arrêt retient. La légende d’Aix reste celle que Mareschal critique. Le livre ne la remplace pas par une autre souche.
+- Le 29 janvier 1457, notaire Chapuis, Pierre donne à noble Michel de Pingon, chapelain d’Arant. Une passe d’OCR écrit « 210 janvier ». L’autre passe, et la collation déjà faite, portent le 29. Michel n’est pas dit fils d’Antoine.
+- La branche de François « subsiste encore à Dôle en Franche-Comté ». Aucun nom entre Antoine et les habitants de Dôle de 1779 (Augustin Charles, Françoise Magdalaine, Anne Philippine Augustine).
+- Ni Benoît, ni Claude, ni Pigoz, ni Boyeux, ni Leschenard, ni Étrepigney.
+
+Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu, et Humbert dans une discussion sur l’an mil. Pas un Humbert Pingon. Une notice en ligne qui fait rendre les comptes de la châtellenie de Poncin en 1458–1459 par un Humbert Pingon cite la série B des Archives de la Côte-d’Or. Cette série, registre B 8240, est la comptabilité des sires de Thoire-Villars au XIVe siècle. Humbert y est le sire, pas un Pingon. Cette piste est écartée.
+
+L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le texte dit que la généalogie « résulte » des contrats cités. Il ne donne pas les enfants d’Antoine.
+
+Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. La notice Wikipédia d’Emmanuel-Philibert, qui cite Foras t. IV p. 403, dit Pierre notaire de Poncin, appelé à Chambéry en 1448. C’est le secrétaire, neveu de François. La page n’a pas été lue dans Foras.
 
 ## Ce que l’inventaire dit, et ce qu’il ne dit pas
 
