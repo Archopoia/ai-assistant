@@ -18,7 +18,8 @@ Commune de Saint-Romain-en-Gier, notice [Louis Pingon (1894–1944)](https://sai
 ## Croisement Prangin
 
 - Gaspard °1718 = frère d’Hyacinthe × Malyvert / FMH Malte — chanoine-comte de Lyon (fonds **1E2328–2397**).
-- Lombard Déaux 2012 : *« Le dernier seigneur de Givors : Gaspard de Pingon de Prangin »* (USHR / *Givors et sa région*) — à lire en salle pour le rôle Givors / patronage.
+- Lombard Déaux 2012 : *« Le dernier seigneur de Givors : Gaspard de Pingon de Prangin »* (USHR / *Givors et sa région*) — à lire en salle.
+- Fonds AD Rhône **1E2333–2336** Baronnie de Givors (voir `givors-baronie-1e2333-note.md`).
 
 ## Lecture pour Aranc
 

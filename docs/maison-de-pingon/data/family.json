@@ -545,13 +545,14 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; mansionnaire de Givors ; aumônier du roi de Sardaigne ; chamarier",
-      "summary": "Olivier : °6 II 1718 ; chanoine-comte Lyon 1742 ; VG Cluse/Vienne ; abbé St-Sauveur Blaye 1763 ; aumônier Sardaigne ; chamarier 1779 ; réfugié Savoie XII 1790. Notice Saint-Romain-en-Gier : en **1778**, comme mansionnaire de Givors, appuie un Claude Pingon maçon (canal) — parenté « sans certitude » (parallèle homonymie/clientèle). Lombard Déaux 2012 : « dernier seigneur de Givors ». Oncle d’AVG (1779). Cœur fonds 1E Rhône.",
+      "summary": "Olivier : °6 II 1718 ; chanoine-comte Lyon 1742 ; VG Cluse/Vienne ; abbé St-Sauveur Blaye 1763 ; aumônier Sardaigne ; chamarier 1779 ; réfugié Savoie XII 1790. **Baronnie de Givors** dans le fonds : AD Rhône **1E2333–2336** (titres mansionnaires 1706–1757 ; procédures 1739–1787). Notice Saint-Romain : **1778** appuie Claude Pingon maçon (canal) — parenté « sans certitude ». Lombard Déaux 2012 : « dernier seigneur de Givors ». Oncle d’AVG (1779).",
       "tags": [
         "1718",
         "1778",
         "1779",
         "1790",
         "Givors",
+        "1E2333",
         "Lyon",
         "aumônier"
       ],
@@ -560,7 +561,7 @@
       "children": [],
       "sources": [
         "Olivier Manuel reliures armoriées sér. 5 (IA manueldelamateur05oliv)",
-        "AD Rhône inventaire Pingon de Prangin",
+        "AD Rhône 1E2333–2336 Baronnie de Givors",
         "Wikisource Dict. hist. 1759",
         "saintromainengier.fr / Louis Pingon",
         "Lombard Déaux 2012 (USHR)"

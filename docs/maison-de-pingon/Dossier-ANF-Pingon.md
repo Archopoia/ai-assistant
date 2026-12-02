@@ -102,6 +102,8 @@ Donc la requête de 1906 **ne force pas** le texte du mariage sur le point déci
 
 **Parallèle 2026-12-02 — Saint-Romain-en-Gier :** maçons Pingon (Condrieu → Saint-Romain, particule marginale) ; en **1778** un Claude Pingon est appuyé par le chanoine **Gaspard de Pingon** (mansionnaire de Givors = Prangin °1718). La notice municipale refuse d’affirmer le lien de parenté. Même structure documentaire qu’Aranc : proximité onomastique / patronage titré **sans** chaîne agnatique. Foras t. IV art. *de Pingon* (p. 393–424) reste à colliger en salle.
 
+**Leviers BMS payants (REGAIN Ain, dig8) :** relevés **012-B1643** (Aranc ° 1643–1730), **012-M1652** (Aranc X 1652–1792), **056a-M1643** (Boyeux X dès 1643), **441-M1665** (Vieu-d’Izenave X 1665–1902 — mariage 1725). Fonds Prangin : **1E2333–2336** Baronnie de Givors (titres mansionnaires 1706–1757).
+
 Le 9 mai 1906, à Belley, le président ordonne la communication au procureur de la République ; le tribunal enchaîne. La procédure aboutit à la rectification : Jean Julien meurt en 1945 curé de Bény sous le nom **DE PINGON**, ce que confirment Geneawiki et sa tombe. Une annotation marginale de novembre 1950 sur la requête paraît viser une mention ultérieure ; on n’en tire rien de plus sans le registre.
 
 ### Ce que l’on ne tient pas encore
