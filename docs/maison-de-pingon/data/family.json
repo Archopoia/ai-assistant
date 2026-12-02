@@ -739,10 +739,12 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Cultivateur",
-      "summary": "Marié le 28 août 1758 à Jujurieux avec Suzanne Geneviève Cattin (faust3). Père d’Augustin. Dans l’acte 1789 : « Sr Claude François de pingon ». Signe « De Pingon père ». Cultivateur dans la tradition ; à croiser avec BMS.",
+      "occupation": "Cultivateur ; stylé « écuyer » en 1790 (Jacquet)",
+      "summary": "Marié le 28 VIII 1758 à Jujurieux avec Suzanne Geneviève Cattin (faust3). Père d’Augustin. BMS 1789 : « Sr Claude François de pingon » / signature « De Pingon père ». Inventaire Jacquet Aranc 1990 : litige 1790 Demoiselle E. Grand de Nantua × Sieur **C.F. Depingon, écuyer**, demeurant à Aranc (curialité Marquisat de Rougemont) — candidat d’identité très fort (initiales + lieu + style Depingon). Cultivateur dans la tradition ; écuyer = auto-qualification locale, pas preuve Cusy.",
       "tags": [
         "de pingon 1789",
+        "Depingon 1790",
+        "écuyer",
         "père 1789"
       ],
       "parents": [
@@ -763,7 +765,8 @@
       "sources": [
         "Mariage Aranc 22 VI 1789",
         "Geneanet faust3",
-        "Faure David-Nillet (14 enfants)"
+        "Faure David-Nillet (14 enfants)",
+        "Jacquet inventaire Aranc 1990 (C.F. Depingon écuyer)"
       ]
     },
     {
@@ -1850,10 +1853,12 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "",
-      "summary": "Frère d’Augustin (faust3).",
+      "occupation": "Juge de paix du canton d’Aranc ? (Jacquet 1793–1799)",
+      "summary": "Frère d’Augustin (faust3). Jacquet 1990 : **J.B. Pingon** juge de paix du canton d’Aranc en **1793**, encore cité 1795 et 1799 — candidat d’identité. À colliger nomination / greffe justice de paix. Distinct du Jean-Baptiste Étrepigney (cadette Dôle).",
       "tags": [
-        "faust3"
+        "faust3",
+        "juge de paix?",
+        "Révolution"
       ],
       "parents": [
         "claude-francois",
@@ -1862,7 +1867,8 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "Geneanet faust3"
+        "Geneanet faust3",
+        "Jacquet inventaire Aranc 1990"
       ]
     },
     {
