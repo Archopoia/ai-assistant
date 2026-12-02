@@ -6,17 +6,17 @@ Mise à jour : 2 déc. 2026 ~09h (Europe/Zurich).
 
 | Pièce | Détail |
 |-------|--------|
-| Louis **Jasseron** | Chroniques bulletins paroissiaux Aranc **1941–1962** |
-| Tapuscrit | Déposé AD Ain par ses enfants |
-| *Visages de l’Ain* | juil. + sept. **1972** — « Si Aranc m’était conté » (extraits) |
-| *Aranc autrefois* | Cahiers du Dreffia **2013**, Pierrette & Georges Dupont (+ Juhem, Pélisson) — reproduction annotée du tapuscrit, 327 p. |
+| Louis **Jasseron** | Chroniques dans les bulletins paroissiaux d’Aranc, **1941–1962** |
+| Tapuscrit | Déposé aux Archives de l’Ain par ses enfants |
+| *Visages de l’Ain* | juillet et septembre **1972**, « Si Aranc m’était conté » (extraits) |
+| *Aranc autrefois* | Cahiers du Dreffia, **2013**, Pierrette et Georges Dupont (avec Juhem et Pélisson). Reproduction annotée du tapuscrit, 327 p. |
 
-Jacquet 1990 renvoie explicitement à Jasseron pour le détail des **chapelles** (dont Saint-Michel / Pingon).
+Jacquet, en 1990, renvoie explicitement à Jasseron pour le détail des **chapelles**, dont Saint-Michel et Pingon.
 
 ## Lien onomastique (prudence)
 
-Mère putatif de Joseph × Mollie : **Anne Galeroz Jasseron** (lucile1950 / dubreuil). Même patronyme villageois que le chroniqueur — **piste de lecture locale**, pas une preuve de parenté avec Louis Jasseron ni avec la maison titrée.
+Mère putative de Joseph, époux de Mollie : **Anne Galeroz Jasseron** (lucile1950, dubreuil). C’est le même patronyme villageois que le chroniqueur. C’est une **piste de lecture locale**. Ce n’est pas une preuve de parenté avec Louis Jasseron, ni avec la maison titrée.
 
 ## Suite
 
-Lire en salle / acheter Dreffia : mentions **Pingon**, chapelle Saint-Michel, familles laboureurs XVII–XVIIIe.
+Lire en salle, ou acheter le Dreffia. Chercher les mentions de **Pingon**, de la chapelle Saint-Michel, et des familles de laboureurs aux XVIIe et XVIIIe siècles.
