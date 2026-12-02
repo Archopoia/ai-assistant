@@ -484,13 +484,16 @@
       "place": "Savoie / Bresse (Feuillets)",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Chevalier de Malte ; capitaine de galères ; commandeur des Feuillets / Fluillets (Bresse)",
-      "summary": "Frère d’Hyacinthe × Malyvert et de Gaspard chanoine-comte (Wikisource Dict. hist. 1759). Forme archivistique AD Rhône 1E2394 : « François-Marie-Hyacinthe », commandeur des Feuillets — correspondance reçue 1754–1786. Candidat Noticia « Malte 1737 ». Célibat Malte — hors lignée AVG.",
+      "occupation": "Chevalier de Malte ; capitaine de galères ; commandeur des Feuillets (Bresse) ; aussi listé aux Échelles 1773",
+      "summary": "Frère d’Hyacinthe × Malyvert et de Gaspard chanoine-comte (Wikisource 1759). AD Rhône 1E2394 : correspondance commandeur Feuillets 1754–1786. Statuts Feuillets déposés « commendatore de Pingon » **1762** (48H). Guigue : commandeur Feuillets **1767** (ancien capitaine galères). Inventaire Brocard : aussi commandeur **Échelles 1773**. Candidat Noticia « Malte 1737 » (réception) — ≠ preuves Anthoine Guichenon 27-18bis (1548–49). Célibat Malte — hors lignée AVG.",
       "tags": [
         "Malte",
         "1737?",
         "Feuillets",
+        "1767",
+        "Échelles",
         "1E2394",
+        "48H",
         "Noticia"
       ],
       "parents": [],
@@ -498,7 +501,10 @@
       "children": [],
       "sources": [
         "Wikisource Dict. hist. 1759 Pingon",
-        "AD Rhône 1E2394"
+        "AD Rhône 1E2394",
+        "AD Rhône 48H inventaire Malte (1762)",
+        "Guigue / hospitaliers-saint-jean Feuillets",
+        "Acad. Savoie inventaire Brocard Échelles"
       ]
     },
     {
