@@ -1,6 +1,6 @@
 # Cadette Dôle / Étrepigney — note de dig
 
-Mise à jour : 1er déc. 2026 ~23h30 (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
 
 ## Ancre archivistique
 
@@ -14,7 +14,9 @@ Mise à jour : 1er déc. 2026 ~23h30 (Europe/Zurich).
 ## Présences onomastiques Jura (non raccordées)
 
 - **Charlotte PINGON** — confirmation Dole **12 VI 1700** (registre Menotey, AGGR PDF).
-- **Jeanne Pingon** °~1725 × **1749** Pierre-Joseph Lance à **Falletans** (geneachtimi).
+- **Jeanne Pingon** °~1725 × **1749** Pierre-Joseph Lance à **Falletans** (geneachtimi) — BMS AD Jura greffe **`3E/383`** (1748–1756) à colliger.
+- **Élisabeth Pingon** °**23 VI 1754** Annoire (39) × Jean Antoine Vielle (Brainans cloche 1783) — autre présence Jura non raccordée.
+- **Marguerite Pingon** citée tables Menotey (AGGR RP 1775–1792) — onomastique locale.
 - Cluster INSEE / marchés : **Baverans** (EARL Pingon horticulture), **Brevans**, **Authume**, **Dole**.
 - Patronyme **Leschenard** attesté en Franche-Comté (cm Fourg, Doubs, 1747–1754 — CEGFC) : cohérent géographiquement avec Étrepigney, sans lien encore prouvé.
 
@@ -25,5 +27,6 @@ Aucun père→fils Pigoz d’Aranc ↔ Dôle / François 1424. La cadette Franch
 ## Salle suivante
 
 1. AD Jura (Montmorot) — BMS Étrepigney ~1690–1710 (baptême Claude-Antoine).
-2. EC / BMS Dole — Pingon, Augustin Charles & sœurs avant/après 1779.
-3. Lire la pièce « généalogie Dôle » dans 1E2328 (AD Rhône).
+2. AD Jura **`3E/383`** Falletans 1748–1756 — mariage Jeanne × Lance 1749 (qualités / parents).
+3. EC / BMS Dole — Pingon, Augustin Charles & sœurs avant/après 1779 ; Annoire BMS °1754 Élisabeth.
+4. Lire la pièce « généalogie Dôle » dans 1E2328 (AD Rhône).

@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026 ~05h (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
 
 ## Colligés (notes dans ce dossier)
 
@@ -16,6 +16,8 @@ Mise à jour : 2 déc. 2026 ~05h (Europe/Zurich).
 | Devos / Mareschal / Calames | Sabaudia + Guichenon H 97 | [`devos-mareschal-calames-note.md`](devos-mareschal-calames-note.md) |
 | Guichenon H 97 Folia (colligé) | [Mirador 7058](https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124) | [`guichenon-h97-folia-note.md`](guichenon-h97-folia-note.md) — Malte 1548–49 vs 1737 |
 | Feuillets / Malte XVIII | AD Rhône 48H + Guigue | FMH commandeur 1762/1767 ; Échelles 1773 |
+| Aranc BMS ARK (1730/1754) | AD Ain LOT2497 / LOT2502 | [`aranc-bms-ark-note.md`](aranc-bms-ark-note.md) |
+| Falletans 1749 | AD Jura `3E/383` | Jeanne × Lance — à colliger (voir dole note) |
 
 Binaires non commités (taille) ; re-téléchargeables aux URLs ci-dessus.
 
