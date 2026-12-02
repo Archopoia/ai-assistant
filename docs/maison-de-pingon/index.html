@@ -27,9 +27,9 @@
 
 <section class="hero">
   <div class="wrap">
-    <span class="kicker">Bugey · Savoie · état civil</span>
+    <span class="kicker">Bugey, Savoie, état civil</span>
     <h1>Maison de Pingon</h1>
-    <p class="lede">La maison titrée se dit <em>originaire d’Aranc</em> (AD Rhône). La lignée vivante y habite encore. Entre les deux : un village, une chapelle, et aucun pont agnatique prouvé — pour l’instant.</p>
+    <p class="lede">La maison titrée se dit <em>originaire d’Aranc</em>, d’après les Archives du Rhône. La lignée vivante y habite encore. Entre les deux, il y a un village et une chapelle. Aucun pont agnatique n’est prouvé, pour l’instant.</p>
     <div class="btn-row">
       <a class="btn" href="arbre.html">Explorer l’arbre</a>
       <a class="btn btn-ghost" href="branches.html">Distinguer les branches</a>
@@ -41,17 +41,18 @@
 <main class="wrap">
   <div class="grid-2">
     <article class="card">
-      <h2>Ce que l’arbre montre</h2>
-      <ul>
-        <li>Nobles d’Aranc dès 1424 (testament François) — souche du fonds Prangin.</li>
-        <li>Lignée vivante : Joseph (1725) → Augustin 1789 → Jean / Pierre.</li>
-        <li>Collatéraux : Alexis vice-châtelain, chanoine Lagnieu (pièce dans 1E2328).</li>
-        <li>Cusy–Prangin–Sallenôves jusqu’à ~1790.</li>
-      </ul>
+      <h2>Ligne vivante, par dates</h2>
+      <p>1725 est un mariage, pas une naissance. Joseph n’a pas de millésime de naissance dans les fiches.</p>
+      <ol class="ligne-datee" id="ligne-datee">
+        <li>Chargement des dates…</li>
+      </ol>
+      <div class="btn-row">
+        <a class="btn btn-ghost" href="arbre.html">Ouvrir l’arbre daté</a>
+      </div>
     </article>
     <article class="card">
       <h2>Verdict ANF (court)</h2>
-      <p>Origine géographique commune ≠ filiation. Particule 1789/1906 ≠ acte récognitif. Sans chaîne agnatique 1424→1725 (ou Cusy), dépôt ANF pour la branche vivante = non.</p>
+      <p>Une origine géographique commune n’est pas une filiation. La particule de 1789, et celle de 1906, ne font pas un acte récognitif. Sans chaîne agnatique de 1424 à 1725, ou vers Cusy, un dépôt à l’ANF pour la branche vivante ne se justifie pas.</p>
       <div class="btn-row">
         <a class="btn btn-ghost" href="branches.html">Voir le tableau des liens</a>
       </div>
@@ -62,19 +63,19 @@
   <div class="grid-2" style="margin-top:1rem">
     <a class="card" href="arbre.html" style="text-decoration:none;color:inherit">
       <h2>1 · Arbre</h2>
-      <p>Fiches, recherche, filtres de branche, deep-links — UX type Geneanet / webtrees.</p>
+      <p>Fiches, recherche, filtres de branche et liens profonds, sur le modèle de Geneanet et de webtrees.</p>
     </a>
     <a class="card" href="monographie.html" style="text-decoration:none;color:inherit">
       <h2>2 · Récit</h2>
-      <p>Origines savoyardes, greffe onomastique bugiste, chronologie.</p>
+      <p>On y lit les origines savoyardes, la greffe onomastique bugiste, et la chronologie.</p>
     </a>
     <a class="card" href="preuves.html" style="text-decoration:none;color:inherit">
       <h2>3 · Preuves</h2>
-      <p>Captures LOT2520 (22 VI 1789) et requête Belley 9 V 1906.</p>
+      <p>Les captures du lot LOT2520, pour le 22 juin 1789, et la requête de Belley du 9 mai 1906.</p>
     </a>
     <a class="card" href="Dossier-ANF-Pingon.md" style="text-decoration:none;color:inherit">
       <h2>4 · Source MD</h2>
-      <p>Dossier d’instruction brut, mis à jour avec la collation 1789.</p>
+      <p>Le dossier d’instruction brut, mis à jour avec la collation de 1789.</p>
     </a>
   </div>
 
@@ -82,11 +83,33 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">Site statique GitHub Pages · mis à jour 1er décembre 2026 (Europe/Zurich) · UI : skills.sh frontend-design + web-design-guidelines.</div>
+  <div class="wrap">Site statique GitHub Pages. Mis à jour le 1er décembre 2026 (Europe/Zurich). Interface : skills.sh, frontend-design et web-design-guidelines.</div>
 </footer>
 
+<script src="assets/dates.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <script>
+fetch('data/family.json')
+  .then(r => r.json())
+  .then(data => {
+    const by = Object.fromEntries(data.people.map(p => [p.id, p]));
+    const unions = data.dateAudit?.unions || [];
+    const line = document.getElementById('ligne-datee');
+    if (!line || !window.PingonDates) return;
+    const fmt = window.PingonDates.formatDate;
+    line.innerHTML = (data.focusLine || []).map(id => {
+      const p = by[id];
+      if (!p) return '';
+      const name = `${p.given} ${p.particle ? p.particle + ' ' : ''}${p.family}`.replace(/\s+/g, ' ').trim();
+      const birth = fmt(p.birth) || 'naissance absente';
+      const death = fmt(p.death) || 'décès absent';
+      const union = unions.find(u => u.partners.includes(id) && u.date);
+      const wed = union ? ` × ${union.date}${union.place ? ' · ' + union.place : ''}` : '';
+      return `<li><a href="arbre.html#${id}">${name}</a> — ° ${birth}${wed} · † ${death}</li>`;
+    }).join('');
+  })
+  .catch(() => {});
+
 fetch('Dossier-ANF-Pingon.md')
   .then(r => r.text())
   .then(md => { document.getElementById('dossier').innerHTML = marked.parse(md); })

@@ -1,44 +1,215 @@
 (() => {
+  const D = window.PingonDates;
   const stage = document.getElementById("tree-canvas");
   const drawer = document.getElementById("tree-drawer");
   const searchInput = document.getElementById("tree-search");
   const branchChips = document.getElementById("branch-chips");
   const statusEl = document.getElementById("tree-status");
+  const conflictBox = document.getElementById("date-conflicts");
 
-  if (!stage || !drawer) return;
+  if (!stage || !drawer || !D) return;
 
   /** @type {any} */
   let data = null;
   /** @type {Record<string, any>} */
   let byId = {};
+  /** @type {Record<string, any[]>} */
+  let kidsOf = {};
   /** @type {Set<string>} */
   let activeBranches = new Set(["aranc", "collateral", "aranc-medieval"]);
+  /** @type {Set<string>} */
+  let focusSet = new Set();
+  /** @type {Set<string>} */
+  let openIds = new Set();
   let selectedId = null;
 
-  const years = (p) => {
-    const b = (p.birth || "").slice(0, 4);
-    const d = (p.death || "").slice(0, 4);
-    if (b && d) return `${b}–${d}`;
-    if (b) return `° ${b}`;
-    if (d) return `† ${d}`;
-    return "";
-  };
+  const BRANCH_ORDER = ["aranc-medieval", "savoy", "aranc", "dole", "collateral"];
 
-  const displayName = (p) => {
+  function audit() {
+    return data.dateAudit || {};
+  }
+
+  function escapeHtml(s) {
+    return String(s ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;");
+  }
+
+  function displayName(p) {
+    if (!p) return "";
     const part = p.particle ? `${p.particle} ` : "";
     return `${p.given} ${part}${p.family}`.replace(/\s+/g, " ").trim();
-  };
+  }
 
-  const visible = (p) => activeBranches.has(p.branch);
+  function branchOf(id) {
+    return (data.branches.find((b) => b.id === id) || {}).label || id;
+  }
+
+  function branchMeta(id) {
+    return data.branches.find((b) => b.id === id) || { id, label: id, color: "#5a675f" };
+  }
+
+  function visible(p) {
+    return !!(p && activeBranches.has(p.branch));
+  }
 
   function setStatus(msg) {
     if (statusEl) statusEl.textContent = msg;
   }
 
+  function marriagesOf(p) {
+    const out = [];
+    for (const union of audit().unions || []) {
+      if (!union.partners.includes(p.id)) continue;
+      const otherId = union.partners.find((id) => id !== p.id);
+      out.push({
+        ...union,
+        otherId,
+        otherName: otherId && byId[otherId] ? displayName(byId[otherId]) : "",
+      });
+    }
+    for (const item of (audit().marriages || {})[p.id] || []) {
+      out.push({
+        date: item.date,
+        place: item.place || "",
+        otherName: item.spouse,
+        otherId: null,
+        source: item.source,
+        note: item.note || "",
+        certainty: item.certainty || "",
+        mentionedChildren: item.mentionedChildren || [],
+      });
+    }
+    return out;
+  }
+
+  function spouseIds(p) {
+    const ids = new Set(p.spouses || []);
+    for (const union of marriagesOf(p)) {
+      if (union.otherId) ids.add(union.otherId);
+    }
+    for (const other of data.people) {
+      if ((other.spouses || []).includes(p.id)) ids.add(other.id);
+    }
+    return [...ids].filter((id) => byId[id]);
+  }
+
+  function primaryParentId(p) {
+    const ids = (p.parents || []).filter((id) => byId[id]);
+    if (!ids.length) return null;
+    if (ids.length === 1) return ids[0];
+    const focus = ids.find((id) => focusSet.has(id));
+    if (focus) return focus;
+    const male = ids.find((id) => {
+      const q = byId[id];
+      return q.sex === "M" && /pingon/i.test(q.family || "");
+    });
+    return male || ids[0];
+  }
+
+  function rebuildLinks() {
+    kidsOf = {};
+    for (const person of data.people) {
+      const parentId = primaryParentId(person);
+      if (!parentId) continue;
+      if (!kidsOf[parentId]) kidsOf[parentId] = [];
+      kidsOf[parentId].push(person);
+    }
+    for (const [parentId, list] of Object.entries(kidsOf)) {
+      const order = byId[parentId].children || [];
+      const rank = new Map(order.map((id, index) => [id, index]));
+      list.sort((a, b) => (rank.get(a.id) ?? 999) - (rank.get(b.id) ?? 999));
+    }
+  }
+
+  function orderedChildren(id) {
+    const list = kidsOf[id] || [];
+    const entries = list.map((person, index) => ({ p: person, i: index }));
+    return D.orderSiblings(entries);
+  }
+
+  function personYear(p, seen) {
+    const guard = seen || new Set();
+    if (!p || guard.has(p.id)) return null;
+    guard.add(p.id);
+    const own =
+      D.birthKey(p.birth) ||
+      marriagesOf(p).map((item) => D.birthKey(item.date)).find(Boolean) ||
+      D.birthKey(p.death);
+    const years = [];
+    if (own && own.prec !== "bound") years.push(own.y);
+    else if (own) years.push(own.y);
+    for (const child of kidsOf[p.id] || []) {
+      const y = personYear(child, guard);
+      if (y) years.push(y);
+    }
+    return years.length ? Math.min(...years) : null;
+  }
+
+  function isSpouseOnly(p) {
+    if ((p.parents || []).some((id) => byId[id])) return false;
+    if ((kidsOf[p.id] || []).length) return false;
+    return spouseIds(p).length > 0;
+  }
+
+  function groupedIds() {
+    const ids = new Set();
+    for (const group of audit().claimedGroups || []) {
+      group.memberIds.forEach((id) => ids.add(id));
+    }
+    return ids;
+  }
+
+  function conflictFor(id) {
+    return (audit().conflicts || []).filter((item) => item.personId === id);
+  }
+
+  function placesOf(p) {
+    return (audit().places || {})[p.id] || {};
+  }
+
+  function deathText(p) {
+    const refined = (audit().refine || {})[p.id];
+    if (refined && refined.death) return refined.death;
+    return D.formatDate(p.death);
+  }
+
+  function birthText(p) {
+    const recorded = D.formatDate(p.birth);
+    const cal = (audit().calendar || {})[p.id];
+    let text = recorded;
+    if (cal && recorded) text = `${recorded} [${cal.gregorian}]`;
+    const extras = [];
+    for (const item of conflictFor(p.id)) {
+      if (!/naissance/i.test(item.question)) continue;
+      for (const variant of item.variants) {
+        if (!variant.value || variant.value === recorded || variant.value === p.birth) continue;
+        if (!extras.includes(variant.value)) extras.push(variant.value);
+      }
+    }
+    if (extras.length) text = `${text || "date absente"} · aussi ${extras.join(" · ")}`;
+    return text;
+  }
+
+  function yearSpan(people) {
+    const years = [];
+    people.forEach((p) => {
+      const y = personYear(p);
+      if (y) years.push(y);
+    });
+    if (!years.length) return "sans millésime";
+    const min = Math.min(...years);
+    const max = Math.max(...years);
+    return min === max ? String(min) : `${min}–${max}`;
+  }
+
   function renderChips() {
     if (!branchChips || !data) return;
     branchChips.innerHTML = "";
-    data.branches.forEach((b) => {
+    const ordered = BRANCH_ORDER.map((id) => data.branches.find((b) => b.id === id)).filter(Boolean);
+    ordered.forEach((b) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip";
@@ -58,177 +229,465 @@
     });
   }
 
-  function personButton(p) {
+  function eventLine(mark, value, extra) {
+    if (!value && !extra) return "";
+    return `<p class="evt"><b>${mark}</b> ${escapeHtml([value, extra].filter(Boolean).join(" · "))}</p>`;
+  }
+
+  function personButton(p, role) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "person-card";
     btn.dataset.id = p.id;
+    btn.dataset.role = role;
     btn.dataset.branch = p.branch;
     btn.setAttribute("aria-selected", String(p.id === selectedId));
+    if (focusSet.has(p.id)) btn.classList.add("is-focus");
+
+    const places = placesOf(p);
+    const birth = birthText(p);
+    const death = deathText(p);
+    const marriages = marriagesOf(p);
+    const conflicts = conflictFor(p.id);
+    const events = ((audit().cardEvents || {})[p.id] || []).slice(0, 3);
+    const flag = D.yearFlag(p, marriages);
+
+    const marriageHtml = marriages
+      .map((union) => {
+        const when = union.date ? union.date : "date absente";
+        const who = union.otherName || "conjoint non nommé";
+        const place = union.place || "";
+        const mark = union.certainty === "fourchette" || union.certainty === "borne" ? "× ?" : "×";
+        return eventLine(mark, when, [place, who].filter(Boolean).join(" · "));
+      })
+      .join("");
+
+    const eventHtml = events
+      .map((item) => eventLine(item.label, item.date, item.place || ""))
+      .join("");
+
+    const birthExtra = places.birth || "";
+    const deathExtra = places.death || "";
+    const lieu =
+      p.place && p.place !== birthExtra && p.place !== deathExtra
+        ? `<p class="evt lieu"><b>Lieu</b> ${escapeHtml(p.place)}</p>`
+        : "";
+
     btn.innerHTML = `
+      <span class="year-flag" title="Repère chronologique, pas un numéro de génération">${escapeHtml(flag)}</span>
       <p class="name">${escapeHtml(displayName(p))}</p>
-      <p class="meta">${escapeHtml([years(p), p.place].filter(Boolean).join(" · "))}</p>
-      <span class="tag">${escapeHtml(branchLabel(p.branch))}</span>
+      ${eventLine("°", birth || "date absente", birthExtra)}
+      ${marriageHtml}
+      ${eventLine("†", death || "date absente", deathExtra)}
+      ${lieu}
+      ${eventHtml}
+      <span class="tag">${escapeHtml(branchOf(p.branch))}</span>
+      ${conflicts.length ? `<span class="conflict-badge">conflit</span>` : ""}
     `;
     btn.addEventListener("click", () => selectPerson(p.id, true));
     return btn;
   }
 
-  function branchLabel(id) {
-    return (data.branches.find((b) => b.id === id) || {}).label || id;
+  function unionBridge(union) {
+    const el = document.createElement("div");
+    el.className = "union-bridge";
+    const when = union.date || "s.d.";
+    el.innerHTML = `<span>${escapeHtml(when)}</span>${
+      union.place ? `<small>${escapeHtml(union.place)}</small>` : ""
+    }`;
+    return el;
   }
 
-  function escapeHtml(s) {
-    return String(s)
-      .replaceAll("&", "&amp;")
-      .replaceAll("<", "&lt;")
-      .replaceAll(">", "&gt;")
-      .replaceAll('"', "&quot;");
-  }
-
-  function generationsFromFocus() {
-    const focus = (data.focusLine || []).map((id) => byId[id]).filter(Boolean);
-    const gens = [];
-    focus.forEach((p, i) => {
-      const nodes = [p];
-      // attach spouse(s) when relevant for storytelling
-      (p.spouses || []).forEach((sid) => {
-        const s = byId[sid];
-        if (s && visible(s)) nodes.push(s);
+  function citedLine(unions) {
+    const cited = [];
+    unions.forEach((union) => {
+      (union.mentionedChildren || []).forEach((child) => {
+        const bits = [child.name];
+        if (child.birth) bits.push(`° ${child.birth}`);
+        if (child.death) bits.push(`† ${child.death}`);
+        cited.push(bits.join(" "));
       });
-      // special: show Jean Julien next to Jean Aimé
-      if (p.id === "jean-aime") {
-        const jj = byId["jean-julien"];
-        if (jj && visible(jj)) nodes.push(jj);
-      }
-      gens.push({ index: i, people: nodes.filter(visible) });
     });
-    return gens.filter((g) => g.people.length);
+    if (!cited.length) return null;
+    const p = document.createElement("p");
+    p.className = "cited";
+    p.textContent = `Cités dans la notice, sans fiche : ${cited.join(" · ")}`;
+    return p;
   }
 
-  function collateralStrip() {
-    const extras = [
-      "francois-1424",
-      "pierre-secretaire",
-      "benoit-aranc",
-      "etienne-pingon",
-      "alexis-1702",
-      "chanoine-lagnieu",
-      "antoine-vicaire-1736",
-      "emmanuel-philibert",
-      "aime-vincent",
-      "gaspard-chanoine-lyon",
-      "marius-maire",
-    ]
-      .map((id) => byId[id])
-      .filter((p) => p && visible(p));
-    return extras;
+  function makeNode(p) {
+    const li = document.createElement("li");
+    const ordered = orderedChildren(p.id);
+    const visibleKids = ordered.people.filter(visible);
+    const node = document.createElement("div");
+    node.className = "node";
+
+    const couple = document.createElement("div");
+    couple.className = "couple";
+    couple.appendChild(personButton(p, "primary"));
+
+    const unions = marriagesOf(p).filter((union) => union.otherId && visible(byId[union.otherId]));
+    unions.forEach((union) => {
+      couple.appendChild(unionBridge(union));
+      const plaque = personButton(byId[union.otherId], "spouse");
+      plaque.classList.add("is-spouse");
+      couple.appendChild(plaque);
+    });
+    node.appendChild(couple);
+
+    const cited = citedLine(marriagesOf(p));
+    if (cited) node.appendChild(cited);
+
+    if (visibleKids.length) {
+      const collapsed = !openIds.has(p.id);
+      li.classList.toggle("is-collapsed", collapsed);
+      const twig = document.createElement("button");
+      twig.type = "button";
+      twig.className = "twig";
+      twig.setAttribute("aria-expanded", String(!collapsed));
+      const n = visibleKids.length;
+      twig.textContent = collapsed ? `Déplier ${n} enfant${n > 1 ? "s" : ""}` : `Replier ${n}`;
+      twig.addEventListener("click", () => {
+        if (openIds.has(p.id)) openIds.delete(p.id);
+        else openIds.add(p.id);
+        renderTree();
+      });
+      node.appendChild(twig);
+    }
+    li.appendChild(node);
+
+    if (visibleKids.length) {
+      const ul = document.createElement("ul");
+      visibleKids.forEach((child) => {
+        const childLi = makeNode(child);
+        if (ordered.undated.has(child.id)) childLi.classList.add("birth-unknown");
+        if (ordered.uncertain.has(child.id)) childLi.classList.add("order-uncertain");
+        ul.appendChild(childLi);
+      });
+      li.appendChild(ul);
+      const notes = [];
+      if (visibleKids.some((child) => ordered.undated.has(child.id))) {
+        notes.push("Cartes en tirets : naissance absente, non intercalées parmi les datés.");
+      }
+      const note = (audit().siblingNotes || {})[p.id];
+      if (note) notes.push(note);
+      if ([...ordered.uncertain].some((id) => visibleKids.some((child) => child.id === id))) {
+        notes.push("Même mois, jour incomplet : l’ordre suit la fiche, il n’est pas prouvé par le jour.");
+      }
+      if (notes.length) {
+        const caption = document.createElement("p");
+        caption.className = "sibling-note";
+        caption.textContent = notes.join(" ");
+        li.appendChild(caption);
+      }
+      if (visibleKids.length) li.classList.add("has-kids");
+    }
+    return li;
+  }
+
+  function timeAxis(people) {
+    const ticks = [];
+    people.forEach((p) => {
+      const marriages = marriagesOf(p);
+      const label = D.yearFlag(p, marriages);
+      if (label === "s.d.") return;
+      const key =
+        D.birthKey(p.birth) ||
+        marriages.map((item) => D.birthKey(item.date)).find(Boolean) ||
+        D.birthKey(p.death) ||
+        ((audit().cardEvents || {})[p.id] || []).map((item) => D.birthKey(item.date)).find(Boolean);
+      if (!key) return;
+      ticks.push({ y: key.y, m: key.m || 0, d: key.d || 0, id: p.id, label, name: p.given });
+    });
+    ticks.sort((a, b) => a.y - b.y || a.m - b.m || a.d - b.d);
+    const seen = new Set();
+    const unique = ticks.filter((tick) => {
+      if (seen.has(tick.id)) return false;
+      seen.add(tick.id);
+      return true;
+    });
+    if (!unique.length) return null;
+    const nav = document.createElement("div");
+    nav.className = "time-axis";
+    nav.setAttribute("aria-label", "Axe chronologique");
+    unique.forEach((tick) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.innerHTML = `<time>${escapeHtml(tick.label)}</time><span>${escapeHtml(tick.name)}</span>`;
+      btn.addEventListener("click", () => {
+        const card = stage.querySelector(`.person-card[data-id="${tick.id}"][data-role="primary"]`)
+          || stage.querySelector(`.person-card[data-id="${tick.id}"]`);
+        card?.scrollIntoView({ block: "center", inline: "nearest" });
+        selectPerson(tick.id, false);
+      });
+      nav.appendChild(btn);
+    });
+    return nav;
+  }
+
+  function section(branchId, roots, reperes, groups) {
+    const meta = branchMeta(branchId);
+    const block = document.createElement("section");
+    block.className = "branch-block";
+    block.dataset.branch = branchId;
+    block.style.setProperty("--branch", meta.color || "#2f5d50");
+
+    const head = document.createElement("header");
+    head.className = "branch-head";
+    const span = yearSpan([...roots, ...reperes, ...groups.flatMap((g) => g.memberIds.map((id) => byId[id]).filter(Boolean))]);
+    head.innerHTML = `<h2>${escapeHtml(meta.label)}</h2><p class="span">${escapeHtml(span)}</p><p class="branch-note">${escapeHtml(meta.note || "")}</p>`;
+    block.appendChild(head);
+
+    const pool = new Set();
+    const walk = (person) => {
+      if (!person || pool.has(person)) return;
+      pool.add(person);
+      (kidsOf[person.id] || []).forEach(walk);
+      spouseIds(person).forEach((id) => visible(byId[id]) && walk(byId[id]));
+    };
+    roots.forEach(walk);
+    groups.forEach((group) => group.memberIds.forEach((id) => byId[id] && walk(byId[id])));
+    reperes.forEach((person) => pool.add(person));
+    const axis = timeAxis([...pool]);
+    if (axis) block.appendChild(axis);
+
+    if (roots.length || groups.length) {
+      const scroll = document.createElement("div");
+      scroll.className = "ped-scroll";
+      groups.forEach((group) => {
+        const wrap = document.createElement("div");
+        wrap.className = "claimed-group";
+        const title = document.createElement("p");
+        title.className = "sibling-note";
+        title.textContent = `${group.title}. ${group.note}`;
+        wrap.appendChild(title);
+        const ul = document.createElement("ul");
+        ul.className = "pedigree";
+        const members = group.memberIds.map((id) => byId[id]).filter((p) => p && visible(p));
+        const ordered = D.orderSiblings(members.map((person, index) => ({ p: person, i: index })));
+        ordered.people.forEach((person) => {
+          const li = makeNode(person);
+          if (ordered.undated.has(person.id)) li.classList.add("birth-unknown");
+          ul.appendChild(li);
+        });
+        wrap.appendChild(ul);
+        scroll.appendChild(wrap);
+      });
+      if (roots.length) {
+        const ul = document.createElement("ul");
+        ul.className = "pedigree";
+        roots.forEach((root) => ul.appendChild(makeNode(root)));
+        scroll.appendChild(ul);
+      }
+      block.appendChild(scroll);
+    }
+
+    if (reperes.length) {
+      const box = document.createElement("div");
+      box.className = "reperes";
+      const h = document.createElement("h3");
+      h.textContent = "Non raccordés — par date connue";
+      box.appendChild(h);
+      const row = document.createElement("div");
+      row.className = "repere-row";
+      reperes.forEach((p) => row.appendChild(personButton(p, "primary")));
+      box.appendChild(row);
+      block.appendChild(box);
+    }
+    return block;
+  }
+
+  function collectForest() {
+    const grouped = groupedIds();
+    const roots = [];
+    const reperes = [];
+    for (const person of data.people) {
+      if (!visible(person) || grouped.has(person.id) || isSpouseOnly(person)) continue;
+      const parentId = primaryParentId(person);
+      const parentVisible = parentId && visible(byId[parentId]);
+      if (parentVisible) continue;
+      const hasKids = (kidsOf[person.id] || []).some(visible);
+      if (hasKids || (person.parents || []).length) roots.push(person);
+      else reperes.push(person);
+    }
+    const byYear = (a, b) => (personYear(a) ?? 9999) - (personYear(b) ?? 9999);
+    roots.sort(byYear);
+    reperes.sort(byYear);
+    return { roots, reperes };
+  }
+
+  function renderConflicts() {
+    if (!conflictBox) return;
+    const conflicts = audit().conflicts || [];
+    const uncertain = audit().uncertain || [];
+    const rows = conflicts
+      .map((item) => {
+        const who = byId[item.personId] ? displayName(byId[item.personId]) : item.personId;
+        const variants = item.variants
+          .map(
+            (variant) =>
+              `<li><strong>${escapeHtml(variant.value)}</strong> — ${escapeHtml(variant.where)} <em>(${escapeHtml(variant.source)})</em></li>`
+          )
+          .join("");
+        return `<section><h3>${escapeHtml(who)}</h3><p>${escapeHtml(item.question)}</p><ul>${variants}</ul></section>`;
+      })
+      .join("");
+    const unsure = uncertain.map((line) => `<li>${escapeHtml(line)}</li>`).join("");
+    conflictBox.innerHTML = `
+      <details>
+        <summary>Conflits de dates et points à vérifier (${conflicts.length} conflits, ${uncertain.length} incertitudes)</summary>
+        <div class="conflict-grid">${rows}</div>
+        <h3>Incertain, absent, ou non classé</h3>
+        <ul>${unsure}</ul>
+      </details>
+    `;
   }
 
   function renderTree() {
-    const q = (searchInput?.value || "").trim().toLowerCase();
+    const query = (searchInput?.value || "").trim().toLowerCase();
+    if (query) {
+      data.people.forEach((person) => {
+        const hay = `${displayName(person)} ${person.summary || ""} ${person.birth || ""} ${person.death || ""} ${person.place || ""}`.toLowerCase();
+        if (!hay.includes(query)) return;
+        let cursor = person;
+        const guard = new Set();
+        while (cursor && !guard.has(cursor.id)) {
+          guard.add(cursor.id);
+          openIds.add(cursor.id);
+          const parentId = primaryParentId(cursor);
+          cursor = parentId ? byId[parentId] : null;
+        }
+      });
+    }
+
     stage.innerHTML = "";
+    const { roots, reperes } = collectForest();
+    const groups = (audit().claimedGroups || []).filter((group) =>
+      group.memberIds.some((id) => byId[id] && visible(byId[id]))
+    );
 
-    const gens = generationsFromFocus();
-    gens.forEach((g) => {
-      const row = document.createElement("div");
-      row.className = "gen-row";
-      row.innerHTML = `<span class="gen-label">Génération ${g.index + 1}</span>`;
+    const intro = document.createElement("p");
+    intro.className = "tree-lead";
+    intro.textContent =
+      "Générations de haut en bas, aînés à gauche quand la naissance est connue. « s.d. » = sans date. Les fratries sans naissance ne sont pas intercalées. Les enfants ne sont dessinés qu’une fois, sous le parent de la lignée.";
+    stage.appendChild(intro);
 
-      // group couples: first is stem, next may be spouse
-      const stem = g.people[0];
-      const rest = g.people.slice(1);
-      const wrap = document.createElement("div");
-      wrap.className = "couple";
-      wrap.appendChild(personButton(stem));
-      rest.forEach((p) => {
-        const link = document.createElement("span");
-        link.className = "link";
-        link.setAttribute("aria-hidden", "true");
-        wrap.appendChild(link);
-        wrap.appendChild(personButton(p));
-      });
-      row.appendChild(wrap);
-      stage.appendChild(row);
+    BRANCH_ORDER.forEach((branchId) => {
+      if (!activeBranches.has(branchId)) return;
+      const branchRoots = roots.filter((p) => p.branch === branchId);
+      const branchReperes = reperes.filter((p) => p.branch === branchId);
+      const branchGroups = groups.filter((group) => group.branch === branchId);
+      if (!branchRoots.length && !branchReperes.length && !branchGroups.length) return;
+      stage.appendChild(section(branchId, branchRoots, branchReperes, branchGroups));
     });
 
-    const extras = collateralStrip().filter((p) => {
-      if (!q) return true;
-      return `${displayName(p)} ${p.summary || ""}`.toLowerCase().includes(q);
-    });
-    if (extras.length) {
-      const row = document.createElement("div");
-      row.className = "gen-row";
-      row.innerHTML = `<span class="gen-label">Repères (hors focus)</span>`;
-      const wrap = document.createElement("div");
-      wrap.className = "couple";
-      wrap.style.flexWrap = "wrap";
-      wrap.style.justifyContent = "center";
-      extras.forEach((p) => wrap.appendChild(personButton(p)));
-      row.appendChild(wrap);
-      stage.appendChild(row);
-    }
-
-    if (q) {
-      // highlight / filter cards
+    if (query) {
       stage.querySelectorAll(".person-card").forEach((card) => {
-        const id = card.dataset.id;
-        const p = byId[id];
-        const hit = `${displayName(p)} ${p.summary || ""} ${p.occupation || ""}`
-          .toLowerCase()
-          .includes(q);
-        card.style.opacity = hit ? "1" : "0.28";
-        if (hit && !selectedId) selectPerson(id, false);
+        const person = byId[card.dataset.id];
+        const hay = `${displayName(person)} ${person.summary || ""} ${person.occupation || ""} ${person.birth || ""} ${person.death || ""}`.toLowerCase();
+        card.classList.toggle("is-dim", !hay.includes(query));
       });
     }
 
-    const count = stage.querySelectorAll(".person-card").length;
-    setStatus(`${count} personnes affichées`);
-    if (selectedId) selectPerson(selectedId, false);
+    const count = new Set(
+      [...stage.querySelectorAll(".person-card")].map((card) => card.dataset.id)
+    ).size;
+    setStatus(`${count} personnes`);
+    if (selectedId && byId[selectedId]) selectPerson(selectedId, false);
+  }
+
+  function factRows(p) {
+    const places = placesOf(p);
+    const rows = [];
+    rows.push(["Naissance", birthText(p) || "—", places.birth || "", "fiche"]);
+    const refined = (audit().refine || {})[p.id];
+    rows.push([
+      "Décès",
+      deathText(p) || "—",
+      places.death || "",
+      refined ? refined.note : "fiche",
+    ]);
+    marriagesOf(p).forEach((union) => {
+      rows.push([
+        "Mariage",
+        union.date || "date absente",
+        [union.place, union.otherName].filter(Boolean).join(" · "),
+        union.source || "",
+      ]);
+    });
+    ((audit().cardEvents || {})[p.id] || []).forEach((item) => {
+      rows.push([item.label, item.date, item.place || "", item.source || ""]);
+    });
+    const cal = (audit().calendar || {})[p.id];
+    if (cal) rows.push(["Calendrier", cal.gregorian, "", cal.note]);
+    return rows;
   }
 
   function selectPerson(id, scrollDrawer) {
     const p = byId[id];
     if (!p) return;
     selectedId = id;
-    history.replaceState(null, "", `#${id}`);
+    if (location.hash.replace(/^#/, "") !== id) {
+      history.replaceState(null, "", `#${id}`);
+    }
     stage.querySelectorAll(".person-card").forEach((card) => {
       card.setAttribute("aria-selected", String(card.dataset.id === id));
     });
 
     const parents = (p.parents || []).map((x) => byId[x]).filter(Boolean);
-    const spouses = (p.spouses || []).map((x) => byId[x]).filter(Boolean);
-    const children = (p.children || []).map((x) => byId[x]).filter(Boolean);
-    const sources = p.sources || [];
+    const spouses = spouseIds(p).map((x) => byId[x]).filter(Boolean);
+    const children = (kidsOf[p.id] || []).slice();
+    // aussi les enfants dont l'autre parent est primaire
+    data.people.forEach((person) => {
+      if ((person.parents || []).includes(p.id) && !children.some((child) => child.id === person.id)) {
+        children.push(person);
+      }
+    });
+    const conflicts = conflictFor(p.id);
+    const facts = factRows(p)
+      .map(
+        ([event, date, place, source]) =>
+          `<tr><th>${escapeHtml(event)}</th><td>${escapeHtml(date)}</td><td>${escapeHtml(place)}</td><td>${escapeHtml(source)}</td></tr>`
+      )
+      .join("");
+    const conflictHtml = conflicts
+      .map(
+        (item) =>
+          `<p class="section-title">${escapeHtml(item.question)}</p><ul class="rel-list">${item.variants
+            .map(
+              (variant) =>
+                `<li><strong>${escapeHtml(variant.value)}</strong> — ${escapeHtml(variant.where)}</li>`
+            )
+            .join("")}</ul>`
+      )
+      .join("");
+
+    const rel = (list, title) =>
+      list.length
+        ? `<p class="section-title">${title}</p><ul class="rel-list">${list
+            .map(
+              (x) =>
+                `<li><button type="button" data-goto="${x.id}">${escapeHtml(displayName(x))}</button></li>`
+            )
+            .join("")}</ul>`
+        : "";
 
     drawer.innerHTML = `
       <h2>${escapeHtml(displayName(p))}</h2>
-      <p class="dates">${escapeHtml([years(p), p.place, p.occupation].filter(Boolean).join(" · "))}</p>
       <div class="pill-list">
-        <span class="pill">${escapeHtml(branchLabel(p.branch))}</span>
-        ${(p.tags || []).map((t) => `<span class="pill">${escapeHtml(t)}</span>`).join("")}
+        <span class="pill">${escapeHtml(branchOf(p.branch))}</span>
+        ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`).join("")}
+        ${conflicts.length ? `<span class="pill conflict-pill">conflit</span>` : ""}
       </div>
+      <p class="section-title">Faits datés</p>
+      <table class="facts"><thead><tr><th>Fait</th><th>Date</th><th>Lieu</th><th>Source</th></tr></thead><tbody>${facts}</tbody></table>
+      ${conflictHtml}
       <p class="section-title">Notice</p>
       <p>${escapeHtml(p.summary || "Pas encore de notice.")}</p>
-      ${parents.length ? `<p class="section-title">Parents</p><ul class="rel-list">${parents
-        .map(
-          (x) =>
-            `<li><button type="button" data-goto="${x.id}">${escapeHtml(displayName(x))}</button></li>`
-        )
-        .join("")}</ul>` : ""}
-      ${spouses.length ? `<p class="section-title">Union</p><ul class="rel-list">${spouses
-        .map(
-          (x) =>
-            `<li><button type="button" data-goto="${x.id}">${escapeHtml(displayName(x))}</button></li>`
-        )
-        .join("")}</ul>` : ""}
-      ${children.length ? `<p class="section-title">Enfants</p><ul class="rel-list">${children
-        .map(
-          (x) =>
-            `<li><button type="button" data-goto="${x.id}">${escapeHtml(displayName(x))}</button></li>`
-        )
-        .join("")}</ul>` : ""}
-      ${sources.length ? `<p class="section-title">Sources</p><p>${escapeHtml(sources.join(" · "))}</p>` : ""}
+      ${rel(parents, "Parents")}
+      ${rel(spouses, "Union")}
+      ${rel(children, "Enfants")}
+      ${(p.sources || []).length ? `<p class="section-title">Sources</p><p>${escapeHtml(p.sources.join(" · "))}</p>` : ""}
       <div class="btn-row">
         <a class="btn btn-ghost" href="preuves.html">Voir les pièces</a>
         <a class="btn btn-ghost" href="monographie.html">Lire la monographie</a>
@@ -241,14 +700,35 @@
         if (target && !activeBranches.has(target.branch)) {
           activeBranches.add(target.branch);
           renderChips();
-          renderTree();
         }
+        let cursor = target;
+        const guard = new Set();
+        while (cursor && !guard.has(cursor.id)) {
+          guard.add(cursor.id);
+          openIds.add(cursor.id);
+          const parentId = primaryParentId(cursor);
+          cursor = parentId ? byId[parentId] : null;
+        }
+        renderTree();
         selectPerson(gid, true);
-        const card = stage.querySelector(`[data-id="${gid}"]`);
-        card?.scrollIntoView({ behavior: "smooth", block: "center", inline: "center" });
+        const card = stage.querySelector(`.person-card[data-id="${gid}"]`);
+        card?.scrollIntoView({ block: "center", inline: "nearest" });
       });
     });
     if (scrollDrawer) drawer.focus?.();
+  }
+
+  function openAncestors(id, acc) {
+    if (!byId[id] || acc.has(id)) return;
+    acc.add(id);
+    (byId[id].parents || []).forEach((pid) => openAncestors(pid, acc));
+  }
+
+  function setBranches(ids, select) {
+    activeBranches = new Set(ids);
+    renderChips();
+    renderTree();
+    if (select) selectPerson(select, false);
   }
 
   async function init() {
@@ -257,17 +737,29 @@
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       data = await res.json();
       byId = Object.fromEntries(data.people.map((p) => [p.id, p]));
+      focusSet = new Set(data.focusLine || []);
+      rebuildLinks();
+      openIds = new Set();
+      (data.focusLine || []).forEach((id) => openAncestors(id, openIds));
+      ["aranc-medieval", "savoy", "dole"].forEach((branchId) => {
+        data.people
+          .filter((p) => p.branch === branchId)
+          .forEach((p) => openIds.add(p.id));
+      });
       renderChips();
+      renderConflicts();
       renderTree();
       const hash = location.hash.replace(/^#/, "");
       if (hash && byId[hash]) {
-        if (!activeBranches.has(byId[hash].branch)) {
-          activeBranches.add(byId[hash].branch);
-          renderChips();
-          renderTree();
-        }
+        if (!activeBranches.has(byId[hash].branch)) activeBranches.add(byId[hash].branch);
+        openAncestors(hash, openIds);
+        renderChips();
+        renderTree();
         selectPerson(hash, false);
-        stage.querySelector(`[data-id="${hash}"]`)?.scrollIntoView({ block: "center", inline: "center" });
+        stage.querySelector(`.person-card[data-id="${hash}"]`)?.scrollIntoView({
+          block: "center",
+          inline: "nearest",
+        });
       } else {
         selectPerson("augustin-1761", false);
       }
@@ -279,21 +771,24 @@
 
   searchInput?.addEventListener("input", () => renderTree());
   document.getElementById("btn-focus-aranc")?.addEventListener("click", () => {
-    activeBranches = new Set(["aranc", "collateral"]);
-    renderChips();
-    renderTree();
-    selectPerson("augustin-1761", false);
+    setBranches(["aranc", "collateral"], "augustin-1761");
   });
   document.getElementById("btn-focus-savoy")?.addEventListener("click", () => {
-    activeBranches = new Set(["savoy"]);
-    renderChips();
-    renderTree();
-    selectPerson("emmanuel-philibert", false);
+    setBranches(["savoy"], "emmanuel-philibert");
   });
   document.getElementById("btn-all")?.addEventListener("click", () => {
-    activeBranches = new Set(data.branches.map((b) => b.id));
-    renderChips();
+    setBranches(data.branches.map((b) => b.id), selectedId);
+  });
+  document.getElementById("btn-expand")?.addEventListener("click", () => {
+    data.people.forEach((p) => openIds.add(p.id));
     renderTree();
+  });
+  document.getElementById("btn-line")?.addEventListener("click", () => {
+    openIds = new Set();
+    (data.focusLine || []).forEach((id) => openAncestors(id, openIds));
+    renderTree();
+    const card = stage.querySelector('.person-card[data-id="jean-antoine-pingon"]');
+    card?.scrollIntoView({ block: "center", inline: "nearest" });
   });
 
   init();

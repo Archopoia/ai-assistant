@@ -5,13 +5,13 @@ PDF : [HAL hal-04916109](https://hal.science/hal-04916109/document).
 
 ## Points utiles
 
-- Maison « fraîchement agrégée à la noblesse » de robe ; bio standard Foras IV 398–399.
-- L’autobiographie *Hic vita mea* est connue via l’**imprimé 1779** (annexe à l’arrêt d’armoiries, Maireisse) : pièce justificative pour une demande de noblesse / armes.
-- Perrillat : « Des descendants … établis en **Franche-Comté** demandent … un arrêt … 19 janvier 1779 » — formulation un peu courte : les requérants principaux de l’arrêt sont **Prangin + chanoine de Lyon** ; les Pingon de **Dôle** interviennent ensuite pour faire **imprimer** (supplique 10 IV 1779). Voir `arret-1779-extraits.md`.
-- Exemplaires 1779 « faciles à trouver » (Arles, Chambéry, Grenoble, Lyon, Rouen, BnF, Arsenal) — pas une rareté.
-- Transcription Curlandi d’un manuscrit familial (papiers de Gaspard, chanoine-comte de Lyon).
-- **Aucun** développement sur Aranc Pigoz / ligne vivante.
+- Maison « fraîchement agrégée à la noblesse » de robe. Biographie standard dans Foras, tome IV, pages 398 à 399.
+- L’autobiographie *Hic vita mea* est connue via l’**imprimé de 1779**, en annexe à l’arrêt d’armoiries, chez Maireisse. C’est une pièce justificative pour une demande de noblesse, ou d’armes.
+- Perrillat écrit : « Des descendants … établis en **Franche-Comté** demandent … un arrêt … 19 janvier 1779 ». La formulation est un peu courte. Les requérants principaux de l’arrêt sont **Prangin et le chanoine de Lyon**. Les Pingon de **Dôle** interviennent ensuite pour faire **imprimer** l’arrêt, supplique du 10 avril 1779. Voir `arret-1779-extraits.md`.
+- Les exemplaires de 1779 sont « faciles à trouver » (Arles, Chambéry, Grenoble, Lyon, Rouen, BnF, Arsenal). Ce n’est pas une rareté.
+- Transcription Curlandi d’un manuscrit familial, les papiers de Gaspard, chanoine-comte de Lyon.
+- **Aucun** développement sur les Pigoz d’Aranc, ni sur la ligne vivante.
 
 ## Usage
 
-Contexte savant pour EP + pointer vers l’arrêt 1779. Ne pas traiter comme source de la chaîne agnatique Aranc vivante.
+Contexte savant pour Emmanuel-Philibert, et un renvoi vers l’arrêt de 1779. Ne pas traiter cet article comme une source de la chaîne agnatique d’Aranc vivante.
