@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 1er déc. 2026 ~23h30 (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~01h (Europe/Zurich).
 
 ## Colligés (notes dans ce dossier)
 
@@ -10,6 +10,9 @@ Mise à jour : 1er déc. 2026 ~23h30 (Europe/Zurich).
 | Perrillat 2018 | [HAL hal-04916109](https://hal.science/hal-04916109/document) | [`perrillat-2018-note.md`](perrillat-2018-note.md) |
 | TCD newsletter 2022–23 | [tcd.ie PDF](https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf) | [`tcd-newsletter-2022-note.md`](tcd-newsletter-2022-note.md) |
 | Cadette Dôle / Étrepigney 1698 | Inventaire AD Rhône 1E2328 + arrêt | [`dole-etrepigney-note.md`](dole-etrepigney-note.md) |
+| Vieu 1725 lacune AD | FranceGenWeb commune | [`vieu-1725-lacune-note.md`](vieu-1725-lacune-note.md) |
+| Feuillets / Malte | AD Rhône 1E2394 + Wikisource 1759 | François-Marie-Hyacinthe 1754–1786 |
+| La Palière / extinction | [ABIS Belley 2014](http://abisbelley.blogspot.com/2014/08/a-propos-de-la-tuilerie-de-la-paliere.html) | AVG titres Lochieu ; Cottin 1818 |
 
 Binaires non commités (taille) ; re-téléchargeables aux URLs ci-dessus.
 
