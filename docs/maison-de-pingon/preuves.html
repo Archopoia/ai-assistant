@@ -26,7 +26,7 @@
 </header>
 <section class="hero">
   <div class="wrap">
-    <span class="kicker">Galerie vivante · mis à jour 2 déc. 2026 ~13h (Europe/Paris)</span>
+    <span class="kicker">Galerie vivante · mis à jour 2 déc. 2026 ~13h15 (Europe/Paris)</span>
     <h1>Preuves &amp; pièces</h1>
     <p class="lede">Toutes les images, PDF libres et aperçus Folia colligés pour le dossier. Cliquez une vignette pour ouvrir le fichier.</p>
   </div>
@@ -37,6 +37,7 @@
     <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-requete" id="tabbtn-requete" data-tab="requete">Requête 1906</button>
     <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-pdfs" id="tabbtn-pdfs" data-tab="pdfs">PDF</button>
     <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-guichenon" id="tabbtn-guichenon" data-tab="guichenon">Guichenon H 97</button>
+    <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-armoiries" id="tabbtn-armoiries" data-tab="armoiries">Armoiries</button>
     <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-notes" id="tabbtn-notes" data-tab="notes">Notes sources</button>
   </nav>
 
@@ -133,10 +134,22 @@
     </div>
   </section>
 
+  <section id="tab-armoiries" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-armoiries" hidden>
+    <h2 id="armoiries">Armoiries (public)</h2>
+    <p class="note">Rendu Commons du blason Pingon. Blasonnement et variantes : <a href="pieces/sources/armorial-blason-pingon-note.md">armorial-blason-pingon-note.md</a>. Croiser Foras IV en salle.</p>
+    <div class="gallery">
+      <figure class="proof"><a href="pieces/blason-pingon.png" target="_blank" rel="noopener"><img src="pieces/blason-pingon.png" alt="Blason famille Pingon" loading="lazy" /></a><figcaption>Blason Pingon — <em>d’azur à une fasce d’or</em> (Commons / CC BY-SA)</figcaption></figure>
+    </div>
+  </section>
+
   <section id="tab-notes" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-notes" hidden>
     <h2 id="notes">Notes de sources</h2>
     <p class="note">Fiches markdown du dig. Catalogue : <a href="pieces/sources/README.md">pieces/sources/README.md</a>.</p>
     <ul class="source-list">
+      <li><a href="pieces/sources/gaspard-1e2329-2331-2377-note.md">Gaspard 1E2329 / 2331 / 2377</a></li>
+      <li><a href="pieces/sources/ad-rhone-1e2328-extrait-inventaire.md">AD Rhône inventaire extrait</a></li>
+      <li><a href="pieces/sources/castin-noblesse-bugiste-note.md">Castin 1986 — noblesse bugiste</a></li>
+      <li><a href="pieces/sources/armorial-blason-pingon-note.md">Armorial / blason</a></li>
       <li><a href="pieces/sources/arret-1779-extraits.md">Arrêt 1779 — extraits</a></li>
       <li><a href="pieces/sources/perrillat-2018-note.md">Perrillat 2018</a></li>
       <li><a href="pieces/sources/tcd-newsletter-2022-note.md">TCD newsletter 2022</a></li>
@@ -167,6 +180,7 @@
     requete: document.getElementById("tab-requete"),
     pdfs: document.getElementById("tab-pdfs"),
     guichenon: document.getElementById("tab-guichenon"),
+    armoiries: document.getElementById("tab-armoiries"),
     notes: document.getElementById("tab-notes")
   };
   function show(name) {

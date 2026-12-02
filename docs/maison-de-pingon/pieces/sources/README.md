@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026 ~11h (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~13h (Europe/Paris).
 
 ## Colligés (notes dans ce dossier)
 
@@ -24,8 +24,11 @@ Mise à jour : 2 déc. 2026 ~11h (Europe/Zurich).
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
 | Baronnie Givors | AD Rhône 1E2333–2336 | [`givors-baronie-1e2333-note.md`](givors-baronie-1e2333-note.md) |
+| Gaspard 1E2329 / 2331 / 2377 | Inventaire AD Rhône | [`gaspard-1e2329-2331-2377-note.md`](gaspard-1e2329-2331-2377-note.md) · [`extrait`](ad-rhone-1e2328-extrait-inventaire.md) |
+| Castin noblesse bugiste 1986 | *Le Bugey* n°73 ; AD73 PER634-22 | [`castin-noblesse-bugiste-note.md`](castin-noblesse-bugiste-note.md) |
+| Blason Pingon | Commons / Armorial de France | [`armorial-blason-pingon-note.md`](armorial-blason-pingon-note.md) · `../blason-pingon.png` |
 
-PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
+PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
 ## Encore bloqués
 
