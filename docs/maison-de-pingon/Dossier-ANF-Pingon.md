@@ -70,7 +70,9 @@ Côté collatéraux : **Alexis** (°17 VII 1702), fils de Claude × Anne Jassero
 
 La maison titrée, elle, s’éteint côté Cusy en **1819** selon Foras (branche Pingon-Cusy) — Aimé-Vincent-Gaspard **1748–1819** (°1748 privilégié : titre Devos 1994). Armes Foras : d’azur à une fasce d’or (cadette Cusy flanquée de deux pointes d’argent). Devise *Soli Deo Gloria*. Rietstap donne une variante écartelé en sautoir — à colliger sur Foras t. IV (livraison 27 / p. ~398–424).
 
-**Collation salle (titrée)** : Devos, *Les tribulations… AVG* (RS 1994) + *La maison Pingon…* (RS 1995) ; Mareschal, *Quelques vieux papiers des Pingon* (Acad. Savoie 1890/1893, AD 73 PER747-40) ; Guichenon H 97 / Calames `27-18bis` Preuves du chevalier, `27-22` Mémoires, `27-23` Généalogie (Folia Montpellier — déjà listées dans la monographie).
+**Collation salle (titrée)** : Devos RS 1994/1995 ; Mareschal 1890 (AD 73 PER747-40) ; AD Rhône **48H** Feuillets (1864–1903) pour FMH / « Malte 1737 ».
+
+**Guichenon H 97 Folia — déjà colligé** (`pieces/sources/guichenon-h97-folia-note.md`) : preuves Malte **Anthoine 1548–49** ancrées à **La Motte / Chambéry** (pas Aix) ; généalogie 27-23 = greffe aixoise savante. Noticia « Malte 1737 » = **François-Marie-Hyacinthe** (Feuillets 1762/1767), pas le dossier Anthoine.
 
 ---
 
