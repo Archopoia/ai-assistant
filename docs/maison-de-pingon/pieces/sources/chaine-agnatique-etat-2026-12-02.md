@@ -1,4 +1,4 @@
-# Chaîne agnatique — état de la preuve (2 déc. 2026, 13h00, Paris)
+# Chaîne agnatique — état de la preuve (2 déc. 2026, 13h15, Paris)
 
 Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
 
@@ -55,12 +55,29 @@ Le texte exact déjà tiré de l’inventaire des Archives du Rhône, cote **1E2
 
 C’est une analyse d’inventaire. La généalogie de Dôle n’a pas été lue. Le sobriquet Barbier rejoint un Benoit Pingon Barbier chez dubreuil. Ce n’est pas une filiation.
 
+## Catalogue des Archives de l’Ain, 13h15
+
+Lu à l’écran, pas dans les minutes.
+
+**Aranc, état civil.** Le plus ancien registre listé est `FRAD001_EC LOT2470`, « B, M, S 1641–1643 », 2 vues, visionneuse ouverte. Puis `LOT2471`, « 1643–1650 », 38 vues, visionneuse ouverte. Rien n’est listé avant 1641. Les feuillets n’ont pas été lus.
+
+**Rivat.** Notice `3 E 1774-1780`, Charles Rivat, notaire à Boyeux-Saint-Jérôme, 1644–1673. Le détail donne `3 E 1774` = 1644–1646 et `3 E 1775` = 1647–1649. La colonne des vues est vide. Les minutes ne sont pas en ligne. Aucun nom de partie dans la notice.
+
+**Boyeux-Saint-Jérôme, état civil.** 177 réponses. La première page ne montre pas de registre des années 1640. Les pages 2 à 5 n’ont pas été ouvertes. On ne conclut pas à l’absence.
+
+**Recherche « Pingon », 33 notices.** Deux antérieures à 1644 nomment une personne. Aucune ne dit un fils d’Antoine d’Aranc, ni le père de Jean-Antoine.
+
+- `25 B 559-562`, Prangin, titre « 1496–1602 ». Petites justices seigneuriales du Bugey. La notice dit : « –1602– : Melchionne, fille de Pierre de Luyrieu, veuve de Louis de Pingon, pour une moitié. » Et : « –1674– : Louis de Pingon, écuyer, fils et héritier de Jacques-Louis de Pingon. » Ressort : partie de la paroisse de Lochieu. C’est la seigneurie de Prangin. La notice ne la rattache pas à Aranc ni à Boyeux. Louis, fils de Jacques-Louis, est un père et un fils de la seigneurie, en 1674, donc après le mariage de 1644. Ce n’est pas le pont.
+- `H 62`, abbaye de Nantua, 1572–1595. « Accensement de la dîme sur Saint-Germain-de-Joux, passé en 1573, par le prieur Pierre-Marie de Pingon, à noble Pierre Delaville », 240 florins. Second accensement, même année, sur Champfromier, au notaire Duport de Nantua, 126 florins. Aucun père.
+
 ## Actes primaires visables, non lus
 
 | Cote | Ce qu’on en attend | Ce que ça ne peut pas faire |
 |------|--------------------|-----------------------------|
-| AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins, chapelle, noblesse éventuelle. | Relier Jean-Antoine à François de 1424. |
-| AD Ain `3 E 1775` | Même notaire, 1647–1649. Testament de 1648. | Idem. |
+| AD Ain `FRAD001_EC LOT2470` | Aranc, BMS 1641–1643, 2 vues en ligne. | Un Pingon nommé là a un père de cette génération. Pas François de 1424. |
+| AD Ain `FRAD001_EC LOT2471` | Aranc, 1643–1650, 38 vues en ligne. | Idem. |
+| AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Notice en ligne, **pas de visionneuse**. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins. | Relier Jean-Antoine à François de 1424. Salle seulement. |
+| AD Ain `3 E 1775` | Même notaire, 1647–1649. Testament de 1648. Notice seule. | Idem. Salle seulement. |
 | AD Ain `3 E 1648-1680` | Filet. Dubreuil Claude-Joseph. | Idem. |
 | Donation 29 I 1457, notaire Chapuis | Déjà citée par l’arrêt. Pierre, fils de Jean, donne à Michel de Pingon, chapelain d’Aranc. | La chapellenie n’est pas une agnation. |
 | Contrat 3 I 1437, notaire Chabodi | Antoine, fils de François d’Aranc, épouse Jeanne de Lyobard. | C’est la maison titrée, côté Dôle ensuite. |
