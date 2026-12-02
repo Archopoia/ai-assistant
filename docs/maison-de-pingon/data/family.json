@@ -17,6 +17,9 @@
       "Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin Jujurieux 1758; Joseph marchand)",
       "Noticia fiche Pingon (de) — anobli 1522 / maintenue 1669 / Malte 1737 ; fiche non vérifiée ; famille homonyme non noble",
       "Foras via WP Armorial Savoie — Pingon-Cusy éteinte 1819 ; armes d’azur à fasce d’or (cadette pointes d’argent) ; devise Soli Deo Gloria",
+      "AD Rhône inventaire 1E2329 — Antoine père de Gaspard (pension 300 l.) ; 1E2331 certificat noblesse Bugey Belley ; 1E2377 corr. Blaye",
+      "Castin 1986 Le Bugey n°73 p.101–118 — Pingon indexé (AD73 PER634-22)",
+      "aimemarchal — Jeanne °1730 Charles/Anthelme ; × Galiar 1754 Pie présent",
       "État de Savoie PDF armoiries — confirmation blason Pingon / titres Sallenôves Cusy Prangin",
       "Rietstap Armorial général — variante Pingon écartelé en sautoir (à croiser Foras t. IV)",
       "Inventaire Cusy IA74002481 — achat 10 III 1560, fief 12 III 1563",
@@ -545,26 +548,165 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; mansionnaire de Givors ; aumônier du roi de Sardaigne ; chamarier",
-      "summary": "Olivier le fait naître le 6 février 1718. Il est chanoine-comte de Lyon en 1742, VG de Cluse et de Vienne, abbé de Saint-Sauveur à Blaye en 1763, aumônier de Sardaigne, chamarier en 1779, et réfugié en Savoie en décembre 1790. La baronnie de Givors est dans le fonds, Archives du Rhône, cotes 1E2333 à 2336 : titres des mansionnaires, 1706–1757, et procédures, 1739–1787. La notice de Saint-Romain dit qu’en 1778 il appuie Claude Pingon, maçon, pour le canal, avec une parenté « sans certitude ». Lombard Déaux, en 2012, le dit « dernier seigneur de Givors ». Il est l’oncle d’Aimé-Vincent-Gaspard, en 1779.",
+      "summary": "Olivier le fait naître le 6 février 1718. Inventaire 1E2329 : Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie (titre clérical, Valence). 1E2331 : certificat de noblesse du corps de la noblesse du Bugey à Belley pour l’entrée au chapitre de Lyon ; chamarier 1779. Abbé de Saint-Sauveur-de-Blaye ; correspondance 1E2377 (1773–1790). Baronnie de Givors 1E2333–2336. En 1778 il appuie Claude Pingon, maçon, à Saint-Romain (« parenté sans certitude »). Oncle d’Aimé-Vincent-Gaspard.",
       "tags": [
         "1718",
         "1778",
         "1779",
         "1790",
         "Givors",
+        "1E2329",
+        "1E2331",
         "1E2333",
+        "1E2377",
         "Lyon",
-        "aumônier"
+        "aumônier",
+        "Belley"
+      ],
+      "parents": [
+        "antoine-pere-gaspard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Olivier Manuel reliures armoriées sér. 5 (IA manueldelamateur05oliv)",
+        "AD Rhône inventaire 1E2329 / 1E2331 / 1E2333–2336 / 1E2377",
+        "Wikisource Dict. hist. 1759",
+        "saintromainengier.fr / Louis Pingon",
+        "Lombard Déaux 2012 (USHR)"
+      ]
+    },
+    {
+      "id": "antoine-pere-gaspard",
+      "given": "Antoine",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie / Genevois",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Père de Gaspard (titre clérical 1E2329)",
+      "summary": "Cité dans AD Rhône 1E2329 : accorde à son fils Gaspard une pension annuelle de 300 livres de Savoie pour le cursus de Valence (vers 1738–1740). Distinct d’Hyacinthe × Malyvert (père d’Aimé-Vincent-Gaspard, contrat 1773). Identité complète et lien exact avec Hyacinthe / Marie-Hyacinthe à colliger (Foras IV, Devos).",
+      "tags": [
+        "1E2329",
+        "père de Gaspard",
+        "titre clérical"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "gaspard-chanoine-lyon"
+      ],
+      "sources": [
+        "AD Rhône inventaire 1E2329"
+      ]
+    },
+    {
+      "id": "charles-pingon-aranc",
+      "given": "Charles",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Père de Jeanne Pingon baptisée le 22 février 1730 à Aranc (LOT2497 vue 8, relevé aimemarchal). Grand-père cité : Anthelme. Groupe contemporain de Joseph × Mollie, non raccordé à Étienne †1705.",
+      "tags": [
+        "1730",
+        "Aranc",
+        "LOT2497",
+        "parallèle Pigoz"
+      ],
+      "parents": [
+        "anthelme-pingon-aranc"
+      ],
+      "spouses": [],
+      "children": [
+        "jeanne-pingon-1730"
+      ],
+      "sources": [
+        "aimemarchal.free.fr/pag227.html",
+        "AD Ain LOT2497 vue 8"
+      ]
+    },
+    {
+      "id": "anthelme-pingon-aranc",
+      "given": "Anthelme",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Grand-père cité au baptême de Jeanne Pingon (22 II 1730, Aranc). Identité et lien avec Étienne / Jean-Antoine non établis.",
+      "tags": [
+        "1730",
+        "Aranc",
+        "LOT2497"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "charles-pingon-aranc"
+      ],
+      "sources": [
+        "aimemarchal.free.fr/pag227.html",
+        "AD Ain LOT2497 vue 8"
+      ]
+    },
+    {
+      "id": "jeanne-pingon-1730",
+      "given": "Jeanne",
+      "family": "Pingon",
+      "birth": "1730-02-22",
+      "death": "",
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Baptême 22 II 1730, Aranc (LOT2497 vue 8) : père Charles, grand-père Anthelme ; parrain Laxis Jouhiem praticien ; marraine Jeanne Besson. Mariage 29 I 1754 avec Joseph Galiar (LOT2502 vue 84) ; présents Pie Pingon, Philibert Genin, Aimé Dupuis, Benoit Besson.",
+      "tags": [
+        "1730",
+        "1754",
+        "Galiar",
+        "LOT2497",
+        "LOT2502"
+      ],
+      "parents": [
+        "charles-pingon-aranc"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "aimemarchal.free.fr/pag227.html",
+        "AD Ain LOT2497 / LOT2502"
+      ]
+    },
+    {
+      "id": "pie-pingon-aranc",
+      "given": "Pie",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Présent au mariage Jeanne Pingon × Joseph Galiar, 29 I 1754 à Aranc (LOT2502 vue 84). Lien de parenté exact non lu sur l’image.",
+      "tags": [
+        "1754",
+        "LOT2502",
+        "témoin"
       ],
       "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "Olivier Manuel reliures armoriées sér. 5 (IA manueldelamateur05oliv)",
-        "AD Rhône 1E2333–2336 Baronnie de Givors",
-        "Wikisource Dict. hist. 1759",
-        "saintromainengier.fr / Louis Pingon",
-        "Lombard Déaux 2012 (USHR)"
+        "aimemarchal.free.fr/pag227.html",
+        "AD Ain LOT2502 vue 84"
       ]
     },
     {
@@ -2821,7 +2963,9 @@
       "Jean-Antoine : † « avant 1666 ». Mariage 1644 sans jour.",
       "Plusieurs unions sans date : Alexis × Louise Bied, Claude × Barbe Besson, Jean Marie × Rosalie, Jean-Louis × Henriette, Hyacinthe × Malyvert, Louis II × Chabeu (secondes noces), Aymé × Montmayeur, Anthelma Michaud.",
       "Requête 1906 (dossier) : un frère Pierre, mort en 1854, « aurait » été inscrit de Pingon. Pas de fiche — non ajouté.",
-      "Jeanne Pingon °~1725 × 1749 Lance à Falletans : date approximative d'une note de source, hors fiches — non ajoutée.",
+      "Jeanne Pingon °~1725 × 1749 Lance à Falletans (Jura) : hors fiches — distincte de Jeanne °1730 Aranc × Galiar.",
+      "Charles / Anthelme / Pie (Aranc 1730–1754) : groupe aimemarchal non raccordé à Étienne †1705 ni à Joseph marchand.",
+      "Antoine père de Gaspard (1E2329) : lien exact avec Hyacinthe / Marie-Hyacinthe non colligé.",
       "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre, pas une date.",
       "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe."
     ]

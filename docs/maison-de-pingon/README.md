@@ -11,7 +11,7 @@ Site statique. On y trouve l’arbre, les branches distinctes, le journal de rec
 | `branches.html` | Distinction A/B/C/D, et tableau des liens |
 | `recherche.html` | Journal vivant des sources |
 | `monographie.html` | Récit |
-| `preuves.html` | Captures de 1789 et de 1906 |
+| `preuves.html` | **Galerie preuves** : images 1789/1906, PDF libres, aperçus Guichenon, notes — à remplir dès qu’une pièce arrive |
 | `data/family.json` | Données |
 
 ## Live

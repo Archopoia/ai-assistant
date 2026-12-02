@@ -395,6 +395,41 @@ figure.proof figcaption {
   background: var(--panel);
   font-family: var(--font-ui);
 }
+figure.proof.pdf-card figcaption strong {
+  display: block;
+  color: var(--ink);
+  margin-bottom: .2rem;
+}
+.proof-tabs {
+  margin: 0 0 1.4rem;
+  position: sticky;
+  top: 3.4rem;
+  z-index: 15;
+  padding: .55rem 0 .35rem;
+  background: linear-gradient(180deg, rgba(238,242,239,.96), rgba(238,242,239,.88));
+}
+.proof-panel { margin-bottom: 2rem; }
+.proof-panel[hidden] { display: none !important; }
+.proof-panel h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 1.4rem 0 .7rem;
+}
+.source-list {
+  columns: 1;
+  gap: 1.5rem;
+  padding-left: 1.1rem;
+  max-width: 70ch;
+}
+@media (min-width: 720px) {
+  .source-list { columns: 2; }
+}
+.source-list li {
+  break-inside: avoid;
+  margin: 0 0 .55rem;
+  font-family: var(--font-ui);
+  font-size: .92rem;
+}
 
 .timeline {
   list-style: none;

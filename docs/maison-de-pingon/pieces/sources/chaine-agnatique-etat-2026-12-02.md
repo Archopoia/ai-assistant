@@ -1,4 +1,4 @@
-# Chaîne agnatique — état de la preuve (2 déc. 2026, 13h00, Paris)
+# Chaîne agnatique — état de la preuve (2 déc. 2026, 13h50, Paris)
 
 Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
 
@@ -40,6 +40,12 @@ Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu,
 
 L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le texte dit que la généalogie « résulte » des contrats cités. Il ne donne pas les enfants d’Antoine.
 
+Les 68 scans JP2 d’Internet Archive (`VEAE082423`, `_jp2.zip`) ont été ouverts. Aucune page n’est un arbre de noms. La planche montre deux médailles et deux écus, légendés « branche aînée » et « branche cadette ». La légende parle d’une médaille chez Gaspard de Pingon. Elle ne nomme pas un fils d’Antoine d’Aranc.
+
+L’arrêt dit que l’arbre généalogique annexé sera retenu « dans le même registre », ou enregistré au choix des requérants (pages du texte OCR 12 et 62). Ce feuillet n’est pas dans le volume numérisé. Il est à demander au registre de l’arrêt, Chambre des comptes de Turin, 19 janvier 1779.
+
+Un autre arbre est seulement inventorié. Dans la preuve de Malte de feu Antoine de Pingon, chevalier, rôle du 6 septembre 1560, l’arrêt énumère « un arbre de descendance d’icelle maison, et agnation de Pingon », avec les titres en marge. Les premiers titres imprimés sont Jean, lettres de 1295, Bermond d’Aix, 23 juillet 1332, puis Louis et Peyret, fils de Bermond, 9 janvier 1337. L’arbre lui-même n’est pas reproduit. Cette liste ne donne pas un fils à l’Antoine d’Aranc de 1437.
+
 Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. La notice Wikipédia d’Emmanuel-Philibert, qui cite Foras t. IV p. 403, dit Pierre notaire de Poncin, appelé à Chambéry en 1448. C’est le secrétaire, neveu de François. La page n’a pas été lue dans Foras.
 
 ## Ce que l’inventaire dit, et ce qu’il ne dit pas
@@ -55,17 +61,52 @@ Le texte exact déjà tiré de l’inventaire des Archives du Rhône, cote **1E2
 
 C’est une analyse d’inventaire. La généalogie de Dôle n’a pas été lue. Le sobriquet Barbier rejoint un Benoit Pingon Barbier chez dubreuil. Ce n’est pas une filiation.
 
+## Catalogue des Archives de l’Ain, 13h15
+
+Lu à l’écran, pas dans les minutes.
+
+**Aranc, état civil.** Le plus ancien registre listé est `FRAD001_EC LOT2470`, « B, M, S 1641–1643 », 2 vues. Puis `LOT2471`, « 1643–1650 », 38 vues. Rien n’est listé avant 1641. Les deux lots ont été ouverts le 2 décembre, 13h50. Voir plus bas.
+
+**Rivat.** Notice `3 E 1774-1780`, Charles Rivat, notaire à Boyeux-Saint-Jérôme, 1644–1673. Le détail donne `3 E 1774` = 1644–1646 et `3 E 1775` = 1647–1649. La colonne des vues est vide. Les minutes ne sont pas en ligne. Aucun nom de partie dans la notice.
+
+**Boyeux-Saint-Jérôme, état civil.** 177 réponses, quatre pages, liste par dates. Les lignes Boyeux commencent aux tables décennales de 1792 – an X. Rien avant. Les mêmes 177 lignes reviennent sous le seul nom « Boyeux ». « Saint-Jérôme » et « Saint Jérôme » donnent 302 lignes. La plus ancienne est `FRAD001_EC LOT91760`, baptêmes de la paroisse de « Ste Hyerome », 1658–1660, 4 vues, signées « Rivat Curé ». Les marges portent Boyeux et Rivinollet. Ce volume commence quatorze ans après le mariage de 1644. Il ne peut pas nommer le père de ce marié. Les vues 2 à 4, lues à l’écran entier, ne montrent pas Pingon, Pigoz ni Morrier. Chaque ligne n’a pas été déchiffrée. Un « Jean-Antoine » du 9 mars 1660, vue 3, a un père qui se lit plutôt Gaillard. Ce n’est pas un Pingon. Les volumes suivants, baptêmes 1660–1662, sépultures 1660–1661, mariages 1660–1664, n’ont pas été ouverts. « St-Jérôme » ne donne aucune réponse. Le relevé payant REGAIN `056a-M1643` couvre pourtant des mariages de Boyeux de 1643 à 1829. Ce papier n’est pas en ligne sous ces quatre noms.
+
+**Notaires de Boyeux.** Huit lignes, toutes Rivat, aucune caméra. Charles, `3 E 1774-1780` (1644–1673). Antoine, `3 E 1781` (1692–1693). Henry, `3 E 1782-1784` (1721–1736). Le curé qui signe en 1658 et le notaire de 1644 portent le même nom. La notice ne dit pas que c’est le même homme.
+
+**Notaires d’Aranc et de Poncin, recherche par lieu.** Aucune minute de 1437 à 1644 n’a de visionneuse. À Aranc, deux réponses : Benoît Barbier, `3 E 42141`, 1583–1589, colonne des vues vide ; Jean Claude Gallion, `3 E 3514`, janvier–février 1694, hors période. Barbier est le seul notaire d’Aranc dans le trou. Ce n’est pas, sur cette notice, Benoît Blanc dit Barbier, le laboureur vendeur du curtil. À Poncin, 129 réponses, tri par dates. La première ligne est Louis Bichat, `3 E 13453`, 1681–1691. Rien avant. La colonne des vues est vide sur les premières lignes. Une caméra apparaît sur François Aimé Champion, `3 E 1897`, an VII–1826, hors période. Le filtre par année du site mélange les siècles. Le tri par dates a été suivi, pas le filtre. La recherche libre « Pingon », puis « Pigoz », dans le catalogue des notaires répond « sans réponse ». Elle ne lit pas l’intérieur des minutes non décrites. Le paramètre d’URL `Rech_libre` est ignoré : il ramène tout le catalogue. Seul le champ du formulaire filtre.
+
+**Recherche « Pingon », 33 notices.** Deux antérieures à 1644 nomment une personne. Aucune ne dit un fils d’Antoine d’Aranc, ni le père de Jean-Antoine.
+
+- `25 B 559-562`, Prangin, titre « 1496–1602 ». Petites justices seigneuriales du Bugey. La notice dit : « –1602– : Melchionne, fille de Pierre de Luyrieu, veuve de Louis de Pingon, pour une moitié. » Et : « –1674– : Louis de Pingon, écuyer, fils et héritier de Jacques-Louis de Pingon. » Ressort : partie de la paroisse de Lochieu. C’est la seigneurie de Prangin. La notice ne la rattache pas à Aranc ni à Boyeux. Louis, fils de Jacques-Louis, est un père et un fils de la seigneurie, en 1674, donc après le mariage de 1644. Ce n’est pas le pont.
+- `H 62`, abbaye de Nantua, 1572–1595. « Accensement de la dîme sur Saint-Germain-de-Joux, passé en 1573, par le prieur Pierre-Marie de Pingon, à noble Pierre Delaville », 240 florins. Second accensement, même année, sur Champfromier, au notaire Duport de Nantua, 126 florins. Aucun père.
+
 ## Actes primaires visables, non lus
 
 | Cote | Ce qu’on en attend | Ce que ça ne peut pas faire |
 |------|--------------------|-----------------------------|
-| AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins, chapelle, noblesse éventuelle. | Relier Jean-Antoine à François de 1424. |
-| AD Ain `3 E 1775` | Même notaire, 1647–1649. Testament de 1648. | Idem. |
+| AD Ain `FRAD001_EC LOT2470` | Ouvert. 2 vues trop pâles. Aucun nom assuré. | Une seconde lecture en salle peut encore y trouver un nom. |
+| AD Ain `FRAD001_EC LOT2471` | Ouvert, 38 vues. « Joseph pigoz » à la vue 30. Pas de père lu. | Le sobriquet est au village en 1649. Il ne nomme pas le père de Jean-Antoine, ni un fils d’Antoine de 1437. |
+| AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Notice en ligne, **pas de visionneuse**. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins, chapelle, noblesse éventuelle. | Relier Jean-Antoine à François de 1424. Salle seulement. |
+| AD Ain `3 E 1775` | Même notaire, 1647–1649. Testament de 1648. Notice seule. | Idem. Salle seulement. |
 | AD Ain `3 E 1648-1680` | Filet. Dubreuil Claude-Joseph. | Idem. |
 | Donation 29 I 1457, notaire Chapuis | Déjà citée par l’arrêt. Pierre, fils de Jean, donne à Michel de Pingon, chapelain d’Aranc. | La chapellenie n’est pas une agnation. |
 | Contrat 3 I 1437, notaire Chabodi | Antoine, fils de François d’Aranc, épouse Jeanne de Lyobard. | C’est la maison titrée, côté Dôle ensuite. |
+| Registre de l’arrêt, Turin, 19 I 1779 | L’arbre généalogique annexé, retenu « dans le même registre ». Absent du volume numérisé. | Tant qu’il n’est pas lu, il ne nomme personne. Salle ou reproduction. |
+| Rôle de Malte, 6 IX 1560 | Arbre de descendance de la maison, titres en marge à partir de Jean, 1295. Non reproduit dans l’arrêt. | La liste imprimée ne donne pas un fils à Antoine d’Aranc. |
 
 Même office, pas même sang. Visite pastorale d’août 1655 : chapelle Saint-Michel, « possession de la famille PINGON d’Aranc ». Dubreuil note Jean-Antoine recteur en 1661, et le praticien Claude François recteur en 1709. Ces mentions orientent les nominations. Elles ne sont pas l’acte de nomination, et elles ne nomment pas le père de Jean Pigoz.
+
+## Registres d’Aranc, 1641–1650, lus le 2 décembre à 13h50
+
+`LOT2470`, 2 vues sur 2. Trop pâles. Aucun nom assuré.
+
+`LOT2471`, 38 vues sur 38. Plusieurs vues sont le même feuillet repris. Les lectures douteuses ne sont pas des actes distincts. Aucune ligne sûre ne dit « fils de » un Pingon, un Pigoz, ou Jean-Antoine.
+
+La seule graphie que deux lectures de la même capture accordent est à la **vue 30/38** : un baptême où l’enfant est écrit **Joseph pigoz**. Le parrain et la marraine sont sur la ligne. Leurs noms ne s’accordent pas d’une lecture à l’autre. La date non plus : l’une lit le 28 mars 1649, l’autre le 16 mai. Une note en marge peut se lire « Antoyne pigoz ». Elle n’est pas rattachée comme père. Les parents de l’enfant ne sont pas lus.
+
+Ailleurs, « Benoit pingoz » et « Anthoyne pingoz » apparaissent en position de parrain ou de témoin, sur des vues pâles (notamment 4 et 28). Ce n’est pas une filiation. À la vue 9, une marraine est lue « fille de Claude pingoz ». Claude y est le père de la marraine, pas celui de l’enfant. À la vue 27, une ligne douteuse se lit « fils de Claude (?)ingoy ». La première lettre manque. On ne la rattache pas au noble Claude de l’inventaire, ni à Jean-Antoine. « Joseph Garay de Pougnenon », vue 35, se lit aussi bien comme un lieu. Ce n’est pas un Pingon assuré.
+
+Les vues 12 à 21 et 25–26 ont été lues de moins près. Une seconde passe peut encore y trouver un nom. Ce que ces feuillets montrent déjà : le sobriquet **pigoz** est dans le registre d’Aranc à la fin des années 1640, au moment du mariage de Jean-Antoine à Boyeux (1644). Ils ne disent pas qui est son père.
 
 ## Points laissés ouverts, après relecture
 
