@@ -1,4 +1,4 @@
-# Chaîne agnatique — état de la preuve (2 déc. 2026, 13h15, Paris)
+# Chaîne agnatique — état de la preuve (2 déc. 2026, 13h50, Paris)
 
 Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
 
@@ -59,7 +59,7 @@ C’est une analyse d’inventaire. La généalogie de Dôle n’a pas été lue
 
 Lu à l’écran, pas dans les minutes.
 
-**Aranc, état civil.** Le plus ancien registre listé est `FRAD001_EC LOT2470`, « B, M, S 1641–1643 », 2 vues, visionneuse ouverte. Puis `LOT2471`, « 1643–1650 », 38 vues, visionneuse ouverte. Rien n’est listé avant 1641. Les feuillets n’ont pas été lus.
+**Aranc, état civil.** Le plus ancien registre listé est `FRAD001_EC LOT2470`, « B, M, S 1641–1643 », 2 vues. Puis `LOT2471`, « 1643–1650 », 38 vues. Rien n’est listé avant 1641. Les deux lots ont été ouverts le 2 décembre, 13h50. Voir plus bas.
 
 **Rivat.** Notice `3 E 1774-1780`, Charles Rivat, notaire à Boyeux-Saint-Jérôme, 1644–1673. Le détail donne `3 E 1774` = 1644–1646 et `3 E 1775` = 1647–1649. La colonne des vues est vide. Les minutes ne sont pas en ligne. Aucun nom de partie dans la notice.
 
@@ -74,8 +74,8 @@ Lu à l’écran, pas dans les minutes.
 
 | Cote | Ce qu’on en attend | Ce que ça ne peut pas faire |
 |------|--------------------|-----------------------------|
-| AD Ain `FRAD001_EC LOT2470` | Aranc, BMS 1641–1643, 2 vues en ligne. | Un Pingon nommé là a un père de cette génération. Pas François de 1424. |
-| AD Ain `FRAD001_EC LOT2471` | Aranc, 1643–1650, 38 vues en ligne. | Idem. |
+| AD Ain `FRAD001_EC LOT2470` | Ouvert. 2 vues trop pâles. Aucun nom assuré. | Une seconde lecture en salle peut encore y trouver un nom. |
+| AD Ain `FRAD001_EC LOT2471` | Ouvert, 38 vues. « Joseph pigoz » à la vue 30. Pas de père lu. | Le sobriquet est au village en 1649. Il ne nomme pas le père de Jean-Antoine, ni un fils d’Antoine de 1437. |
 | AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Notice en ligne, **pas de visionneuse**. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins. | Relier Jean-Antoine à François de 1424. Salle seulement. |
 | AD Ain `3 E 1775` | Même notaire, 1647–1649. Testament de 1648. Notice seule. | Idem. Salle seulement. |
 | AD Ain `3 E 1648-1680` | Filet. Dubreuil Claude-Joseph. | Idem. |
@@ -83,6 +83,18 @@ Lu à l’écran, pas dans les minutes.
 | Contrat 3 I 1437, notaire Chabodi | Antoine, fils de François d’Aranc, épouse Jeanne de Lyobard. | C’est la maison titrée, côté Dôle ensuite. |
 
 Même office, pas même sang. Visite pastorale d’août 1655 : chapelle Saint-Michel, « possession de la famille PINGON d’Aranc ». Dubreuil note Jean-Antoine recteur en 1661, et le praticien Claude François recteur en 1709. Ces mentions orientent les nominations. Elles ne sont pas l’acte de nomination, et elles ne nomment pas le père de Jean Pigoz.
+
+## Registres d’Aranc, 1641–1650, lus le 2 décembre à 13h50
+
+`LOT2470`, 2 vues sur 2. Trop pâles. Aucun nom assuré.
+
+`LOT2471`, 38 vues sur 38. Plusieurs vues sont le même feuillet repris. Les lectures douteuses ne sont pas des actes distincts. Aucune ligne ne dit « fils de » pour un Pingon, un Pigoz, ou Jean-Antoine.
+
+La seule graphie que deux lectures de la même capture accordent est à la **vue 30/38** : un baptême où l’enfant est écrit **Joseph pigoz**. Le parrain et la marraine sont sur la ligne. Leurs noms ne s’accordent pas d’une lecture à l’autre. La date non plus : l’une lit le 28 mars 1649, l’autre le 16 mai. Une note en marge peut se lire « Antoyne pigoz ». Elle n’est pas rattachée comme père. Les parents de l’enfant ne sont pas lus.
+
+Ailleurs, « Benoit pingoz » et « Anthoyne pingoz » apparaissent en position de parrain ou de témoin, sur des vues pâles (notamment 4 et 28). Ce n’est pas une filiation. « Joseph Garay de Pougnenon », vue 35, se lit aussi bien comme un lieu. Ce n’est pas un Pingon assuré.
+
+Les vues 12 à 21 et 25–26 ont été lues de moins près. Une seconde passe peut encore y trouver un nom. Ce que ces feuillets montrent déjà : le sobriquet **pigoz** est dans le registre d’Aranc à la fin des années 1640, au moment du mariage de Jean-Antoine à Boyeux (1644). Ils ne disent pas qui est son père.
 
 ## Points laissés ouverts, après relecture
 
