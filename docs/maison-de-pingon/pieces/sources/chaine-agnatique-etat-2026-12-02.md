@@ -38,7 +38,7 @@ Le texte OCR d’Internet Archive, `VEAE082423`, fichier `_djvu.txt`, a été re
 
 Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu, et Humbert dans une discussion sur l’an mil. Pas un Humbert Pingon. Une notice en ligne qui fait rendre les comptes de la châtellenie de Poncin en 1458–1459 par un Humbert Pingon cite la série B des Archives de la Côte-d’Or. Cette série, registre B 8240, est la comptabilité des sires de Thoire-Villars au XIVe siècle. Humbert y est le sire, pas un Pingon. Cette piste est écartée.
 
-L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le texte dit que la généalogie « résulte » des contrats cités. Il ne donne pas les enfants d’Antoine.
+L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le PDF texte d’Internet Archive, 68 pages, a été rouvert. Les pages qui portent la planche ne donnent qu’une vignette d’environ 480 pixels. Les enfants d’Antoine n’y sont pas lisibles. Le texte dit que la généalogie « résulte » des contrats cités.
 
 Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. La notice Wikipédia d’Emmanuel-Philibert, qui cite Foras t. IV p. 403, dit Pierre notaire de Poncin, appelé à Chambéry en 1448. C’est le secrétaire, neveu de François. La page n’a pas été lue dans Foras.
 
