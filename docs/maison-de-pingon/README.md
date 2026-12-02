@@ -1,17 +1,17 @@
 # Maison de Pingon — monographie familiale (GitHub Pages)
 
-Site statique : arbre, branches distinctes, journal de recherche, preuves, dossier ANF.
+Site statique. On y trouve l’arbre, les branches distinctes, le journal de recherche, les preuves, et le dossier ANF.
 
 ## Pages
 
 | Page | Rôle |
 |------|------|
-| `index.html` | Accueil + dossier ANF |
+| `index.html` | Accueil, avec le dossier ANF |
 | `arbre.html` | Arbre (4 branches, recherche, fiche) |
-| `branches.html` | Distinction A/B/C/D + tableau des liens |
+| `branches.html` | Distinction A/B/C/D, et tableau des liens |
 | `recherche.html` | Journal vivant des sources |
 | `monographie.html` | Récit |
-| `preuves.html` | Captures 1789 & 1906 |
+| `preuves.html` | Captures de 1789 et de 1906 |
 | `data/family.json` | Données |
 
 ## Live
@@ -22,4 +22,4 @@ Site statique : arbre, branches distinctes, journal de recherche, preuves, dossi
 
 ## Verdict recherche (2026-12-01)
 
-Maison titrée **originaire d’Aranc** (AD Rhône) + nobles d’Aranc dès **1424**. Lignée vivante documentée depuis **1725**. **Pas de pont agnatique** prouvé entre les deux.
+La maison titrée est **originaire d’Aranc**, d’après les Archives du Rhône. Des nobles d’Aranc sont là dès **1424**. La lignée vivante est documentée depuis **1725**. **Il n’y a pas de pont agnatique** prouvé entre les deux.
