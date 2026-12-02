@@ -27,9 +27,9 @@
 
 <section class="hero">
   <div class="wrap-wide">
-    <span class="kicker">Arbre interactif · type Geneanet / webtrees</span>
+    <span class="kicker">Arbre daté · générations de haut en bas</span>
     <h1>Lignée d’Aranc, collatéraux, maison savoyarde</h1>
-    <p class="lede">Cliquez une personne pour ouvrir la notice. Filtrez par branche, cherchez un nom, suivez les liens parents / enfants. La ligne focus suit Joseph → Jean / Pierre.</p>
+    <p class="lede">Chaque fiche porte naissance, décès et mariage quand la monographie les donne. Les fratries suivent la date de naissance ; sans date, elles ne sont pas intercalées. Rien n’est estimé sans être marqué.</p>
     <div class="legend" aria-hidden="true">
       <span><i style="background:#8a5a2b"></i>Nobles Aranc XVe</span>
       <span><i style="background:#2f5d50"></i>Aranc vivante</span>
@@ -47,6 +47,8 @@
     <button type="button" class="btn btn-ghost" id="btn-focus-aranc">Focus Aranc</button>
     <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Focus Savoie</button>
     <button type="button" class="btn btn-ghost" id="btn-all">Tout</button>
+    <button type="button" class="btn btn-ghost" id="btn-line">Ligne agnatique</button>
+    <button type="button" class="btn btn-ghost" id="btn-expand">Tout déplier</button>
     <span id="tree-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
   </div>
 
@@ -59,17 +61,20 @@
     </aside>
   </div>
 
+  <div id="date-conflicts" class="date-conflicts"></div>
   <p class="note" style="margin-top:1.2rem">
-    UX inspirée des viewers Geneanet / webtrees / <a href="https://github.com/BenPortner/js_family_tree">js_family_tree</a> :
-    panneau de fiche, recherche, filtres de branche, deep-link <code>#id</code>.
-    Design guidé par <a href="https://www.skills.sh/anthropics/skills/frontend-design">frontend-design</a> et
-    <a href="https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines">web-design-guidelines</a> (skills.sh).
+    Dates et conflits : <a href="https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes">family-history-notes</a>
+    (preuve généalogique, aucune date inventée, désaccords laissés ouverts).
+    Axe et générations repliables : <a href="https://www.skills.sh/zebbern/claude-code-guide/timeline-builder">timeline-builder</a>
+    (chronologie verticale, sans dépendance).
+    Deep-link <code>#id</code>.
   </p>
 </main>
 
 <footer class="site-footer">
   <div class="wrap-wide">Données : <code>data/family.json</code> · Sources AD Ain / requête 1906 / Geneanet / fonds Rhône.</div>
 </footer>
+<script src="assets/dates.js" defer></script>
 <script src="assets/tree.js" defer></script>
 </body>
 </html>

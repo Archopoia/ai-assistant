@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "Monographie familiale — Bugey & Savoie",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "bridgeStatus": "geographic_yes_agnatic_unproven",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -613,7 +613,8 @@
       "summary": "Fils d’Alexis ; présent au convoi funèbre de 1764.",
       "tags": [],
       "parents": [
-        "alexis-1702"
+        "alexis-1702",
+        "louise-bied"
       ],
       "spouses": [],
       "children": []
@@ -1700,7 +1701,8 @@
         "1551"
       ],
       "parents": [
-        "louis-ii"
+        "louis-ii",
+        "francoise-chabeu"
       ],
       "spouses": [],
       "children": [],
@@ -2210,6 +2212,10 @@
     }
   ],
   "focusLine": [
+    "jean-pigoz",
+    "jean-antoine-pingon",
+    "etienne-pingon",
+    "claude-alexis-pere",
     "joseph-mollie",
     "claude-francois",
     "augustin-1761",
@@ -2219,5 +2225,605 @@
     "clement",
     "pierre-joseph",
     "jean-1952"
-  ]
+  ],
+  "dateAudit": {
+    "note": "Dates déjà écrites dans family.json, le dossier, la recherche ou une notice citée. Aucune date estimée sans marque. Les conflits restent côte à côte.",
+    "calendar": {
+      "jean-marie": {
+        "recorded": "an III (1er prairial)",
+        "gregorian": "20 V 1795",
+        "note": "Équivalence du calendrier républicain pour le tri et la lecture. Pas un second acte."
+      }
+    },
+    "refine": {
+      "joseph-1649": {
+        "death": "22 VI 1687",
+        "note": "La fiche ne porte que l'année 1687 ; la notice (db8912) donne le jour. Même année, précision ajoutée, pas un second décès."
+      }
+    },
+    "places": {
+      "pierre-joseph": {
+        "birth": "Lyon",
+        "death": "Veyrier-du-Lac",
+        "source": "Dossier ANF"
+      },
+      "jean-1952": {
+        "birth": "Annecy",
+        "source": "Dossier ANF"
+      },
+      "jean-louis": {
+        "birth": "Aranc",
+        "source": "Dossier ANF, requête 1906"
+      },
+      "alexis-1702": {
+        "birth": "Aranc",
+        "source": "notice (faust3) : né à Aranc"
+      },
+      "antoine-1680": {
+        "birth": "Aranc",
+        "source": "notice (Faure) : né à Aranc"
+      },
+      "claude-antoine-1698": {
+        "birth": "Étrepigney (baptême)",
+        "source": "notice : baptisé à Étrepigney"
+      },
+      "aime-vincent": {
+        "birth": "château de la Feuillasse (Gex), lieu dit",
+        "death": "Genève",
+        "source": "recherche.html (lieu dit) ; notice †1819 Genève"
+      },
+      "antoine-francois-1763": {
+        "death": "Neyron (Rhône)",
+        "source": "notice : noyé dans le Rhône à Neyron"
+      },
+      "ayme": {
+        "death": "inhumé à Cusy",
+        "source": "monographie / notice"
+      }
+    },
+    "unions": [
+      {
+        "id": "u-1437-antoine",
+        "partners": [
+          "antoine-fils-francois",
+          "jeanne-lyobard"
+        ],
+        "date": "3 I 1437",
+        "place": "",
+        "source": "arrêt 1779 ; notice (notaire Chabodi)",
+        "note": "Lieu du contrat non porté."
+      },
+      {
+        "id": "u-1644-jean-antoine",
+        "partners": [
+          "jean-antoine-pingon",
+          "anne-morrier"
+        ],
+        "date": "1644",
+        "place": "Boyeux-Saint-Jérôme",
+        "source": "notice (cm notaire Rivat)",
+        "note": "Jour non porté. Minutes ciblées : AD Ain 3 E 1774."
+      },
+      {
+        "id": "u-1666-etienne",
+        "partners": [
+          "etienne-pingon",
+          "jeanne-naillod"
+        ],
+        "date": "1666",
+        "place": "",
+        "source": "lucile1950 (notice)",
+        "note": "Jour et lieu du mariage non portés."
+      },
+      {
+        "id": "u-1691-claude",
+        "partners": [
+          "claude-alexis-pere",
+          "anne-jasseron"
+        ],
+        "date": "6 II 1691",
+        "place": "Aranc",
+        "source": "notice ; recherche.html (BMS Aranc)"
+      },
+      {
+        "id": "u-claude-savey",
+        "partners": [
+          "claude-alexis-pere",
+          "marie-savey"
+        ],
+        "date": "après 1706",
+        "certainty": "borne",
+        "place": "",
+        "source": "notice Marie Savey (dubreuil)",
+        "note": "Jour absent. Seulement « après † Anne Galeroz 1706 ».",
+        "mentionedChildren": [
+          {
+            "name": "Louis",
+            "birth": "1710"
+          },
+          {
+            "name": "Angélique",
+            "birth": "1711"
+          },
+          {
+            "name": "Luce",
+            "birth": "1714",
+            "death": "1785"
+          },
+          {
+            "name": "Félicité",
+            "birth": "1716"
+          },
+          {
+            "name": "Charlotte",
+            "birth": "1717",
+            "death": "1773"
+          },
+          {
+            "name": "Denis",
+            "birth": "1719"
+          },
+          {
+            "name": "Chrisostome",
+            "birth": "1721"
+          }
+        ]
+      },
+      {
+        "id": "u-1725-joseph",
+        "partners": [
+          "joseph-mollie",
+          "therese-mollie"
+        ],
+        "date": "18 VI 1725",
+        "place": "Vieu-d’Izenave",
+        "source": "lucile1950 ; dubreuil",
+        "note": "Lacune AD Ain, Vieu 1715–1727 : l'acte n'est pas vu dans ce dossier."
+      },
+      {
+        "id": "u-1758-cf",
+        "partners": [
+          "claude-francois",
+          "suzanne-cattin"
+        ],
+        "date": "28 VIII 1758",
+        "place": "Jujurieux",
+        "source": "faust3 (notice et dossier)"
+      },
+      {
+        "id": "u-1789-augustin",
+        "partners": [
+          "augustin-1761",
+          "agathe-pingon"
+        ],
+        "date": "22 VI 1789",
+        "place": "Aranc",
+        "source": "BMS AD Ain FRAD001_EC LOT2520"
+      },
+      {
+        "id": "u-alexis-bied",
+        "partners": [
+          "alexis-1702",
+          "louise-bied"
+        ],
+        "date": "",
+        "place": "",
+        "source": "notice (faust3)",
+        "note": "Date de mariage absente."
+      },
+      {
+        "id": "u-claude-barbe",
+        "partners": [
+          "claude-fils-alexis",
+          "barbe-besson"
+        ],
+        "date": "",
+        "place": "",
+        "source": "faust3 ; requête 1906",
+        "note": "Date de mariage absente."
+      },
+      {
+        "id": "u-jean-marie",
+        "partners": [
+          "jean-marie",
+          "rosalie-bulliod"
+        ],
+        "date": "",
+        "place": "",
+        "source": "fiche",
+        "note": "Date de mariage absente."
+      },
+      {
+        "id": "u-jean-louis",
+        "partners": [
+          "jean-louis",
+          "henriette-brunet"
+        ],
+        "date": "",
+        "place": "",
+        "source": "fiche",
+        "note": "Date de mariage absente."
+      },
+      {
+        "id": "u-hyacinthe",
+        "partners": [
+          "hiacynthe-sallenoves",
+          "louise-malyvert"
+        ],
+        "date": "",
+        "place": "",
+        "source": "Wikisource 1759 ; notice",
+        "note": "Date absente. Non déduite de la naissance disputée du fils."
+      },
+      {
+        "id": "u-louis-ii",
+        "partners": [
+          "louis-ii",
+          "francoise-chabeu"
+        ],
+        "date": "",
+        "place": "",
+        "source": "notice",
+        "note": "Secondes noces. Date absente."
+      },
+      {
+        "id": "u-1696-charles",
+        "partners": [
+          "charles-pigoz-1657",
+          "benoite-pingon-mathieu"
+        ],
+        "date": "1696",
+        "place": "",
+        "source": "notice Charles ; notice Benoite",
+        "note": "Jour et lieu non portés."
+      }
+    ],
+    "marriages": {
+      "felix-pigoz": [
+        {
+          "date": "1681",
+          "spouse": "Félize Michaud",
+          "place": "",
+          "source": "notice (dubreuil)"
+        },
+        {
+          "date": "1685",
+          "spouse": "Benoite Vincent",
+          "place": "",
+          "source": "notice (dubreuil)"
+        },
+        {
+          "date": "",
+          "spouse": "Anthelma Michaud",
+          "place": "",
+          "source": "notice (dubreuil)",
+          "note": "Date absente."
+        }
+      ],
+      "joseph-1649": [
+        {
+          "date": "5 IX 1676",
+          "spouse": "Pierrette Vital",
+          "place": "Lantenay",
+          "source": "notice (db8912)"
+        }
+      ],
+      "charles-pigoz-1657": [
+        {
+          "date": "1682",
+          "spouse": "Jeanne Galeroz",
+          "place": "",
+          "source": "notice (dubreuil)"
+        }
+      ],
+      "claude-francois-praticien": [
+        {
+          "date": "1653",
+          "spouse": "Anne Thollomond",
+          "place": "Saint-Jean-le-Vieux",
+          "source": "notice (dubreuil, acte notarial)"
+        }
+      ],
+      "jean-pigoz-maygre": [
+        {
+          "date": "1662",
+          "spouse": "Georgette Maygre",
+          "place": "Saint-Rambert-en-Bugey",
+          "source": "notice (dubreuil)",
+          "mentionedChildren": [
+            {
+              "name": "Marguerite",
+              "birth": "1662"
+            }
+          ]
+        }
+      ],
+      "aime-vincent": [
+        {
+          "date": "1773/76",
+          "spouse": "Montessus",
+          "place": "",
+          "certainty": "fourchette",
+          "source": "notice",
+          "note": "Année non tranchée (1773 ou 1776)."
+        },
+        {
+          "date": "1802",
+          "spouse": "Benoit de La Prunarède",
+          "place": "",
+          "source": "notice"
+        }
+      ],
+      "ayme": [
+        {
+          "date": "",
+          "spouse": "Suzanne de Montmayeur",
+          "place": "",
+          "source": "monographie ; notice",
+          "note": "Date absente."
+        }
+      ]
+    },
+    "cardEvents": {
+      "francois-1424": [
+        {
+          "label": "testament",
+          "date": "1424",
+          "place": "Aranc",
+          "source": "AD Rhône 1E2328"
+        }
+      ],
+      "jean-frere-francois": [
+        {
+          "label": "cité au testament",
+          "date": "1424",
+          "place": "Aranc",
+          "source": "AD Rhône 1E2328"
+        }
+      ],
+      "pierre-secretaire": [
+        {
+          "label": "donation",
+          "date": "29 I 1457",
+          "source": "arrêt 1779"
+        },
+        {
+          "label": "offrande",
+          "date": "31 VIII 1467",
+          "place": "Dominicains, Chambéry",
+          "source": "notice (missel)"
+        }
+      ],
+      "michel-chapelain-1457": [
+        {
+          "label": "donation reçue",
+          "date": "29 I 1457",
+          "source": "arrêt 1779"
+        }
+      ],
+      "jean-antoine-pingon": [
+        {
+          "label": "testament",
+          "date": "1648",
+          "source": "notice (Rivat)"
+        },
+        {
+          "label": "recteur de la chapelle",
+          "date": "1661",
+          "source": "dubreuil (notice)"
+        }
+      ],
+      "antoine-vicaire-1736": [
+        {
+          "label": "obsèques Grenaud",
+          "date": "6 IV 1736",
+          "place": "Aranc",
+          "source": "Ain Bugey Histoire (notice)"
+        }
+      ],
+      "marius-maire": [
+        {
+          "label": "maire",
+          "date": "1950–1953",
+          "place": "Aranc",
+          "source": "Geneawiki (notice)"
+        }
+      ],
+      "edouard-maire": [
+        {
+          "label": "maire",
+          "date": "1953–1965",
+          "place": "Aranc",
+          "source": "Geneawiki (notice)"
+        }
+      ],
+      "antoine-malte-1549": [
+        {
+          "label": "chevalier de Malte",
+          "date": "1549",
+          "source": "notice (e-rara / Martyrologe)"
+        }
+      ],
+      "paul-alexis": [
+        {
+          "label": "présent au convoi d'Alexis",
+          "date": "1764",
+          "source": "notice"
+        }
+      ],
+      "jean-baptiste-cf": [
+        {
+          "label": "juge de paix (candidat)",
+          "date": "1793",
+          "place": "canton d'Aranc",
+          "source": "Jacquet 1990, via notice"
+        }
+      ],
+      "marie-hyacinthe-malte": [
+        {
+          "label": "Feuillets, statuts",
+          "date": "1762",
+          "source": "notice (48H)"
+        },
+        {
+          "label": "commandeur Feuillets",
+          "date": "1767",
+          "source": "Guigue, via notice"
+        }
+      ],
+      "claude-francois-praticien": [
+        {
+          "label": "recteur de la chapelle",
+          "date": "1709",
+          "source": "dubreuil (notice)"
+        }
+      ]
+    },
+    "claimedGroups": [
+      {
+        "id": "freres-1759",
+        "branch": "savoy",
+        "title": "Dits frères",
+        "note": "Wikisource, Grand dictionnaire historique, 1759 : Hyacinthe, Gaspard et Marie-Hyacinthe sont frères. Les parents ne sont pas dans la fiche — aucun père n'a été ajouté. Ordre : naissances connues, puis sans date.",
+        "source": "Wikisource 1759 ; notices",
+        "memberIds": [
+          "gaspard-chanoine-lyon",
+          "hiacynthe-sallenoves",
+          "marie-hyacinthe-malte"
+        ]
+      }
+    ],
+    "siblingNotes": {
+      "jean-antoine-pingon": "Félix est dit frère aîné d'Étienne (dubreuil). Joseph est daté 1649 dans la fiche et 30 XI 1650 dans la notice. Étienne n'a pas de naissance : il n'est pas intercalé, son rang face à Joseph reste ouvert.",
+      "claude-alexis-pere": "Alexis naît le 17 VII 1702. Joseph n'a pas de naissance (seul le mariage du 18 VI 1725 est daté) : il n'est pas classé comme cadet. Faust3 ne rattache pas Joseph à Claude ; lucile1950 et dubreuil, si.",
+      "claude-francois": "Faure : Antoine François serait le 3e d'environ 14 enfants. La fiche n'en porte que six. Ceux sans naissance ne sont pas rangés par l'âge — un enfant non daté peut se placer entre Augustin (°1761) et Antoine (°1763).",
+      "pierre-joseph": "Pierre : « janvier 1952 », sans jour. Jean : 7 I 1952 à Annecy. L'ordre Pierre puis Jean est celui du dossier, pas un tri par jour (jumeaux possibles). Claude n'a pas de date.",
+      "louis-ii": "Antoine (Malte 1549, †1551) n'a pas de naissance : il n'est pas intercalé par rapport à Emmanuel (°1525)."
+    },
+    "conflicts": [
+      {
+        "personId": "anne-jasseron",
+        "question": "Année de naissance d'Anne (Galeroz) Jasseron",
+        "variants": [
+          {
+            "value": "1671/1673",
+            "where": "family.json, champ birth",
+            "source": "fiche, fourchette conservée"
+          },
+          {
+            "value": "1673–1706",
+            "where": "recherche.html",
+            "source": "lucile1950 cité comme 1673–1706"
+          },
+          {
+            "value": "1673–1706",
+            "where": "notice d'Anne",
+            "source": "« Anne Galeroz Jasseron » 1673–1706 sur lucile1950"
+          }
+        ]
+      },
+      {
+        "personId": "joseph-1649",
+        "question": "Naissance de Joseph, frère d'Étienne",
+        "variants": [
+          {
+            "value": "1649",
+            "where": "family.json, champ birth",
+            "source": "fiche abrégée"
+          },
+          {
+            "value": "30 XI 1650",
+            "where": "notice",
+            "source": "db8912, cité dans la notice"
+          }
+        ]
+      },
+      {
+        "personId": "aime-vincent",
+        "question": "Naissance d'Aimé-Vincent-Gaspard",
+        "variants": [
+          {
+            "value": "1748",
+            "where": "family.json ; Devos RS 1994 ; dossier",
+            "source": "titre Devos 1994, privilégié dans la fiche — acte encore à colliger"
+          },
+          {
+            "value": "1753",
+            "where": "notice ; recherche.html",
+            "source": "dubreuil"
+          }
+        ]
+      },
+      {
+        "personId": "agathe-pingon",
+        "question": "Père d'Agathe (pas une date, mais les deux lectures coexistent)",
+        "variants": [
+          {
+            "value": "Claude, fils d'Alexis × Barbe Besson",
+            "where": "parents[] d'Agathe ; faust3 ; requête 1906",
+            "source": "chaîne retenue pour le dessin, parce que c'est le lien parents[]"
+          },
+          {
+            "value": "Pierre Claude (?), lecture du BMS 1789",
+            "where": "fiche claude-agathe-pere, qui la donne encore comme enfant",
+            "source": "tag « supersédé faust3 / lecture incertaine » — non dessiné comme père"
+          }
+        ]
+      },
+      {
+        "personId": "suzanne-cattin",
+        "question": "Listes d'enfants incomplètes côté épouse",
+        "variants": [
+          {
+            "value": "children[] de Suzanne omet Antoine François, Jean Baptiste, Mamert, Marie Marguerite",
+            "where": "family.json",
+            "source": "ces enfants ont pourtant Suzanne dans parents[]"
+          },
+          {
+            "value": "children[] d'Agathe omet Mamert et Jean Claude ; children[] de Louise Bied omet Claude",
+            "where": "family.json",
+            "source": "le dessin suit parents[], pas children[] de l'épouse"
+          }
+        ]
+      },
+      {
+        "personId": "joseph-mollie",
+        "question": "Le dossier écrit « Joseph (1725) »",
+        "variants": [
+          {
+            "value": "1725 = mariage 18 VI 1725 à Vieu-d’Izenave",
+            "where": "notice, recherche, lucile1950",
+            "source": "pas une naissance"
+          },
+          {
+            "value": "naissance absente",
+            "where": "champ birth vide",
+            "source": "ne pas lire 1725 comme une année de naissance"
+          }
+        ]
+      }
+    ],
+    "uncertain": [
+      "Jean Pigoz : aucune date (plafond agnatique).",
+      "Étienne : †1705 et mariage 1666, naissance absente. Rang face à Joseph (1649 / 1650) non fixé. Félix est l'aîné.",
+      "Joseph marchand : naissance absente. Ordre face à Alexis (°17 VII 1702) non fixé.",
+      "Marie Savey : naissance « vers 1677 ».",
+      "Mariage Claude × Marie Savey : seulement « après 1706 ».",
+      "Mariage Joseph × Mollie, 18 VI 1725 : cité, non vu (lacune AD Vieu 1715–1727).",
+      "Claude François × Cattin : Faure parle d'environ 14 enfants ; six sont fichés. Antoine serait le 3e — l'ordre complet est donc ouvert.",
+      "Jean Marie : « an III (1er prairial) », affiché tel quel. Équivalence 20 V 1795 = conversion, pas un acte.",
+      "Chanoine de Lagnieu : mort « vers 1781 ? ». Le dossier dit que la lecture de la minute reste à vérifier. Ne pas confondre avec Augustin †1844.",
+      "Pierre, fils de Pierre-Joseph : « janvier 1952 » sans jour. Jean : 7 I 1952. Ordre non prouvé.",
+      "Claude, fils de Pierre-Joseph : naissance absente.",
+      "Aimé-Vincent-Gaspard : 1748 (Devos) contre 1753 (dubreuil). Mariage Montessus « 1773/76 ». Lieu de naissance « dit » Feuillasse (Gex).",
+      "Gaspard chanoine : † « après 1790 ». Marie-Hyacinthe : † « après 1786? », naissance absente.",
+      "Pierre damoiseau : † « avant ~1424 ». François : † « après 1424 ».",
+      "Jean-Antoine : † « avant 1666 ». Mariage 1644 sans jour.",
+      "Plusieurs unions sans date : Alexis × Louise Bied, Claude × Barbe Besson, Jean Marie × Rosalie, Jean-Louis × Henriette, Hyacinthe × Malyvert, Louis II × Chabeu (secondes noces), Aymé × Montmayeur, Anthelma Michaud.",
+      "Requête 1906 (dossier) : un frère Pierre, mort en 1854, « aurait » été inscrit de Pingon. Pas de fiche — non ajouté.",
+      "Jeanne Pingon °~1725 × 1749 Lance à Falletans : date approximative d'une note de source, hors fiches — non ajoutée.",
+      "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre, pas une date.",
+      "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe."
+    ]
+  }
 }
