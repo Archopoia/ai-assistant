@@ -1,6 +1,8 @@
 # Foras t. IV — cote « de Pingon » (dig7)
 
-Mise à jour : 2 déc. 2026 ~09h (Europe/Zurich).
+Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
+
+**Statut site : side note / adversaire.** Le récit suit l’arrêt de Turin 1779 (souche aixoise Equessery 1332 / Germi 1337), pas le nobiliaire de Foras. On garde la cote pour collation éventuelle ; on ne s’en sert pas comme voix du site.
 
 ## Cible bibliographique
 
@@ -21,7 +23,7 @@ Source de la pagination : notices de libraires (Le Beau Livre, fascicules IV/26�
 - Conflit, non tranché. Rhône Médiéval, d’après Michèle Brocard, *Châteaux et maisons fortes savoyards*, fait mourir Amédée-Gaspard en **1823** et léguer Sallenôves et Marlioz à Eugène de La Prunarède, beau-frère. Ce n’est pas Foras. 1819 et 1823 restent côte à côte.
 - Cusy, Prangin et Sallenôves sont des titres de la même ligne mâle. Foras, une fois lu, datera l’extinction de cette ligne, pas trois extinctions séparées.
 
-## Suite
+## Suite (basse priorité)
 
-1. Colliger l’article **de Pingon** de Foras, tome IV, à partir de la page 393. Cusy, Prangin, Malte, Aranc ?
-2. Croiser Mareschal, « Quelques vieux papiers », Archives départementales 73, déjà listé.
+1. Colliger l’article **de Pingon** de Foras, tome IV, p. 393+, uniquement pour noter ce qu’il affirme (extinction, Poncin) face à l’arrêt.
+2. Priorité salle réelle : Equessery 1332 / Germi 1337 — voir `ad13-equessery-1332-germi-1337-map.md`.

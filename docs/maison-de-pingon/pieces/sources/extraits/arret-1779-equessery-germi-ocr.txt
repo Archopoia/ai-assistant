@@ -1,0 +1,49 @@
+# Arrêt Turin 19 I 1779 — Equessery 1332 + Germi 1337 (OCR)
+
+Source : Internet Archive [`VEAE082423`](https://archive.org/details/VEAE082423), édition Turin François-Antoine Maireisse.  
+Pages ~17–18 du fascicule (OCR image → tesseract, 3 déc. 2026). OCR bruité ; formes modernisées entre crochets.
+
+---
+
+[…] Item; un Arbre de descendance d’icelle Maison, & agnation
+de Pingon avec les vérifications y énoncées par titres, &
+documens à la marge dudit Arbre, & par an, & jour
+ci-après respectivement désignés.
+
+Premierement. Une Lettre Patente […] Louis […] de Savoie […]
+création de la Chevalerie de Noble Jean de Pingon […]
+1295 […]
+
+Item; un Contrat de reconnoissance de fief fait par un Jacques […]
+en faveur de Noble Bermond de Pingon d’Aix en
+Provence, reçu & signé par Maître Guillaume Equeffery
+Notaire, en date du vingt-troisième Juillet 1332.
+
+Autre Contrat de vente faite par un Noble Jacquet d’Aix à
+Demoiselle Alaface veuve dudit feu Noble Bermond de Pin-
+gon Chevalier, mere, & au nom de Louis, & Peyret de
+Pingon enfans dudit Messire Bermond, signé par Maître
+Jacquet Gérmi Notaire, en date du neuvieme de Janvier
+1337.
+
+Item; un Transumpt vidimé […] Lettres Patentes du Roi de Boë-
+me […] Guillaume de Pingon Archidiacre d’Aurenge […]
+Procureur Général […] 7 Mars 1337 […] Nice 8 May 1572 […]
+
+Item; autre Contrat de quittance […] Vicaire de l’Eglise
+de la Marie Magdelaine […] Aix […] Dame Alaface […]
+Louis, & Peyret […] 23 Décembre 1337 […] Bertrand Noble Notaire.
+
+[…] Item; autre Contrat de reconnoissance […] en faveur de Noble
+Pierre de Pingon fils & héritier en partie de feu Noble
+Messire Bermond de Pingon Chevalier, & comme tuteur
+de Bermond, & Hugue de Pingon enfans & héritiers de
+feu Noble Louis de Pingon frere dudit feu Pierre […]
+Pierre De-Rosleto Notaire […] 4 Novembre 1352.
+
+Item; […] Hugues de Pingon […] 15 Novembre 1391 […] Pierre Sevequery […]
+Item; […] Hugues de Pingon d’Aix en Provence […] 6 May […] Sevequery […]
+
+---
+
+Carte de chasse des originaux / copies : [`../ad13-equessery-1332-germi-1337-map.md`](../ad13-equessery-1332-germi-1337-map.md).
