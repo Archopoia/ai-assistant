@@ -26,15 +26,16 @@
 
 <section class="hero">
   <div class="wrap-wide">
-    <span class="kicker">Arbre daté, générations de haut en bas</span>
+    <span class="kicker">Canvas généalogique — toutes les lignées</span>
     <h1>Lignée d’Aranc, collatéraux, maison savoyarde</h1>
-    <p class="lede">Chaque fiche porte la naissance, le décès et le mariage quand la monographie les donne. Les fratries suivent la date de naissance. Sans date, elles ne sont pas intercalées. Rien n’est estimé sans être marqué.</p>
+    <p class="lede">Un plan unique : toutes les lignées sur le même canvas, filiations et unions tracées, liaisons possibles en tirets. Glisser pour naviguer, molette pour zoomer. Rien n’est estimé sans être marqué.</p>
     <div class="legend" aria-hidden="true">
       <span><i style="background:#1e3d6e"></i>Nobles Aranc XVe</span>
       <span><i style="background:#2f5a96"></i>Aranc vivante</span>
       <span><i style="background:#5c6d86"></i>Collatéraux</span>
       <span><i style="background:#8f7328"></i>Cusy–Prangin</span>
       <span><i style="background:#7a4558"></i>Dôle</span>
+      <span><i class="dash"></i>Liaison possible</span>
     </div>
   </div>
 </section>
@@ -48,7 +49,13 @@
     <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Focus Savoie</button>
     <button type="button" class="btn btn-ghost" id="btn-all">Tout</button>
     <button type="button" class="btn btn-ghost" id="btn-line">Ligne agnatique</button>
-    <button type="button" class="btn btn-ghost" id="btn-expand">Tout déplier</button>
+    <button type="button" class="btn btn-ghost" id="btn-possible" aria-pressed="true">Liaisons possibles</button>
+    <div class="zoom-group" role="group" aria-label="Zoom">
+      <button type="button" class="btn btn-ghost" id="btn-zoom-out" title="Zoom arrière">−</button>
+      <span id="zoom-label" class="zoom-label">100 %</span>
+      <button type="button" class="btn btn-ghost" id="btn-zoom-in" title="Zoom avant">+</button>
+      <button type="button" class="btn btn-ghost" id="btn-fit">Ajuster</button>
+    </div>
     <span id="tree-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
   </div>
 
@@ -63,10 +70,14 @@
 
   <div id="date-conflicts" class="date-conflicts"></div>
   <p class="note" style="margin-top:1.2rem">
-    Dates et conflits : <a href="https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes">family-history-notes</a>
-    (preuve généalogique, aucune date inventée, désaccords laissés ouverts).
-    Axe et générations repliables : <a href="https://www.skills.sh/zebbern/claude-code-guide/timeline-builder">timeline-builder</a>
-    (chronologie verticale, sans dépendance).
+    Canvas pan/zoom (sans dépendance) : motif
+    <a href="https://www.skills.sh/ferdinandobons/diagram-creator-skill/diagram-creator">diagram-creator</a>
+    / <a href="https://github.com/anvaka/panzoom">anvaka/panzoom</a>
+    — piles proches : <a href="https://github.com/donatso/family-chart">family-chart</a>,
+    <a href="https://cedrine.family/">Cedrine</a>,
+    <a href="https://github.com/BALKANGraph/FamilyTreeJS">FamilyTreeJS</a>.
+    Dates et conflits :
+    <a href="https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes">family-history-notes</a>.
     Lien profond <code>#id</code>.
   </p>
 </main>

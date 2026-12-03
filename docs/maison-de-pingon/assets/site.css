@@ -290,19 +290,164 @@ main { padding: 1.6rem 0 3.5rem; }
 
 .tree-stage {
   position: relative;
-  min-height: 520px;
-  overflow: auto;
+  min-height: min(72vh, 820px);
+  height: min(72vh, 820px);
+  overflow: hidden;
   background:
-    linear-gradient(90deg, rgba(44,79,140,.045) 1px, transparent 1px) 0 0 / 28px 28px,
-    linear-gradient(rgba(44,79,140,.045) 1px, transparent 1px) 0 0 / 28px 28px,
+    radial-gradient(ellipse at 18% 8%, rgba(44,79,140,.08), transparent 42%),
+    radial-gradient(ellipse at 85% 85%, rgba(184,151,58,.07), transparent 40%),
+    linear-gradient(90deg, rgba(44,79,140,.045) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(rgba(44,79,140,.045) 1px, transparent 1px) 0 0 / 32px 32px,
     var(--argent);
 }
 .tree-canvas {
   position: relative;
+  width: 100%;
+  height: 100%;
   min-width: 0;
-  min-height: 640px;
-  padding: 1rem 1rem 2rem;
+  min-height: 0;
+  padding: 0;
 }
+.tree-viewport {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  outline: none;
+}
+.tree-viewport.is-panning { cursor: grabbing; }
+.tree-scene {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.tree-edges {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+.tree-edges .edge {
+  fill: none;
+  stroke: #7d8ea3;
+  stroke-width: 1.6;
+}
+.tree-edges .edge.union {
+  stroke: var(--azure-deep);
+  stroke-width: 1.8;
+}
+.tree-edges .edge.filiation.secondary {
+  stroke: #a7b4c4;
+  stroke-dasharray: 3 5;
+  stroke-width: 1.2;
+  opacity: .7;
+}
+.tree-edges .edge.filiation.undated { stroke-dasharray: 5 4; }
+.tree-edges .edge.filiation.uncertain { stroke: #a86a4a; }
+.tree-edges .edge.claimed {
+  stroke: var(--or-deep, #8f7328);
+  stroke-width: 1.5;
+  stroke-dasharray: 2 6;
+  opacity: .85;
+}
+.tree-edges .edge.possible {
+  stroke: #9a5b3c;
+  stroke-width: 1.7;
+  stroke-dasharray: 7 6;
+  opacity: .9;
+}
+.tree-edges .edge.possible.kind-documented-branch {
+  stroke: #7a4558;
+  stroke-dasharray: 10 5;
+}
+.tree-edges .edge.possible.kind-institutional {
+  stroke: #5c6d86;
+}
+.tree-edges .edge-label {
+  fill: #5c4a3a;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: rgba(255,255,255,.92);
+  stroke-width: 4px;
+}
+.branch-label,
+.group-label {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  font-family: var(--font-ui);
+}
+.branch-label {
+  display: flex;
+  flex-direction: column;
+  gap: .1rem;
+  color: var(--branch, var(--azure-deep));
+}
+.branch-label strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+.branch-label span {
+  font-size: .72rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.group-label {
+  max-width: 28rem;
+  font-size: .72rem;
+  color: var(--muted);
+}
+.canvas-hint {
+  position: absolute;
+  left: .7rem;
+  bottom: .7rem;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  pointer-events: none;
+}
+.canvas-hint span {
+  background: rgba(255,255,255,.9);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: .18rem .55rem;
+  font-family: var(--font-ui);
+  font-size: .68rem;
+  color: var(--muted);
+}
+.zoom-group {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  margin-left: .2rem;
+}
+.zoom-label {
+  min-width: 3.2rem;
+  text-align: center;
+  font-size: .78rem;
+  color: var(--muted);
+}
+.legend i.dash {
+  background: transparent !important;
+  border-top: 2px dashed #9a5b3c;
+  height: 0 !important;
+  width: 1.1rem;
+  border-radius: 0;
+}
+.tree-toolbar .btn[aria-pressed="true"] {
+  background: var(--azure);
+  border-color: var(--azure);
+  color: #fff;
+}
+.person-card.is-undated { border-style: dashed; }
+.person-card.is-order-uncertain { outline: 1px dashed var(--clay, #a86a4a); }
 .gen-row {
   display: flex;
   justify-content: center;
@@ -318,18 +463,20 @@ main { padding: 1.6rem 0 3.5rem; }
   color: var(--muted);
 }
 .person-card {
-  width: 214px;
+  width: 188px;
   border: 1px solid var(--rule);
   border-radius: 12px;
   background: #fff;
-  padding: .65rem .7rem .75rem;
+  padding: .45rem .55rem .55rem;
   cursor: pointer;
   text-align: left;
-  position: relative;
-  transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+  position: absolute;
+  z-index: 1;
+  transition: border-color .15s ease, box-shadow .15s ease;
   font-family: var(--font-ui);
+  box-shadow: 0 1px 0 rgba(28,53,104,.04);
 }
-.person-card:hover { border-color: var(--azure); transform: translateY(-1px); }
+.person-card:hover { border-color: var(--azure); box-shadow: 0 6px 18px rgba(28,53,104,.1); }
 .person-card[aria-selected="true"] {
   border-color: var(--azure);
   box-shadow: 0 0 0 2px rgba(44,79,140,.22);
@@ -678,7 +825,7 @@ figure.proof.pdf-card figcaption strong {
   letter-spacing: .03em;
   color: var(--branch, var(--azure-deep));
 }
-.person-card { flex: 0 0 auto; }
+.person-card.legacy-flex { flex: 0 0 auto; }
 .person-card.is-focus { box-shadow: inset 3px 0 0 var(--azure); }
 .person-card.is-spouse { background: #fafbfd; }
 .person-card.is-dim { opacity: .35; }
@@ -894,7 +1041,7 @@ main > h3,
 .roster-detail .feat-headline { font-size: .95rem; margin-bottom: .35rem; }
 
 @media (max-width: 800px) {
-  .person-card { width: 100%; }
+  .person-card { width: 188px; }
   .pedigree, .pedigree ul { flex-direction: column; align-items: stretch; }
   .pedigree ul { padding-top: .2rem; }
   .pedigree li {

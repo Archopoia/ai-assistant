@@ -2945,6 +2945,77 @@
         ]
       }
     ],
+    "possibleConnections": [
+      {
+        "id": "pont-agnatique-1424-1644",
+        "kind": "agnatic-hypothesis",
+        "from": "francois-1424",
+        "to": "jean-pigoz",
+        "label": "Pont agnatique non prouvé",
+        "note": "Lieu commun (Aranc / chapelle Saint-Michel), pas d’acte père–fils entre 1424 et 1644. Dig 2026-12-03 : pont ouvert.",
+        "certainty": "unproven",
+        "source": "meta.bridgeStatus ; chaine-agnatique-etat ; dig-agnatique-online"
+      },
+      {
+        "id": "pont-chapelle-institutionnel",
+        "kind": "institutional",
+        "from": "francois-1424",
+        "to": "jean-antoine-pingon",
+        "label": "Pont chapelle (institutionnel)",
+        "note": "Jean-Antoine dit recteur de la chapelle en 1661 ; visite 1655 : chapelle possession Pingon d’Aranc. Fort côté institution, faible côté filiation.",
+        "certainty": "hypothesis",
+        "source": "notice Jean-Antoine ; Ain Bugey Histoire"
+      },
+      {
+        "id": "francois-vers-dole",
+        "kind": "documented-cadet",
+        "from": "francois-1424",
+        "to": "jean-baptiste-etrepigney",
+        "label": "Cadette Dôle (arrêt 1779)",
+        "note": "L’arrêt de Turin envoie la postérité de François vers Dôle / Étrepigney — rival documenté de la ligne vivante, pas un pont Pigoz.",
+        "certainty": "documented-branch",
+        "source": "arrêt 1779 ; inventaire 1E2328"
+      },
+      {
+        "id": "groupe-charles-joseph",
+        "kind": "parallel-unlinked",
+        "from": "charles-pingon-aranc",
+        "to": "joseph-mollie",
+        "label": "Parallèle non raccordé",
+        "note": "Charles / Anthelme / Pie (Aranc 1730–1754) contemporains de Joseph × Mollie, sans raccord à Étienne †1705.",
+        "certainty": "unlinked",
+        "source": "aimemarchal ; aranc-bms-ark-note"
+      },
+      {
+        "id": "pigoz-paralleles",
+        "kind": "parallel-unlinked",
+        "from": "pierre-pigoz-david",
+        "to": "jean-pigoz",
+        "label": "Souche Pigoz parallèle",
+        "note": "Pierre Pigoz (dubreuil) non raccordé au plafond Jean Pigoz de la ligne vivante.",
+        "certainty": "unlinked",
+        "source": "dubreuil ; uncertain"
+      },
+      {
+        "id": "freres-1759-lien",
+        "kind": "claimed-siblings",
+        "members": ["gaspard-chanoine-lyon", "hiacynthe-sallenoves", "marie-hyacinthe-malte"],
+        "label": "Dits frères (1759)",
+        "note": "Wikisource 1759 : Hyacinthe, Gaspard et Marie-Hyacinthe frères — parents absents des fiches.",
+        "certainty": "claimed",
+        "source": "dateAudit.claimedGroups"
+      },
+      {
+        "id": "antoine-gaspard-savoy",
+        "kind": "hypothesis",
+        "from": "antoine-pere-gaspard",
+        "to": "hiacynthe-sallenoves",
+        "label": "Lien savoyard à colliger",
+        "note": "Antoine père de Gaspard (1E2329) : lien exact avec Hyacinthe / Marie-Hyacinthe non colligé.",
+        "certainty": "unproven",
+        "source": "uncertain ; inventaire 1E2329"
+      }
+    ],
     "uncertain": [
       "Jean Pigoz : aucune date (plafond agnatique).",
       "Étienne : †1705 et mariage 1666, naissance absente. Rang face à Joseph (1649 / 1650) non fixé. Félix est l'aîné.",
