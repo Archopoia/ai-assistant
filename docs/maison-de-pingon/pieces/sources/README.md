@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~15h30 (Europe/Paris) — Pigoz = graphie/alias Pingon ; relance pont.
+Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — voix site = Pingon + actes ; Geneanet = guidance ; pigoz = note marginale.
 
 ## Colligés (notes dans ce dossier)
 

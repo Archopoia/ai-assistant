@@ -13,7 +13,7 @@ Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html?view=pieces` tabs) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)
 6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive (Journal + Pièces si visuel) + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`. Nav label is **Archive** only (Preuves / Recherche merged).
 7. **No outgoing email** unless the human explicitly asks.
-8. **Geneanet = pistes**, never sole proof — but keep and display every useful tree capture.
+8. **Primary sources first.** Site voice cites AD / BMS / notaires / arrêts / inventaires. **Geneanet (and similar trees) = guidance only**, never essential, never sole proof, never the spine of a récit paragraph. Keep captures in `pieces/geneanet/` as optional apparatus, clearly labeled *piste*. **Do not use « Pigoz » as a lineage name** in site voice — at most a one-line side note that BMS/Geneanet sometimes show graphie/alias `pigoz`/`pingoz` for **Pingon**.
 9. **Git:** feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push, PR → merge `main` so GitHub Pages updates.
 10. **Do not restyle** the heraldic azure / or / argent `assets/site.css` unless asked. Do not rename pages, break links, or remove an `id`.
 
