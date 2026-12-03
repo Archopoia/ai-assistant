@@ -10,6 +10,7 @@ Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les
 | `monographie.html` | Récit. Sous-onglets : lignée savoyarde, lignée d’Aranc |
 | `branches.html` | Ancienne carte des branches. Renvoie au récit |
 | `arbre.html` | Arbre (fiches, recherche) |
+| `personnes.html` | Annuaire : charges, faits, notices — lié à `arbre.html#id` |
 | `recherche.html` | Journal vivant des sources |
 | `preuves.html` | Galerie : images 1789/1906, PDF, aperçus Guichenon |
 | `data/family.json` | Données |
@@ -22,4 +23,4 @@ Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les
 
 ## Verdict recherche (2026-12-03)
 
-La maison titrée est **originaire d’Aranc**, d’après les Archives du Rhône. Des nobles d’Aranc sont là dès **1424**. La lignée vivante est documentée depuis **1725** (Geneanet ; actes à colliger). **Il n’y a pas de pont agnatique** prouvé entre les deux. Dig online du 3 décembre : même verdict — levier restant = salle (Rivat 1644, carton 1E2328, Foras IV, chapitre Pierre).
+La maison titrée est **originaire d’Aranc** (AD Rhône). Nobles d’Aranc dès **1424**. Lignée vivante documentée depuis **1725** (actes à colliger). Le maillon père→fils 1424–1644 est la **prochaine pièce** en salle (Rivat, 1E2328, Foras IV).

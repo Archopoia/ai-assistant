@@ -17,6 +17,7 @@
     <a class="brand" href="monographie.html">Maison de Pingon<small>Récit familial</small></a>
     <nav class="nav" aria-label="Principal">
       <a href="arbre.html">Arbre</a>
+      <a href="personnes.html">Personnes</a>
       <a href="monographie.html" aria-current="page">Récit</a>
       <a href="preuves.html">Preuves</a>
       <a href="recherche.html">Recherche</a>
@@ -387,7 +388,7 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">Textes bruts : <a href="Dossier-ANF-Pingon.md">dossier ANF</a>, <a href="Monographie-Maison-de-Pingon.md">monographie savoyarde</a>, <a href="pieces/sources/README.md">catalogue des sources</a>. Arbre : <a href="arbre.html">fiches</a>.</div>
+  <div class="wrap">Textes bruts : <a href="Dossier-ANF-Pingon.md">dossier ANF</a>, <a href="Monographie-Maison-de-Pingon.md">monographie savoyarde</a>, <a href="pieces/sources/README.md">catalogue des sources</a>. Arbre : <a href="arbre.html">fiches</a> · <a href="personnes.html">Personnes</a>.</div>
 </footer>
 
 <script src="assets/dates.js"></script>
@@ -445,7 +446,7 @@
         var union = unions.find(function (u) { return u.partners && u.partners.indexOf(id) !== -1 && u.date; });
         var wed = union ? " × " + union.date + (union.place ? " · " + union.place : "") : "";
         var src = (p.sources || []).join(" · ");
-        return "<li><a href=\"arbre.html#" + id + "\">" + name + "</a> — ° " + birth + wed + " · † " + death
+        return "<li><a href=\"personnes.html#" + id + "\">" + name + "</a> · <a href=\"arbre.html#" + id + "\">arbre</a> — ° " + birth + wed + " · † " + death
           + (src ? "<br><small>" + src + "</small>" : "") + "</li>";
       }).join("");
     })
