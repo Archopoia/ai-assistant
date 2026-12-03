@@ -50,7 +50,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 | Path | Role |
 |------|------|
 | `monographie.html` | Récit (tabs Savoie / Aranc). Anchors: `#antiquite`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#anf`, … Do not break the tab maps (`#aranc` opens the Aranc panel). |
-| `chapitres.html` | Récits complémentaires, liés du récit et de la nav : `#aix` (Nostredame, Memorie 1792, 1566, Pigono, Pignone, BnF), `#toponymie` (Pingon La Motte, Pigonnet/Roi René, Mollard Pingon, Arpingon, Begnins/*Binningos*, Pionneins, parallèles), `#lieux` (châtellenies, offices, Malte/Feuillets, Gaspard, Givors, Jura), `#village` (praticiens, BMS, REGAIN, XXe), `#armes-lieux`, `#methode`. |
+| `chapitres.html` | Récits complémentaires, liés du récit et de la nav : `#aix` (Nostredame, Memorie 1792, 1566, Pigono, Pignone, BnF), `#toponymie` (Pingon La Motte, Pigonnet/Roi René, Mollard Pingon, `#pinget`, `#archives-lieu` AD13/AD73/Gros, Arpingon, Begnins/*Binningos*, Pionneins, parallèles), `#lieux` (châtellenies, offices, Malte/Feuillets, Gaspard, Givors, Jura), `#village` (praticiens, BMS, REGAIN, XXe), `#armes-lieux`, `#methode`. |
 | `arbre.html` | Canvas pan/zoom, all lines |
 | `personnes.html` | Annuaire ↔ `arbre.html#id`. Right-hand fiche (`#people-detail`) sticks under the header while the roster scrolls — do not put `overflow: hidden` back on `.people-app` (pins the fiche to the list). |
 | `recherche.html` | **Archive** unifiée — Journal + Pièces (`?view=pieces`; tabs `geneanet`, `methode`, `armoiries`, …) |
