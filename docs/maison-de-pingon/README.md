@@ -14,7 +14,7 @@ Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les
 | `monographie.html` | Récit. Sous-onglets : lignée savoyarde, lignée d’Aranc |
 | `branches.html` | Ancienne carte des branches. Renvoie au récit |
 | `arbre.html` | Arbre (fiches, recherche) |
-| `recherche.html` | **Archive vivante** de toutes les sources + journal |
+| `recherche.html` (nav **Archive**) | Archive searchable : filtres, sommaire, `/` focus search |
 | `preuves.html` | Galerie : images 1789/1906, PDF, aperçus Guichenon |
 | `data/family.json` | Données |
 | `REGLE-ARCHIVES.md` | Règle permanente de conservation |

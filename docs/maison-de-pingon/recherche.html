@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Journal de recherche — Pingon &amp; noblesse</title>
+<title>Archive de recherche — Pingon &amp; noblesse</title>
 <meta name="robots" content="noindex,nofollow" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
+  <a class="skip-link" href="#archive-main">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap inner">
     <a class="brand" href="monographie.html">Maison de Pingon<small>Monographie familiale</small></a>
@@ -18,28 +19,89 @@
       <a href="arbre.html">Arbre</a>
       <a href="monographie.html">Récit</a>
       <a href="preuves.html">Preuves</a>
-      <a href="recherche.html" aria-current="page">Recherche</a>
+      <a href="recherche.html" aria-current="page">Archive</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
-    <span class="kicker">Archive vivante · mis à jour 3 déc. 2026 ~13h50 (Europe/Paris)</span>
+    <span class="kicker">Archive vivante · searchable · 3 déc. 2026 ~13h55 (Europe/Paris)</span>
     <h1>Ce que les sources disent — et ce qu’elles ne disent pas</h1>
     <p class="lede"><strong>Cette page est l’archive de TOUT</strong> ce qui est trouvé (citations, PDF, crops, URL, OCR, négatifs utiles). Règle : <a href="REGLE-ARCHIVES.md">REGLE-ARCHIVES.md</a>. Objectif courant : tester le lien Aranc ↔ maison titrée, et le plaidoyer Pignone ↔ Pingon, en séparant faits, hypothèses et absences.</p>
   </div>
 </section>
 
 <main class="wrap prose">
-  <h2 id="regle-archives">Règle d’archives (permanente)</h2>
+  <div class="archive-toolbar" id="archive-toolbar">
+    <form class="archive-search" role="search" aria-label="Chercher dans l’archive" onsubmit="return false;">
+      <label class="visually-hidden" for="archive-q">Chercher</label>
+      <input type="search" id="archive-q" name="q" placeholder="Chercher un nom, une cote, une date…" autocomplete="off" enterkeyhint="search" />
+      <button type="button" class="btn-ghost archive-clear" id="archive-clear" hidden>Effacer</button>
+    </form>
+    <div class="chip-group archive-filters" role="group" aria-label="Filtrer par catégorie">
+    <button type="button" class="chip" data-filter="all" aria-pressed="true">Tout <span class="chip-count">27</span></button>
+    <button type="button" class="chip" data-filter="methode" aria-pressed="false">Méthode <span class="chip-count">2</span></button>
+    <button type="button" class="chip" data-filter="famille" aria-pressed="false">Famille / lit. <span class="chip-count">1</span></button>
+    <button type="button" class="chip" data-filter="vivante" aria-pressed="false">Lignée vivante <span class="chip-count">8</span></button>
+    <button type="button" class="chip" data-filter="agnatique" aria-pressed="false">Pont agnatique <span class="chip-count">3</span></button>
+    <button type="button" class="chip" data-filter="titres" aria-pressed="false">Maison titrée <span class="chip-count">10</span></button>
+    <button type="button" class="chip" data-filter="pignone" aria-pressed="false">Pignone ↔ Pingon <span class="chip-count">1</span></button>
+    <button type="button" class="chip" data-filter="pistes" aria-pressed="false">Pistes <span class="chip-count">1</span></button>
+    <button type="button" class="chip" data-filter="log" aria-pressed="false">Journal <span class="chip-count">1</span></button>
+    </div>
+    <p class="archive-status" id="archive-status" role="status" aria-live="polite"></p>
+    <details class="archive-toc">
+      <summary>Sommaire (27 sections)</summary>
+      <nav aria-label="Sommaire de l’archive">
+        <ol class="archive-toc-list">
+    <li data-cat="methode"><a href="#regle-archives">Règle d’archives (permanente)</a></li>
+    <li data-cat="famille"><a href="#pierre-1952">Pierre de Pingon °1952 — littérature familiale</a></li>
+    <li data-cat="titres"><a href="#arret-1779">Arrêt 1779 — colligé (IA) — Aranc titré → Dôle</a></li>
+    <li data-cat="titres"><a href="#dole-etrepigney">Cadette Dôle — ancre 1698 Étrepigney</a></li>
+    <li data-cat="agnatique"><a href="#cycle-agnatique">Cycle actuel — prouver la chaîne agnatique</a></li>
+    <li data-cat="methode"><a href="#methode">Méthode — hors Geneanet</a></li>
+    <li data-cat="vivante"><a href="#parents-joseph">Parents de Joseph (lucile1950) — breakthrough provisoire</a></li>
+    <li data-cat="vivante"><a href="#revolution-aranc">Révolution Aranc — C.F. Depingon écuyer &amp; J.B. juge de paix</a></li>
+    <li data-cat="vivante"><a href="#abbe-pingon">Abbé Pingon — legs scolaire à Aranc (1767)</a></li>
+    <li data-cat="titres"><a href="#saint-romain">Parallèle Saint-Romain-en-Gier (Gaspard 1778)</a></li>
+    <li data-cat="titres"><a href="#aranc-xve">Découverte clé — Aranc au XVe siècle (AD Rhône 1E2328)</a></li>
+    <li data-cat="agnatique"><a href="#chapelle-st-michel">Chapelle Saint-Michel — levier agnatique</a></li>
+    <li data-cat="vivante"><a href="#aranc-xviie">Aranc au XVIIe — praticiens (dubreuil)</a></li>
+    <li data-cat="vivante"><a href="#antoine-1680">Antoine °1680 — prêtre d’Aranc (Faure / dubreuil)</a></li>
+    <li data-cat="titres"><a href="#malte">Malte — deux dates, une maison titrée</a></li>
+    <li data-cat="vivante"><a href="#alias-pigoz">Alias PINGON MATHIEU PIGOZ (dubreuil)</a></li>
+    <li data-cat="titres"><a href="#armes">Armes (maison titrée)</a></li>
+    <li data-cat="titres"><a href="#extinction-avg">Extinction AVG †1819 Genève</a></li>
+    <li data-cat="vivante"><a href="#lignee-vivante">Lignée vivante (XVIIIe–XXIe)</a></li>
+    <li data-cat="agnatique"><a href="#trois-lectures">Trois lectures du lien Aranc ↔ Prangin</a></li>
+    <li data-cat="pistes"><a href="#pistes">Pistes ouvertes — ordre agnatique</a></li>
+    <li data-cat="titres"><a href="#noticia">Noticia (citation exacte + lecture)</a></li>
+    <li data-cat="titres"><a href="#extinction-cusy">Extinction Cusy (Foras)</a></li>
+    <li data-cat="vivante"><a href="#profondeur-aranc">Profondeur Aranc (Geneanet faust3 + dubreuil + Faure)</a></li>
+    <li data-cat="titres"><a href="#gaspard-1e2329">Gaspard — Antoine père, certificat Belley, Blaye (1E2329 / 2331 / 2377)</a></li>
+    <li data-cat="pignone"><a href="#pignone-pingon">Archive — Pignone del Carretto ↔ de Ping(on)</a></li>
+    <li data-cat="log"><a href="#log">Log</a></li>
+        </ol>
+      </nav>
+    </details>
+  </div>
+
+  <div id="archive-main">
+<section class="archive-block" data-cat="methode" data-title="Règle d’archives (permanente)" aria-labelledby="regle-archives">
+<h2 id="regle-archives">Règle d’archives (permanente)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Méthode &amp; règles</span><a class="archive-anchor" href="#regle-archives">#regle-archives</a></div>
+
   <ul>
     <li>Tout dig verse ici <strong>et</strong> sous <code>pieces/</code> (PDF, crop, extrait OCR, note).</li>
     <li>Toujours : titre / auteur / année / page ou cote / URL. Manuscrit ou OCR dur → <strong>image + transcription</strong>.</li>
     <li>Agents : <a href="AGENTS.md">AGENTS.md</a> · catalogue <a href="pieces/sources/README.md">pieces/sources/README.md</a> · extraits <a href="pieces/sources/extraits/">extraits/</a>.</li>
   </ul>
+</section>
+<section class="archive-block" data-cat="famille" data-title="Pierre de Pingon °1952 — littérature familiale" aria-labelledby="pierre-1952">
+<h2 id="pierre-1952">Pierre de Pingon °1952 — littérature familiale</h2>
+<div class="archive-meta"><span class="archive-cat-label">Famille / lit.</span><a class="archive-anchor" href="#pierre-1952">#pierre-1952</a></div>
 
-  <h2>Pierre de Pingon °1952 — littérature familiale</h2>
   <p>Pierre est l’oncle de Hugues. Un Gmail du 31 août 2022, adressé à Corey, le confirme. Hugues se retire. Pierre serait « bien plus qualifié ». Il intervient comme <em>Independent Researcher</em>.</p>
   <ul>
     <li><strong>16 IX 2022</strong>. À Trinity College Dublin, communication « Emmanuel Philibert de Pingon : généalogie familiale et carrière professionnelle », en Zoom. Le programme est la <a href="https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf">TCD newsletter</a>.</li>
@@ -47,8 +109,11 @@
     <li><strong>Gmail Sent</strong>. La pièce <code>Pingon - Colloque.pdf</code>, envoyée par Hugues à Corey le 31 août 2022, contient le résumé et la bio préparés pour le colloque. Elle est <strong>à uploader</strong>. Le téléchargement Gmail (DownloadFile) est indisponible ici.</li>
   </ul>
   <p class="note">Le catalogue est dans <a href="pieces/sources/README.md">pieces/sources/</a>. La tradition familiale, dans un mail de Hugues du 27 janvier 2022, claim une descendance directe d’Emmanuel-Philibert. C’est une <em>assertion</em>, pas une preuve. Il faut croiser le chapitre de Pierre avec la cote 1E2328, l’arrêt de 1779 et les registres paroissiaux. On ne l’accepte pas comme preuve pour l’ANF.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Arrêt 1779 — colligé (IA) — Aranc titré → Dôle" aria-labelledby="arret-1779">
+<h2 id="arret-1779">Arrêt 1779 — colligé (IA) — Aranc titré → Dôle</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#arret-1779">#arret-1779</a></div>
 
-  <h2>Arrêt 1779 — colligé (IA) — Aranc titré → Dôle</h2>
   <p>Le PDF est sur <a href="https://archive.org/details/VEAE082423">Internet Archive, VEAE082423</a>. Les notes sont dans <a href="pieces/sources/arret-1779-extraits.md">arret-1779-extraits.md</a>, dans la <a href="pieces/sources/perrillat-2018-note.md">note Perrillat</a>, et dans la <a href="pieces/sources/tcd-newsletter-2022-note.md">note TCD</a>.</p>
   <ul>
     <li><strong>3 I 1437</strong>. Contrat de mariage d’Antoine, fils de François de Pingon <strong>d’Aranc</strong>, avec Jeanne de Lyobard.</li>
@@ -58,8 +123,11 @@
     <li><strong>10 IV 1779</strong>. Augustin Charles et ses sœurs, natifs de Dôle, demandent l’impression. L’agnation est dite prouvée.</li>
   </ul>
   <p class="note">Le récit officiel place la postérité de François à <strong>Dôle</strong>, pas chez les Pigoz. Michel, chapelain en 1457, et Saint-Michel en 1655, 1661 et 1709, relèvent du même dossier « chapelle d’Aranc », à des siècles différents. Reste à creuser Dôle aux Archives du Jura, et les nominations de la chapellenie.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Cadette Dôle — ancre 1698 Étrepigney" aria-labelledby="dole-etrepigney">
+<h2 id="dole-etrepigney">Cadette Dôle — ancre 1698 Étrepigney</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#dole-etrepigney">#dole-etrepigney</a></div>
 
-  <h2>Cadette Dôle — ancre 1698 Étrepigney</h2>
   <ul>
     <li>L’inventaire de la cote <strong>1E2328</strong> donne l’extrait baptistaire de <strong>Claude-Antoine</strong>, fils de <strong>Jean-Baptiste de Pingon</strong> et de <strong>Françoise Leschenard</strong>, dressé par le curé d’<strong>Étrepigney</strong> (Jura, arrondissement de Dole), en <strong>1698</strong>.</li>
     <li>La commune est à environ 20 km de Dole. C’est l’ancre géographique de la cadette de 1779, Augustin Charles et ses sœurs. En salle, il faut les registres paroissiaux des Archives du Jura, à Montmorot, pour Étrepigney à la fin du XVIIe siècle.</li>
@@ -69,13 +137,19 @@
     <li>Un groupe moderne, INSEE et horticulture, tient à <strong>Baverans, Brevans, Authume et Dole</strong>. Le patronyme persiste. Ce n’est <em>pas</em> une preuve de noblesse. Il ne faut pas le confondre avec les Pigoz d’Aranc.</li>
   </ul>
   <p class="note">Dans family.json, la branche <code>dole</code> porte les nœuds Jean-Baptiste, Leschenard, Claude-Antoine en 1698, Michel chapelain en 1457, et Jeanne Lyobard. Priorité de salle : les registres d’Étrepigney en 1698, et l’état civil de Dole pour Augustin Charles, supplique du 10 avril 1779.</p>
+</section>
+<section class="archive-block" data-cat="agnatique" data-title="Cycle actuel — prouver la chaîne agnatique" aria-labelledby="cycle-agnatique">
+<h2 id="cycle-agnatique">Cycle actuel — prouver la chaîne agnatique</h2>
+<div class="archive-meta"><span class="archive-cat-label">Pont agnatique</span><a class="archive-anchor" href="#cycle-agnatique">#cycle-agnatique</a></div>
 
-  <h2>Cycle actuel — prouver la chaîne agnatique</h2>
   <p><strong>L’objectif est unique.</strong> Produire une filiation de père à fils, documentée, depuis la ligne vivante (les Pigoz, Joseph époux de Mollie) jusqu’à un auteur prouvé de la maison titrée, François en 1424, ou Prangin et Cusy. Ou bien la réfuter clairement.</p>
   <p><strong>Meilleure piste ouverte, le soir du 1er décembre 2026.</strong> Jean-Antoine <em>Pingon Pigoz</em> est noté chez lucile1950 <strong>« recteur de la chapelle en 1661 »</strong> (pas chez dubreuil). Il se marie en 1644 à Boyeux-Saint-Jérôme, contrat devant le notaire Rivat, et teste en 1648. Or la visite pastorale d’août 1655 dit que la chapelle <strong>Saint-Michel</strong> est « possession de la famille PINGON d’Aranc ». Le praticien Claude François, fils du greffier Jean et de Nalliod, est noté <strong>recteur de la même chapelle en 1709</strong>. Même office, même chapelle. On retrouve la « famille Pingon d’Aranc » que le fonds du Rhône dit fondatrice. <em>Ce n’est pas encore un acte de père à fils entre 1424 et 1644.</em> C’est pourtant le levier fort pour colliger le testament de 1648, le contrat Rivat de 1644, les registrations de chapellenie en 1661 et en 1709, et les registres de Boyeux et d’Aranc.</p>
   <p><strong>État agnatique.</strong> Le plafond vivant est Jean Pigoz, parents inconnus. Le plancher titré est François, en 1424. La lacune est d’environ 220 ans. Le greffier Jean, époux de Nalliod, n’est pas Jean Pigoz chez dubreuil. Ce sont deux fiches. Le « homonyme non noble » de Noticia reste le contre-argument officiel, jusqu’à preuve contraire.</p>
+</section>
+<section class="archive-block" data-cat="methode" data-title="Méthode — hors Geneanet" aria-labelledby="methode">
+<h2 id="methode">Méthode — hors Geneanet</h2>
+<div class="archive-meta"><span class="archive-cat-label">Méthode &amp; règles</span><a class="archive-anchor" href="#methode">#methode</a></div>
 
-  <h2>Méthode — hors Geneanet</h2>
   <p>Les arbres en ligne ne sont que des <strong>pistes</strong>. Les guides (GeneFede / FFG, Les racines du temps) et les forums de praticiens placent, pour une lacune avant 1667, les <strong>minutes notariales</strong> en tête, puis testaments, partages, tutelles, provisions de chapelle, terriers et reconnaissances de fief. La cohérence seigneuriale (même tenement, même chapelle) <em>n’est pas</em> une preuve de filiation. Les « ancêtres passerelles » (homonymie locale + BMS pauvres) sont un piège nommé explicitement.</p>
   <ol>
     <li><strong>Notaires AD Ain, 3 E.</strong> Cinq registres seulement du XVe versés ; des centaines au XVIe. Priorité : Rivat Boyeux <code>3 E 1774–1775</code> (1644–1649) ; notaires d’Aranc / Poncin / Corlier pour Pingon–Pigoz. Les nominations de chapelles passent souvent par notaire.</li>
@@ -86,8 +160,11 @@
     <li><strong>Malte 48H / BnF titres</strong> seulement si un Pingon d’Aranc y figure. Y-DNA optionnel : teste une agnation commune, ne date pas.</li>
   </ol>
   <p class="note">Note complète + captures : <a href="pieces/sources/methode-pont-agnatique.md">methode-pont-agnatique.md</a> · <a href="preuves.html#methode">Preuves → Méthode</a>. Ordre : figer 1644 sur actes → remonter notaire par notaire → lire chapelle et carton Dôle → seulement ensuite Lompnès / terriers.</p>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Parents de Joseph (lucile1950) — breakthrough provisoire" aria-labelledby="parents-joseph">
+<h2 id="parents-joseph">Parents de Joseph (lucile1950) — breakthrough provisoire</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#parents-joseph">#parents-joseph</a></div>
 
-  <h2>Parents de Joseph (lucile1950) — breakthrough provisoire</h2>
   <ul>
     <li><strong>Joseph</strong>, marchand, épouse Thérèse Mollie le <strong>18 juin 1725 à Vieu-d’Izenave</strong>, pas à Aranc.</li>
     <li>Ses parents, <em>sur lucile1950 seulement</em> : <strong>Claude Pingon, né en 1668</strong>, laboureur de Rougemont, et <strong>Anne Galeroz Jasseron</strong> (1673–1706). Captures : <a href="pieces/geneanet/lucile1950-joseph-pingon.png">Joseph</a>, <a href="pieces/geneanet/lucile1950-claude-pingon-1668.png">Claude</a>.</li>
@@ -96,27 +173,39 @@
     <li>Faust3 : Joseph × Mollie <strong>sans parents</strong> (<a href="pieces/geneanet/faust3-joseph-oc8-pingon.png">fiche</a>). Dubreuil : pas de fiche « Jean Antoine Pingon ». Collation : <a href="pieces/sources/geneanet-aranc-2026-12-03.md">geneanet-aranc-2026-12-03.md</a>.</li>
   </ul>
   <p class="note"><strong>Attention, lacune.</strong> FranceGenWeb, pour la commune de Vieu-d’Izenave, dit que les registres des Archives de l’Ain, de 1674 à 1900, <strong>manquent de 1715 à 1727</strong>, et d’autres années encore. Le mariage du 18 juin 1725 tombe dans ce trou. La collation prioritaire se fait en <strong>mairie</strong>. Les registres y commencent en 1634, avec un registre complémentaire copié depuis les archives. Le lot d’images <code>LOT114983, 1721–1726</code> reste à vérifier. Il peut être hors de la lacune GenWeb, ou mal daté. Séries <code>2 E 7433-7435</code>, <a href="https://www.archives.ain.fr/ark:/22231/vta69c0384f74a50329">ark</a>. Mollie est un patronyme majeur à Vieu. Louis Marie Mollie est officier municipal en 1790. Le mariage d’Aranc, Claude et Jasseron, en 1691, est aux <a href="https://www.archives.ain.fr/ark:/22231/vtab1cb1898db87f8b5">Archives de l’Ain</a>.</p>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Révolution Aranc — C.F. Depingon écuyer &amp; J.B. juge de paix" aria-labelledby="revolution-aranc">
+<h2 id="revolution-aranc">Révolution Aranc — C.F. Depingon écuyer &amp; J.B. juge de paix</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#revolution-aranc">#revolution-aranc</a></div>
 
-  <h2>Révolution Aranc — C.F. Depingon écuyer &amp; J.B. juge de paix</h2>
   <ul>
     <li><strong>1790</strong>, inventaire du patrimoine d’Aranc par Jacquet, 1990. Litige entre la demoiselle <strong>E. Grand de Nantua</strong> et le sieur <strong>C.F. Depingon, écuyer</strong>, demeurant à Aranc. Les minutes sont au greffe de la curialité du marquisat de Rougemont. L’identité probable est Claude François, né en 1729, fils de Joseph et de Mollie. Les initiales, le lieu et le style <em>Depingon</em> collent, un an après le registre de 1789.</li>
     <li><strong>1793–1799</strong>. <strong>J.B. Pingon</strong> est juge de paix du canton. Le candidat est Jean Baptiste, frère d’Augustin, d’après faust3.</li>
     <li>En prairial an VI, un Pingon est commissaire du Directoire pour le canton d’Aranc. Il est révoqué en germinal an VII, et remplacé par Jacquemet. La maison Givaudan est l’ancienne maison Pingon. Une inscription dit « A. Pingon … 1798 ».</li>
   </ul>
   <p class="note">Source : <a href="pieces/sources/aranc-revolution-jacquet-note.md">aranc-revolution-jacquet-note.md</a>. <em>Écuyer</em> et particule sont un style local documenté. Ce n’est <strong>pas</strong> un pont agnatique vers Cusy. Brocard confirme encore que François-Marie-Hyacinthe est commandeur des <strong>Échelles en 1773</strong>, dans une liste de succession de Malte.</p>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Abbé Pingon — legs scolaire à Aranc (1767)" aria-labelledby="abbe-pingon">
+<h2 id="abbe-pingon">Abbé Pingon — legs scolaire à Aranc (1767)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#abbe-pingon">#abbe-pingon</a></div>
 
-  <h2>Abbé Pingon — legs scolaire à Aranc (1767)</h2>
   <p>AD Côte-d’Or <strong>B 12140</strong>, Parlement de Bourgogne, enregistrement des édits, Tome LXV, fol. 13 : homologation du <strong>testament reçu en 1767</strong> de l’abbé Pingon, qui laisse aux habitants d’<strong>Arrens-en-Bugey</strong> (= Aranc) une maison pour loger et entretenir un maître d’école. Notice : <a href="https://francearchives.gouv.fr/fr/facomponent/f4e278e02494d3cbae6a747d38fb59065fa8f305">FranceArchives</a>. Le prénom de l’abbé n’est pas dans l’inventaire. Ce n’est <strong>pas</strong> une filiation vers 1644. Note : <a href="pieces/sources/abbe-pingon-arrens-1767-note.md">abbe-pingon-arrens-1767-note.md</a>.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Parallèle Saint-Romain-en-Gier (Gaspard 1778)" aria-labelledby="saint-romain">
+<h2 id="saint-romain">Parallèle Saint-Romain-en-Gier (Gaspard 1778)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#saint-romain">#saint-romain</a></div>
 
-  <h2>Parallèle Saint-Romain-en-Gier (Gaspard 1778)</h2>
   <ul>
     <li>Des maçons Pingon passent de Condrieu à Saint-Romain au début du XVIIIe siècle. La particule n’est plus que <em>en marge</em> des registres paroissiaux.</li>
     <li><strong>1778</strong>. Claude Pingon est aidé par le chanoine <strong>Gaspard de Pingon</strong>, mansionnaire de Givors, soit le Prangin né en 1718. La notice municipale dit <em>peut-être parent, sans certitude</em>.</li>
     <li>Bibliographie : Lombard Déaux, 2012, « dernier seigneur de Givors : Gaspard de Pingon de Prangin » (USHR). Note : <a href="pieces/sources/saint-romain-gier-parallel-note.md">saint-romain-gier-parallel-note.md</a>.</li>
   </ul>
   <p class="note">Le schéma est voisin de celui d’Aranc. Un patronyme, un style, un patronage titré, <strong>sans</strong> chaîne de père à fils. C’est un contre-modèle utile pour le « homonyme non noble » de Noticia.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Découverte clé — Aranc au XVe siècle (AD Rhône 1E2328)" aria-labelledby="aranc-xve">
+<h2 id="aranc-xve">Découverte clé — Aranc au XVe siècle (AD Rhône 1E2328)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#aranc-xve">#aranc-xve</a></div>
 
-  <h2>Découverte clé — Aranc au XVe siècle (AD Rhône 1E2328)</h2>
   <p>Voici des extraits de l’inventaire en ligne des titres de famille.</p>
   <ul>
     <li><strong>Reconnaissance</strong> de terres par François de Pingon, ou par Pierre de Pingon, son père, <em>du lieu d’Aranc</em>, aussi au nom du neveu Pierre, secrétaire ducal de Savoie.</li>
@@ -127,8 +216,11 @@
     <li>Mariage, en 1773, d’Aimé-Vincent-Gaspard, seigneur de Pingon, de Marlioz et de Prangin, fils d’Hiacynthe, comte de Sallenôves.</li>
   </ul>
   <p class="note">Source : <a href="https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg">archives.rhone.fr — Titres de famille, Pingon de Prangin</a>. Les originaux restent à colliger en salle.</p>
+</section>
+<section class="archive-block" data-cat="agnatique" data-title="Chapelle Saint-Michel — levier agnatique" aria-labelledby="chapelle-st-michel">
+<h2 id="chapelle-st-michel">Chapelle Saint-Michel — levier agnatique</h2>
+<div class="archive-meta"><span class="archive-cat-label">Pont agnatique</span><a class="archive-anchor" href="#chapelle-st-michel">#chapelle-st-michel</a></div>
 
-  <h2>Chapelle Saint-Michel — levier agnatique</h2>
   <ul>
     <li><strong>1655</strong>. Visite pastorale. La 2<sup>e</sup> chapelle a pour patron saint Michel. Elle est « possession de la famille PINGON d’Aranc » (<a href="https://ain-bugey-histoire.com/ain-01/decouverte-villages-ain/histoire-village-ain/24-1-histoire-aranc">ain-bugey-histoire</a>). Le fonds du Rhône, cote 1E2328, dit « fondatrice de la chapelle d’Aranc ».</li>
     <li><strong>1661</strong>. Jean-Antoine est « Recteur de la Chapelle en 1661 » sur lucile1950 seulement, sans acte ni nom Saint-Michel. Ancêtre direct de Joseph <em>selon</em> cette tree.</li>
@@ -136,19 +228,28 @@
     <li><strong>1736</strong>. Antoine Pingon, vicaire de Corlier, oncle Pigoz probable, est aux obsèques Grenaud.</li>
   </ul>
   <p class="note">Priorité pour l’ANF. Colliger les nominations et les comptes de la chapellenie Saint-Michel, à l’évêché de Lyon, aux Archives de l’Ain et chez les notaires, pour enchaîner les recteurs et les patrons laïcs. C’est là que peut sortir le père de Jean Pigoz, ou le lien avec Antoine, héritier en 1424.</p>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Aranc au XVIIe — praticiens (dubreuil)" aria-labelledby="aranc-xviie">
+<h2 id="aranc-xviie">Aranc au XVIIe — praticiens (dubreuil)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#aranc-xviie">#aranc-xviie</a></div>
 
-  <h2>Aranc au XVIIe — praticiens (dubreuil)</h2>
   <ul>
     <li><strong>Jean Pingon</strong>, greffier curial de la baronnie de Châtillon, épouse <strong>Pernette Nalliod</strong>.</li>
     <li>Leur fils <strong>Claude François</strong> est praticien d’Aranc et curial de Châtillon-Cornelle. Il se marie en <strong>1653</strong> à Saint-Jean-le-Vieux avec Anne Thollomond, par acte notarial. Leurs enfants sont Marie (1657), Pierre (1660) et Justine. Les notes le disent recteur de chapelle en 1709, frère de François, demeurant à Châtillon et à Varey.</li>
     <li>Le patronyme <em>Nalliod</em> est proche de <em>Naillod</em>, l’épouse d’Étienne, dans la ligne d’Alexis. C’est une piste onomastique. Ce n’est <strong>pas</strong> une filiation prouvée vers Joseph.</li>
   </ul>
   <p class="note">Source : Geneanet <code>dubreuil</code> (Pascal Dubreuil, Bugey). À colliger sur les registres paroissiaux et chez les notaires des Archives de l’Ain.</p>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Antoine °1680 — prêtre d’Aranc (Faure / dubreuil)" aria-labelledby="antoine-1680">
+<h2 id="antoine-1680">Antoine °1680 — prêtre d’Aranc (Faure / dubreuil)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#antoine-1680">#antoine-1680</a></div>
 
-  <h2>Antoine °1680 — prêtre d’Aranc (Faure / dubreuil)</h2>
   <p>Thierry Faure David-Nillet écrit : <em>Antoine est né le 28 février 1680 à Aranc, fils d’Estienne, laboureur</em>. Chez dubreuil, il vit de <strong>1680 à 1746</strong>. Il est frère de Claude, né en 1668, donc oncle de Joseph et d’Alexis, sous la forme Pigoz, sans alliance. C’est un candidat fort pour le vicaire de Corlier en 1736.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Malte — deux dates, une maison titrée" aria-labelledby="malte">
+<h2 id="malte">Malte — deux dates, une maison titrée</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#malte">#malte</a></div>
 
-  <h2>Malte — deux dates, une maison titrée</h2>
   <ul>
     <li><strong>1549, mort en 1551</strong>. Antoine de Pingon, fils de Louis et de Françoise de Chabeu, frère d’Emmanuel-Philibert, est chevalier de Malte. Il est tué contre les Turcs en 1551. Source : le martyrologe de Goussancourt, 1643, et e-rara.</li>
     <li><strong>XVIIIe siècle, « 1737 » chez Noticia</strong>. Le <em>Grand dictionnaire historique</em> de 1759, sur Wikisource, dit que la maison « subsiste » en <strong>Hyacinthe</strong>, époux de Mlle de Malyvert de Conflans. Ses frères sont <strong>Gaspard</strong>, chanoine-comte de Lyon, et <strong>Marie-Hyacinthe</strong>, <em>chevalier de Malte</em>, capitaine de galères, commandeur des Fluillets en Bresse. Donc la Malte de 1737 est <strong>Marie-Hyacinthe</strong>, oncle d’Aimé-Vincent-Gaspard, et non le père marié, Hyacinthe. Dubreuil fusionne parfois les deux.</li>
@@ -157,12 +258,18 @@
     <li><strong>Guichenon H 97, Folia</strong>, déjà extrait. La pièce <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124">27-18bis</a> donne les preuves de Malte d’<strong>Anthoine en 1548–1549</strong>, à La Motte et à Chambéry, <em>pas</em> à Aix. La pièce 27-23 est la généalogie aixoise savante. Ce n’est pas la Noticia de 1737. Notes : <a href="pieces/sources/guichenon-h97-folia-note.md">guichenon-h97-folia-note.md</a>.</li>
   </ul>
   <p>La source familiale de 1759 porte « Mém. remis par la famille ». L’origine aixoise y est revendiquée. La critique est celle de Mareschal et de Muratore, plus le doute de Guichenon dans la pièce 27-21. Cela reste hors de la lignée vivante d’Aranc.</p>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Alias PINGON MATHIEU PIGOZ (dubreuil)" aria-labelledby="alias-pigoz">
+<h2 id="alias-pigoz">Alias PINGON MATHIEU PIGOZ (dubreuil)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#alias-pigoz">#alias-pigoz</a></div>
 
-  <h2>Alias PINGON MATHIEU PIGOZ (dubreuil)</h2>
   <p>Sur l’arbre du Bugey de Pascal Dubreuil, Joseph, Claude, Étienne et Antoine, né en 1680, portent la forme composée <strong>Pingon Mathieu Pigoz</strong>. La filiation est la même. Claude et Galeroz mènent à Joseph et à Alexis. Antoine, de 1680 à 1746, est un oncle célibataire. Claude se remarie avec <strong>Marie Savey</strong>, morte en 1739, après 1706. C’est cohérent avec lucile1950, et plus dense sur la fratrie.</p>
   <p><strong>Profondeur Pigoz, chez dubreuil, le 1er décembre 2026.</strong> Jean Pingon Pigoz mène à Jean-Antoine, époux d’Anne Morrier Mathieu Grand Benoit. Viennent Félix, de 1644 à 1694, de Corcelles, qui teste en 1670, et Joseph, de 1649 à 1687, époux de Vital. Puis <em>Étienne, mort en 1705</em>. Puis Claude. Puis Joseph, époux de Mollie. On est encore chez Geneanet. Il faut passer aux registres paroissiaux.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Armes (maison titrée)" aria-labelledby="armes">
+<h2 id="armes">Armes (maison titrée)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#armes">#armes</a></div>
 
-  <h2>Armes (maison titrée)</h2>
   <ul>
     <li><strong>Foras et l’armorial de Wikipédia.</strong> D’azur à une fasce d’or. La branche cadette de Cusy est flanquée de deux pointes d’argent, appointées vers la fasce. La devise est <em>Soli Deo Gloria</em>. L’extinction de Pingon-Cusy est en <strong>1819</strong>. Wikipédia cite Foras, tome IV, article « Pingon », <strong>pages 398 à 408</strong>.</li>
     <li><strong>Perrillat, 2018, sur HAL.</strong> Foras, tome IV, pages 398 à 399 pour la famille, page 404 pour Philibert historiographe, page 405 pour Pierre-Marie. Il mentionne Devos, « La maison Pingon… », l’arrêt imprimé de 1779 (Turin, Mairesse), et les papiers de Gaspard, chanoine-comte.</li>
@@ -172,8 +279,11 @@
     <li><strong>Olivier</strong>, reliures armoriées, Internet Archive. Le même blason est sur les fers de <strong>Gaspard</strong>, né le 6 février 1718, fils d’Antoine et d’Arestel. Chanoine-comte en 1742, aumônier de Sardaigne en 1765, premier aumônier en 1779, chamarier en décembre 1779, fuite en Savoie en décembre 1790. Cela confirme l’oncle du dossier de 1779.</li>
   </ul>
   <p class="note">Aucune de ces armes n’est documentée pour la lignée vivante d’Aranc, les Pigoz.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Extinction AVG †1819 Genève" aria-labelledby="extinction-avg">
+<h2 id="extinction-avg">Extinction AVG †1819 Genève</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#extinction-avg">#extinction-avg</a></div>
 
-  <h2>Extinction AVG †1819 Genève</h2>
   <ul>
     <li>Pour Aimé-Vincent-Gaspard, la naissance en <strong>1748</strong> est la date privilégiée, d’après le titre de Devos en 1994, et d’après Foras et Wikipédia. Dubreuil donne 1753. L’acte de naissance est encore à colliger. La naissance est dite au château de la Feuillasse, à Gex. C’est le « Gaspard Vincent de Pingon de Prangin » du dossier d’armes de 1779.</li>
     <li>Il meurt en <strong>1819 à Genève</strong> (Man8rove, dubreuil, Devos). Testament en 1819. Portrait par Dupra en 1774.</li>
@@ -182,8 +292,11 @@
     <li>Foras : la branche Pingon-Cusy est éteinte en 1819.</li>
     <li><strong>ABIS Belley, 2014.</strong> La tuilerie de La Palière est bâtie en <strong>1722</strong> sur des terres de la dame de Prangin. Elle passe au fils, Aimé-Vincent-Gaspard, comte de Sallenôves, seigneur de Marlioz, de Feuillan et de <strong>Prangin (Lochieu)</strong>, coseigneur de Culoz. Bail à ferme le <strong>1er janvier 1779</strong>. En <strong>1818</strong>, elle est déjà à Joseph Cottin. C’est un marqueur de dispersion domaniale, à l’approche de l’extinction de 1819.</li>
   </ul>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Lignée vivante (XVIIIe–XXIe)" aria-labelledby="lignee-vivante">
+<h2 id="lignee-vivante">Lignée vivante (XVIIIe–XXIe)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#lignee-vivante">#lignee-vivante</a></div>
 
-  <h2>Lignée vivante (XVIIIe–XXIe)</h2>
   <ul>
     <li>Alexis Pingon, né en 1702, est vice-châtelain du marquisat de Rougemont. Il se noie en 1764. Son neveu Augustin, chanoine, est au convoi. Source : Thierry Faure David-Nillet.</li>
     <li>Joseph épouse Thérèse Mollie en 1725. Vient Claude François, cultivateur. Puis Augustin épouse Agathe le 22 juin 1789, avec <em>de pingon</em> dans le registre paroissial.</li>
@@ -191,15 +304,21 @@
     <li>Jean Julien obtient à Belley, en 1906, la rectification en « de Pingon ».</li>
     <li>Maires d’Aranc. Marius Pingon de 1950 à 1953. Édouard Pingon de 1953 à 1965 (Geneawiki). C’est une notabilité locale, pas une preuve de noblesse.</li>
   </ul>
+</section>
+<section class="archive-block" data-cat="agnatique" data-title="Trois lectures du lien Aranc ↔ Prangin" aria-labelledby="trois-lectures">
+<h2 id="trois-lectures">Trois lectures du lien Aranc ↔ Prangin</h2>
+<div class="archive-meta"><span class="archive-cat-label">Pont agnatique</span><a class="archive-anchor" href="#trois-lectures">#trois-lectures</a></div>
 
-  <h2>Trois lectures du lien Aranc ↔ Prangin</h2>
   <ol>
     <li><strong>Même souche, branche cadette restée au village.</strong> Cela s’accorde avec l’origine revendiquée par le fonds du Rhône, avec la chapelle, et désormais avec les praticiens du XVIIe siècle. Il manque la filiation de père en fils, de 1424 à 1725, et les parents de Joseph.</li>
     <li><strong>Homonymie, ou clients locaux.</strong> Des cultivateurs et des greffiers portent le nom du lieu, ou de la chapelle, sans être les héritiers agnatiques des secrétaires ducaux.</li>
     <li><strong>Greffe onomastique tardive (1906).</strong> La particule du registre de 1789 existe déjà. 1906 la réinjecte dans l’état civil. Cela n’établit toujours pas Cusy.</li>
   </ol>
+</section>
+<section class="archive-block" data-cat="pistes" data-title="Pistes ouvertes — ordre agnatique" aria-labelledby="pistes">
+<h2 id="pistes">Pistes ouvertes — ordre agnatique</h2>
+<div class="archive-meta"><span class="archive-cat-label">Pistes ouvertes</span><a class="archive-anchor" href="#pistes">#pistes</a></div>
 
-  <h2>Pistes ouvertes — ordre agnatique</h2>
   <ol>
     <li><strong>AD 13. Mayol, 5 août 1439.</strong> Répertoire en ligne, <a href="https://www.archives13.fr/archive/recherche/notaire/n:47">Archives numérisées / Notaires</a>. Si le nom sort, cote d’étude en 300 E, puis inventaire de l’étude. Les tables alphabétiques ne contiennent pas un protocole de 1439. B 1356–1361, jugements de noblesse, lus sur le fichier de Gorse : ni Pingon, ni Pigon, ni Pigono. Ces cotes ne sont pas numérisées. L’arrêt de 1779 se demande à Turin et aux AD de la Savoie, pas aux AD 13. Note : <a href="pieces/sources/ad13-gorse-2026-12-02.md">ad13-gorse-2026-12-02.md</a>.</li>
     <li><strong>PRIORITÉ. Vieu, 18 juin 1725, en mairie.</strong> Lacune des archives de 1715 à 1727 (FranceGenWeb). Vérifier LOT114983 contre ce trou. Colliger les parents de Joseph sur l’acte. Le relevé <strong>REGAIN 441-M1665</strong> (mariages de Vieu-d’Izenave, 1665–1902, payant) peut déjà l’avoir relevé.</li>
@@ -226,31 +345,46 @@
     <li>Archives du Rhône, cote 1E2328. LOT114983, Vieu, 1725. Foras, tome IV, et Devos, si Aranc y est citée.</li>
   </ol>
   <p class="note">Cote d’inventaire : <a href="https://www.archives.ain.fr/archive/catalogue/Communesdelain/boyeux-saint-jerome/n:312">Communes de l’Ain, Boyeux-Saint-Jérôme</a>, et fonds <a href="https://www.archives.ain.fr/archive/fonds/FRAD001_3E_NOTAIRES_005">FRAD001_3E_NOTAIRES_005</a> (versement Rousset, Jujurieux).</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Noticia (citation exacte + lecture)" aria-labelledby="noticia">
+<h2 id="noticia">Noticia (citation exacte + lecture)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#noticia">#noticia</a></div>
 
-  <h2>Noticia (citation exacte + lecture)</h2>
   <p>La fiche <em>Pingon (de)</em> dit : « n'appartient ni à la noblesse française ni à une noblesse étrangère ». Elle dit aussi : « Fiche importée, en attente de vérification ». Les claims sont : anobli en 1522, maintenue en 1669 en Bresse, preuves de Malte en 1737. Puis : « Famille homonyme non noble : Jean-Marie d’où Jean-Louis (1825-1905) (d’où Séraphine-Philomène (1850), Jean-Aimé-Elysée (1854) et Jean-Julien (1860). » Les sources citées sont Izarny, Lartigue et Vaulchier, et Jougla, n° 26276.</p>
   <p><strong>Lecture du 1er décembre 2026.</strong> La Malte de 1737 est <strong>Marie-Hyacinthe</strong> (Wikisource, 1759), frère d’Hyacinthe, époux de Malyvert. C’est la maison titrée. « Homonyme non noble » désigne la lignée vivante. Les deux cohabitent dans la même fiche, sans pont.</p>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Extinction Cusy (Foras)" aria-labelledby="extinction-cusy">
+<h2 id="extinction-cusy">Extinction Cusy (Foras)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#extinction-cusy">#extinction-cusy</a></div>
 
-  <h2>Extinction Cusy (Foras)</h2>
   <p>L’armorial de Savoie sur Wikipédia, d’après Foras, tome IV, dit la branche <strong>Pingon-Cusy éteinte en 1819</strong>. Aimé-Vincent-Gaspard vit de 1748 à 1819. Cusy est acheté le 10 mars 1560, pour 3 500 écus, par Emmanuel-Philibert et Louis. Le fief du 12 mars 1563 devient une baronnie. Inventaire IA74002481.</p>
+</section>
+<section class="archive-block" data-cat="vivante" data-title="Profondeur Aranc (Geneanet faust3 + dubreuil + Faure)" aria-labelledby="profondeur-aranc">
+<h2 id="profondeur-aranc">Profondeur Aranc (Geneanet faust3 + dubreuil + Faure)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Lignée vivante</span><a class="archive-anchor" href="#profondeur-aranc">#profondeur-aranc</a></div>
 
-  <h2>Profondeur Aranc (Geneanet faust3 + dubreuil + Faure)</h2>
   <ul>
     <li><strong>Ligne d’Alexis.</strong> Étienne épouse Naillod. Claude épouse Anne Jasseron le 6 février 1691. Alexis naît le 17 juillet 1702 et épouse Louise Bied Chartron. Viennent Paul, Claude, et d’autres. Antoine, né en 1680, est un frère putatif.</li>
     <li><strong>Ligne de Joseph.</strong> Joseph, <em>marchand</em>, épouse Mollie. Claude François épouse Cattin, <strong>à Jujurieux le 28 août 1758</strong>. Augustin naît le 4 juillet 1761 et épouse Agathe le 22 juin 1789. Antoine-François naît en 1763 et meurt en 1802.</li>
     <li><strong>Praticiens du XVIIe siècle.</strong> Jean épouse Nalliod. Claude François se marie en 1653. Ligne parallèle, sans raccord montré vers Joseph ni vers Étienne.</li>
     <li>Chez lucile1950, Joseph vient de Claude, né en 1668, qui vient d’Étienne, qui vient de Jean-Antoine. Joseph y est demi-frère d’Alexis. Chez faust3, les parents de Joseph sont absents.</li>
   </ul>
+</section>
+<section class="archive-block" data-cat="titres" data-title="Gaspard — Antoine père, certificat Belley, Blaye (1E2329 / 2331 / 2377)" aria-labelledby="gaspard-1e2329">
+<h2 id="gaspard-1e2329">Gaspard — Antoine père, certificat Belley, Blaye (1E2329 / 2331 / 2377)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Maison titrée</span><a class="archive-anchor" href="#gaspard-1e2329">#gaspard-1e2329</a></div>
 
-  <h2>Gaspard — Antoine père, certificat Belley, Blaye (1E2329 / 2331 / 2377)</h2>
   <ul>
     <li><strong>1E2329</strong>. Titre clérical : <strong>Antoine de Pingon</strong> constitue à <strong>son fils Gaspard</strong> une pension de 300 livres de Savoie (Valence, ~1738–1740). Père documenté ≠ Hyacinthe × Malyvert.</li>
     <li><strong>1E2331</strong>. <strong>Certificat de noblesse</strong> du corps de la noblesse du Bugey, assemblé à <strong>Belley</strong>, pour l’entrée au chapitre de Lyon. Preuves capitulaires registres 162–163.</li>
     <li><strong>1E2377</strong>. Correspondance d’abbé de Saint-Sauveur-de-Blaye, 1773–1790 (domaine girondin).</li>
   </ul>
   <p class="note">Notes : <a href="pieces/sources/gaspard-1e2329-2331-2377-note.md">gaspard-1e2329-2331-2377-note.md</a>, <a href="pieces/sources/ad-rhone-1e2328-extrait-inventaire.md">extrait inventaire</a>. Castin 1986 (*Le Bugey* n°73) indexe Pingon — salle AD73 PER634-22. Blason public versé dans <a href="preuves.html#armoiries">Preuves</a>.</p>
+</section>
+<section class="archive-block" data-cat="pignone" data-title="Archive — Pignone del Carretto ↔ de Ping(on)" aria-labelledby="pignone-pingon">
+<h2 id="pignone-pingon">Archive — Pignone del Carretto ↔ de Ping(on)</h2>
+<div class="archive-meta"><span class="archive-cat-label">Pignone ↔ Pingon</span><a class="archive-anchor" href="#pignone-pingon">#pignone-pingon</a></div>
 
-  <h2 id="pignone-pingon">Archive — Pignone del Carretto ↔ de Ping(on)</h2>
   <p>Thèse advocacy : souche provençale → bras Aix (Pigono <em>ou</em> Pingon) → convention <strong>1566</strong> (Magdalain / Magdeleine, notaire Delfin) → cadette savoyarde ; bras Anjou → Campagnola dit Pignone → × Del Carretto <strong>1580</strong>. Notes : <a href="pieces/sources/plaidoyer-connexion-pignone-pingon-2026-12-03.md">plaidoyer</a> · <a href="pieces/sources/pignone-del-carretto-vs-pingon-2026-12-03.md">contre-dossier critique</a> · <a href="pieces/sources/dig-1566-nostredame-2026-12-03.md">dig 1566 + Nostredame</a>.</p>
 
   <h3>1. Convention 1566 — Moréri + arrêt 1779 + notaire</h3>
@@ -307,9 +441,13 @@
     <li>Dossiers Guichenon inventoriés (preuves / mémoires Pingon).</li>
     <li>Toponyme exact <strong>Campagnola</strong> + actes Giacomo.</li>
   </ol>
+</section>
+<section class="archive-block" data-cat="log" data-title="Log" aria-labelledby="log">
+<h2 id="log">Log</h2>
+<div class="archive-meta"><span class="archive-cat-label">Journal (log)</span><a class="archive-anchor" href="#log">#log</a></div>
 
-  <h2>Log</h2>
   <ul class="timeline">
+    <li><strong>2026-12-03 ~13h55</strong>. UX Archive : search + chips catégories + sommaire + <code>?</code>cat=/q= ; JS <a href="assets/archive-search.js">archive-search.js</a>. Patterns skills.sh research-compendium / auto-research-repo.</li>
     <li><strong>2026-12-03 ~13h50</strong>. <strong>Règle archives</strong> : <code>recherche.html</code> = dépôt de TOUT (citations, crops, PDF, OCR, URL). Fichiers <a href="REGLE-ARCHIVES.md">REGLE-ARCHIVES.md</a> + <a href="AGENTS.md">AGENTS.md</a>. Section Pignone développée avec galerie Nostredame + extraits OCR sous <a href="pieces/sources/extraits/">extraits/</a>.</li>
     <li><strong>2026-12-03 ~13h40</strong>. <strong>Breakthrough Nostredame 1614</strong> (Google Books, Gallica CF-bloqué) : <strong>p.360 Guillaume de Pingon d’Aix</strong>, archidiacre d’Orange, <em>« grand Chancelier de Robert à Naples »</em> puis Hongrie ; p.341 Guilhem archidiacre d’Orenge (~1340) ; p.560 Jean secrétaire de Yolande, descendance <strong>Piémont</strong> ; p.219 Pierre consul Aix sous Charles Ier. Guichenon OCR : Guillaume chancelier/ambassadeur du roi de <strong>Bohême</strong> 1333. Crops : <a href="pieces/sources/nostredame-1614/">nostredame-1614/</a>. Dig mis à jour.</li>
     <li><strong>2026-12-03 ~12h30</strong>. Dig 1566 : OCR arrêt 1779 — <strong>Magdalain 1566</strong>, convention <strong>Delfin</strong>, Dominicains d’Aix. Notaire = <strong>Balthasar Delphin Hupais</strong> (1564–1591). Note : <a href="pieces/sources/dig-1566-nostredame-2026-12-03.md">dig-1566-nostredame-2026-12-03.md</a>.</li>
@@ -355,10 +493,16 @@
     <li><strong>2026-12-01 soir</strong>. Noticia. Foras, extinction en 1819. Cusy en 1560 et en 1563. Faust3 : Joseph marchand, Jujurieux, ligne d’Étienne à Alexis. L’arbre passe à 52 personnes.</li>
     <li><strong>2026-12-01</strong>. Inventaire du Rhône, cote 1E2328, chapelle Saint-Michel, maires sur Geneawiki. Pages Branches et Recherche.</li>
   </ul>
+</section>
+
+  <p class="archive-empty" id="archive-empty" hidden>Aucun résultat. <button type="button" class="btn-ghost" id="archive-show-all">Tout afficher</button></p>
+  </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">Archive de recherche — tout y est versé (règle <a href="REGLE-ARCHIVES.md">REGLE-ARCHIVES</a>). Voir aussi <a href="monographie.html#connexions">le récit</a> · <a href="preuves.html">preuves</a>.</div>
 </footer>
+
+<script src="assets/archive-search.js" defer></script>
 </body>
 </html>

@@ -738,3 +738,185 @@ figure.proof.pdf-card figcaption strong {
   .union-bridge { border-top: 0; border-left: 1.5px solid var(--branch, var(--forest)); text-align: left; padding: .15rem 0 .15rem .45rem; }
   .tree-toolbar { align-items: stretch; }
 }
+
+/* ——— Archive / recherche ——— */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0);
+  white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute;
+  left: .75rem; top: .75rem;
+  z-index: 100;
+  padding: .45rem .75rem;
+  background: var(--forest);
+  color: #fff;
+  font-family: var(--font-ui);
+  font-size: .85rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transform: translateY(-160%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+  color: #fff;
+}
+
+.archive-toolbar {
+  position: sticky;
+  top: 3.55rem;
+  z-index: 30;
+  margin: 0 0 1.25rem;
+  padding: .85rem .95rem;
+  background: rgba(247, 250, 248, 0.96);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  font-family: var(--font-ui);
+  backdrop-filter: blur(8px);
+}
+.archive-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  align-items: center;
+  margin-bottom: .65rem;
+}
+.archive-search input[type="search"] {
+  flex: 1 1 16rem;
+  min-width: 12rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: .55rem .7rem;
+  font: inherit;
+  background: #fff;
+  color: var(--ink);
+}
+.archive-filters {
+  margin-bottom: .35rem;
+}
+.archive-filters .chip {
+  font-family: var(--font-ui);
+}
+.chip-count {
+  display: inline-block;
+  margin-left: .2rem;
+  padding: .05rem .35rem;
+  border-radius: 999px;
+  font-size: .72rem;
+  background: rgba(0,0,0,.06);
+}
+.chip[aria-pressed="true"] .chip-count {
+  background: rgba(255,255,255,.22);
+}
+.archive-status {
+  margin: .35rem 0 .2rem;
+  font-size: .82rem;
+  color: var(--muted);
+  min-height: 1.2em;
+}
+.archive-toc {
+  margin-top: .45rem;
+  font-size: .88rem;
+}
+.archive-toc summary {
+  cursor: pointer;
+  color: var(--forest-deep);
+  font-weight: 500;
+}
+.archive-toc-list {
+  margin: .55rem 0 0;
+  padding-left: 1.2rem;
+  columns: 2;
+  gap: 1.5rem;
+  max-height: 14rem;
+  overflow: auto;
+}
+.archive-toc-list li {
+  break-inside: avoid;
+  margin: .2rem 0;
+  max-width: none;
+}
+.archive-toc-list a {
+  text-decoration: none;
+}
+.archive-toc-list a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 720px) {
+  .archive-toc-list { columns: 1; }
+  .archive-toolbar { top: 3.2rem; }
+}
+
+.archive-block {
+  scroll-margin-top: 8.5rem;
+  margin-top: 1.6rem;
+  padding: 1rem 1.05rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+.archive-block[hidden] { display: none !important; }
+.prose .archive-block > h2 {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  font-size: 1.35rem;
+}
+.archive-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem .9rem;
+  align-items: center;
+  margin: -.15rem 0 .85rem;
+  font-family: var(--font-ui);
+  font-size: .78rem;
+  color: var(--muted);
+}
+.archive-cat-label {
+  display: inline-block;
+  padding: .15rem .5rem;
+  border-radius: 999px;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  color: var(--forest-deep);
+}
+.archive-anchor {
+  text-decoration: none;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.archive-anchor:hover { color: var(--forest); }
+.archive-empty {
+  margin: 2rem 0;
+  padding: 1.2rem;
+  text-align: center;
+  border: 1px dashed var(--rule);
+  border-radius: 12px;
+  color: var(--muted);
+  font-family: var(--font-ui);
+}
+.archive-clear {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: .45rem .7rem;
+  background: #fff;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: .85rem;
+  color: var(--forest-deep);
+}
+.archive-clear:hover { background: var(--panel); }
+
+.prose .archive-block blockquote {
+  margin: .7rem 0;
+  padding: .55rem .8rem;
+  border-left: 3px solid var(--clay);
+  background: #fbfcfb;
+  max-width: none;
+}
+.prose .archive-block p,
+.prose .archive-block li { max-width: 72ch; }

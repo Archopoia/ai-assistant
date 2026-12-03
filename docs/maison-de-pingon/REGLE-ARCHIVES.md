@@ -22,13 +22,23 @@
 - Identifiants IA / Gallica / AD même si le dump shell est ensuite bloqué (Cloudflare)  
 - Négatifs utiles (« aucun Pingon dans B 1356–1361 ») — ce sont aussi des archives  
 
+## UX de `recherche.html` (Archive)
+
+Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-personas/research-compendium) (archive everything) et [auto-research-repo](https://www.skills.sh/jwd83/skills/auto-research-repo) (TOC public + evidence browser) :
+
+- **Recherche** live (noms, cotes, dates) — touche `/` pour focus
+- **Filtres** par catégorie (chips) + compteur `role="status"`
+- **Sommaire** collapsible + ancres `#…`
+- Chaque section = bloc `data-cat` + libellé de catégorie
+- Deep-link : `?cat=pignone` ou `?q=1566`
+
 ## Pages du site
 
 | Page | Rôle |
 |------|------|
-| **`recherche.html`** | Archive complète + journal |
+| **`recherche.html`** (nav **Archive**) | Archive complète + journal searchable |
 | `preuves.html` | Galerie visuelle des pièces fortes |
 | `pieces/sources/` | Notes et extraits cités |
 | `monographie.html` | Récit synthétique (renvoie aux archives) |
 
-Tout agent / tout contributeur qui ajoute une trouvaille **met à jour `recherche.html` dans le même commit**.
+Tout agent / tout contributeur qui ajoute une trouvaille **met à jour `recherche.html` dans le même commit** (nouvelle `<section class="archive-block" data-cat="…">` + entrée de log).
