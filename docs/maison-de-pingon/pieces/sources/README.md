@@ -32,6 +32,7 @@ Mise à jour : 3 déc. 2026, ~13 h 30 (Europe/Paris).
 | Dig online agnatique 3 déc. 2026 | AD Rhône mails + Peter Lang TOC + OCR 1779 | [`dig-agnatique-online-2026-12-03.md`](dig-agnatique-online-2026-12-03.md). Pont non fermé. 1E2328 salle OK. Pas de preuves Malte Antoine. Pierre Lang : section « Descendance postérieure » |
 | Geneanet Aranc 3 déc. 2026 | lucile1950 / faust3 / dubreuil + Ain Bugey | [`geneanet-aranc-2026-12-03.md`](geneanet-aranc-2026-12-03.md) · captures `../geneanet/` — **pistes seulement** |
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
+| Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 

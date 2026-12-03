@@ -8,7 +8,11 @@ Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Ar
 
 ### Cycle méthode (~13h30 Europe/Paris)
 
-Geneanet traité comme **piste seulement**. Guides / forums colligés (GeneFede, Les racines du temps, passerelles, homonymie). Carte alternative pour Aranc : notaires 3E, visite Neuville 1654–56, Lompnès B 8207–8239, reconnaissances Savoie, Malte 48H. Note : [`methode-pont-agnatique.md`](methode-pont-agnatique.md). Captures : `../method/`.
+Geneanet traité comme **piste seulement**. Guides / forums colligés (GeneFede, Les racines du temps, passerelles, homonymie). Carte alternative pour Aranc : notaires 3E, visite Neuville 1654–56, châtellenies, reconnaissances Savoie, Malte 48H. Note : [`methode-pont-agnatique.md`](methode-pont-agnatique.md). Captures : `../method/`.
+
+### Cycle catalogues (~14h Europe/Paris)
+
+FranceArchives + inventaire IA série B Côte-d’Or. **Aranc = Saint-Germain / Saint-Rambert / Rougemont** (`B 9627`, `B 9811–9834`), pas Lompnès. Barbier `3 E 42141` 1583–1589. Visite Neuville : Sofa Ain `24.1 CAT`, pas de PDF. Aucun mâle Pingon 1437–1644 nouveau. Note : [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md).
 
 ## Crédits outils
 
