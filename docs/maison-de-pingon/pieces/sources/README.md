@@ -20,7 +20,7 @@ Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — Baratonière ≈ Batonnièr
 | Falletans 1749 | AD Jura `3E/383` | Jeanne épouse Lance. À colliger (voir la note Dôle) |
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md). C.F. Depingon, écuyer. J.B., juge de paix |
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
-| Foras IV *de Pingon* (side note) | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Adversaire / hors ligne. 1819 vs 1823 |
+| Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Hors ligne. 1819 vs 1823 |
 | Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Fils à Aranc : Antoine (1424), Benoît fils de Claude (sans année). Vue 30 : Joseph pigoz, sans père. Pont non fait |
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
@@ -34,7 +34,7 @@ Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — Baratonière ≈ Batonnièr
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 | Abbé Pingon testament 1767 | AD 21 `B 12140` | [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md). Legs école à Arrens-en-Bugey (= Aranc) |
-| Thèse connective Bugey | Arrêt + Equessery/Germi + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Souche Aix ; bras Aranc → Cusy ; Foras = side note |
+| Thèse connective Bugey | Arrêt + Equessery/Germi + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Souche Aix ; bras Aranc → Cusy |
 | BnF Ulysse Robert (store) | manuscrits@bnf.fr | [`bnf-cabinet-titres-pingon-ulysse-robert.md`](bnf-cabinet-titres-pingon-ulysse-robert.md) |
 | Preuves always-fill | règle agent | [`pingon-preuves-always-fill.md`](pingon-preuves-always-fill.md) |
 | Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) — 37 textes |

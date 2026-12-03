@@ -94,7 +94,7 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 |-----|----------------|---------------------|
 | **Pignone (Naples)** | *D’azur à la fasce d’or (ou d’argent) accompagnée de cinq pigne d’or* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine — **homonymie / greffe littéraire**, pas pont Bugey |
 | **Maison Pingon Annecy** | Architecture civile (pas d’écu public sur les photos Commons) | Voir tableau lieux |
-| **Aix / greffe Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Greffe revendiquée par Emmanuel-Philibert ; Foras critique |
+| **Aix / Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines revendiquée par Emmanuel-Philibert ; Foras propose une autre lecture |
 | **Pingone (AI dossiers)** | Traces héraldiques commerciales | Ignorer comme preuve |
 
 ## Productions modernes (lignée Annecy — *à rattacher avec prudence*)
