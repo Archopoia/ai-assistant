@@ -1,6 +1,6 @@
 # Parallèle Saint-Romain-en-Gier / Gaspard (dig7)
 
-Mise à jour : 2 déc. 2026 ~09h (Europe/Zurich).
+Mise à jour : 3 déc. 2026 ~13h (Europe/Paris) — re-check timer ; faits inchangés.
 
 ## Source
 
