@@ -29,9 +29,11 @@ Site **pro-maison**, faits sourcés. Lecture privilégiée : une seule maison bu
 | C.F. Depingon *écuyer* 1790 ; particule 1789 | Jacquet ; LOT2520 | Style nobiliaire local documenté |
 | Patronage Gaspard ↔ Claude à Saint-Romain 1778 | Notice municipale | Un titré reconnaît / aide un Pingon du nom |
 
-## 3. Lignée vivante Pigoz — lecture « cadette restée au village »
+## 3. Lignée vivante Pingon d’Aranc — lecture « cadette restée au village »
 
-Contre Noticia (« famille homonyme non noble ») : le scénario le plus économique, si le faisceau tient, est une **branche restée à Aranc / Rougemont** après le départ de Pierre vers Chambéry et la floraison Cusy–Prangin–Dôle. Dôle est la cadette que l’arrêt suit pour François ; cela n’épuise pas tous les mâles Pingon du Bugey (Benoît fils de Claude ; Michel chapelain ; Pigoz XVIIe).
+Contre Noticia (« famille homonyme non noble ») : le scénario le plus économique, si le faisceau tient, est une **branche restée à Aranc / Rougemont** après le départ de Pierre vers Chambéry et la floraison Cusy–Prangin–Dôle. Dôle est la cadette que l’arrêt suit pour François ; cela n’épuise pas tous les mâles Pingon du Bugey (Benoît fils de Claude ; Michel chapelain ; Pingon / graphie *pigoz*–*pingoz* au XVIIe).
+
+**Addendum 3 déc. 2026 ~15h30.** *Pigoz* n’est pas une autre maison — graphie BMS + alias Geneanet. Voir `pigoz-graphie-pingon-2026-12-03.md`. Relance Pingon-only : pont 1424–1644 toujours ouvert.
 
 Ce que la lecture **ne remplace pas** : un contrat / testament / BMS qui dise « fils de » entre Antoine (1437) et Jean-Antoine (1644). Priorité salle : Rivat, Barbier, 1E2328 physique, Neuville imprimé.
 

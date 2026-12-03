@@ -45,7 +45,7 @@
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
       "color": "#2f5a96",
-      "note": "Chez lucile1950, Joseph ← Claude °1668 × Anne (Galeroz) Jasseron ← Étienne ← Jean-Antoine × 1644. Particule 1789, Belley 1906, Depingon écuyer 1790. Meilleure lecture : branche restée à Aranc ; maillon 1424–1644 en salle."
+      "note": "Chez lucile1950, Joseph ← Claude °1668 × Anne (Galeroz) Jasseron ← Étienne ← Jean-Antoine × 1644 — patronyme PINGON (Pigoz = graphie BMS / alias Geneanet, pas une autre maison). Particule 1789, Belley 1906, Depingon écuyer 1790. Meilleure lecture : branche restée à Aranc ; maillon 1424–1644 en salle."
     },
     {
       "id": "savoy-tradition",
@@ -69,7 +69,7 @@
       "id": "dole",
       "label": "Cadette Franche-Comté (Dôle / Étrepigney)",
       "color": "#7a4558",
-      "note": "L’arrêt de 1779 dit que la postérité de François d’Aranc « subsiste encore à Dôle ». La cote 1E2328 a le baptême de Claude-Antoine, né en 1698 à Étrepigney (Jura, arrondissement de Dole). Ce n’est pas la ligne Pigoz vivante."
+      "note": "L’arrêt de 1779 dit que la postérité de François d’Aranc « subsiste encore à Dôle ». La cote 1E2328 a le baptême de Claude-Antoine, né en 1698 à Étrepigney (Jura, arrondissement de Dole). Ce n’est pas la ligne vivante d’Aranc (Pingon ; graphie pigoz/pingoz au XVIIe)."
     }
   ],
   "people": [
@@ -2004,17 +2004,18 @@
     {
       "id": "jean-pigoz",
       "given": "Jean",
-      "family": "Pingon Pigoz",
+      "family": "Pingon",
       "birth": "",
       "death": "",
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
       "occupation": "Plafond agnatique de la ligne vivante (père de Jean-Antoine)",
-      "summary": "Il est le père de Jean-Antoine (dubreuil, génération oc=2). C’est le plafond agnatique actuel de la ligne vivante. Les parents manquent sur Geneanet. L’épouse n’est pas nommée. Il est distinct du Jean qui épouse Maygre en 1662, fils de Pierre et d’une David, et du greffier Jean, époux de Nalliod. Priorité : registres d’Aranc d’avant 1644, la sœur Jeanne Louise, et le testament du fils en 1648.",
+      "summary": "Il est le père de Jean-Antoine sur Geneanet (lucile1950 / dubreuil / triniti — stub recopié, sans dates ni source d’acte). Id technique historique jean-pigoz : Pigoz n’est qu’une graphie / alias, pas une autre famille. C’est le plafond agnatique actuel de la ligne vivante Pingon d’Aranc. L’épouse n’est pas nommée. Il est distinct du Jean qui épouse Maygre en 1662, du greffier Jean époux de Nalliod, et de la piste Jean Pingon †1532 à Saint-Michel. Priorité : contrat Rivat 1644, testament 1648, registres d’Aranc.",
       "tags": [
         "dubreuil",
-        "Pigoz",
+        "lucile1950",
+        "Pigoz-alias",
         "plafond agnatique",
         "à colliger"
       ],
@@ -2024,7 +2025,35 @@
         "jean-antoine-pingon"
       ],
       "sources": [
-        "Geneanet dubreuil"
+        "Geneanet lucile1950",
+        "Geneanet dubreuil",
+        "pieces/sources/pigoz-graphie-pingon-2026-12-03.md"
+      ]
+    },
+    {
+      "id": "jean-pingon-1532",
+      "given": "Jean",
+      "family": "Pingon",
+      "birth": "",
+      "death": "1532/1533",
+      "place": "Aranc (chapelle Saint-Michel)",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Dit « Noble Aranc 1532 » (Geneanet dubreuil, sans source)",
+      "summary": "Piste Geneanet (dubreuil) : Jean Pingon, mort entre le 11 janvier 1532 et le 10 janvier 1533 « dans la chapelle St Michel d’Aranc », qualifié Noble Aranc 1532. Parents et enfants absents. Aucune cote d’acte jointe. C’est le seul Pingon mâle nommé à Aranc, sur les arbres, entre Antoine (1437) et Jean-Antoine (1644), sur la chapelle que la visite de 1655 dit possession Pingon. À sourcer ou écarter — pas une filiation.",
+      "tags": [
+        "dubreuil",
+        "piste",
+        "chapelle Saint-Michel",
+        "1532",
+        "à colliger"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Geneanet dubreuil — Jean PINGON †1532 Noble Aranc",
+        "pieces/geneanet/pingon-only-rebridge/07_dubreuil_jean_pingon_noble_1532_st_michel.png"
       ]
     },
     {
@@ -2037,11 +2066,11 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Recteur de la chapelle (1661) ; tailleur d’habits ; laboureur",
-      "summary": "Sa forme chez dubreuil est PINGON PIGOZ. En 1644, à Boyeux-Saint-Jérôme, il épouse Anne Morrier Mathieu Grand Benoit, contrat du notaire Rivat. Il est le fils de Jean Pigoz. La note clé le dit « recteur de la chapelle en 1661 », la même chapelle Saint-Michel dite possession de la « famille Pingon d’Aranc » lors de la visite de 1655. Il teste en 1648. Il est le frère de Jeanne Louise. Ses enfants sont Félix, Joseph, Étienne mort en 1705, et d’autres. Le pont institutionnel vers la souche de la chapelle et vers le fonds Prangin est fort. La filiation agnatique reste à prouver par des actes.",
+      "summary": "Patronyme Pingon (lucile1950). Chez dubreuil, forme empilée PINGON PIGOZ — alias, pas une autre maison. En 1644, à Boyeux-Saint-Jérôme, il épouse Anne Morrier Mathieu Grand Benoit, contrat du notaire Rivat. Père Geneanet : Jean Pingon (stub). La note clé le dit « recteur de la chapelle en 1661 », la même chapelle Saint-Michel dite possession de la « famille Pingon d’Aranc » lors de la visite de 1655. Il teste en 1648. Frère allégué de Jeanne Louise (sans fiche parents chez elle). Enfants : Félix, Joseph, Étienne mort en 1705, et d’autres. Pont institutionnel fort ; filiation agnatique vers 1424 encore à prouver par des actes (salle : Rivat).",
       "tags": [
         "lucile1950",
         "dubreuil",
-        "Pigoz",
+        "Pigoz-alias",
         "chapelle 1661",
         "1644",
         "pont chapelle"
@@ -2611,7 +2640,7 @@
     {
       "id": "grand-claude-pigoz",
       "given": "Grand Claude",
-      "family": "Pingon Pigoz",
+      "family": "Pingon",
       "birth": "",
       "death": "",
       "place": "Aranc",
@@ -2637,7 +2666,7 @@
     {
       "id": "claude-pigoz-savey",
       "given": "Claude",
-      "family": "Pingon Pigoz",
+      "family": "Pingon",
       "birth": "",
       "death": "",
       "place": "Aranc",
@@ -2692,7 +2721,7 @@
     {
       "id": "charles-pigoz-1657",
       "given": "Charles",
-      "family": "Pingon Pigoz",
+      "family": "Pingon",
       "birth": "1657",
       "death": "",
       "place": "Aranc",
@@ -2746,7 +2775,7 @@
     {
       "id": "pierre-pigoz-david",
       "given": "Pierre",
-      "family": "Pingon Pigoz",
+      "family": "Pingon",
       "birth": "",
       "death": "",
       "place": "Bugey",
@@ -2798,7 +2827,7 @@
     {
       "id": "jean-pigoz-maygre",
       "given": "Jean",
-      "family": "Pingon Pigoz",
+      "family": "Pingon",
       "birth": "",
       "death": "",
       "place": "Saint-Rambert-en-Bugey",
