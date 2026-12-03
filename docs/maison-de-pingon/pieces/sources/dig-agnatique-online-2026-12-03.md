@@ -6,6 +6,10 @@ Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Ar
 
 **Pont non prouvé.** Aucun acte de père à fils nouveau entre 1424 et 1644. Les sources en ligne confirment l’état du 2 décembre. Les leviers qui pourraient encore fermer le trou sont **hors ligne** (salle AD Ain / AD Rhône / AD Jura / Turin / Foras papier / Peter Lang paywall).
 
+### Cycle méthode (~13h30 Europe/Paris)
+
+Geneanet traité comme **piste seulement**. Guides / forums colligés (GeneFede, Les racines du temps, passerelles, homonymie). Carte alternative pour Aranc : notaires 3E, visite Neuville 1654–56, Lompnès B 8207–8239, reconnaissances Savoie, Malte 48H. Note : [`methode-pont-agnatique.md`](methode-pont-agnatique.md). Captures : `../method/`.
+
 ## Crédits outils
 
 | Outil | État |
