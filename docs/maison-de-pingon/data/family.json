@@ -2868,6 +2868,127 @@
       "parents": [],
       "spouses": [],
       "children": []
+    },
+    {
+      "id": "antoinette-pingon-1439",
+      "given": "Antoinette",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "après 1439",
+      "place": "Provence (piste Mayol)",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Citées avec Arbaud d’Abbaco (acte Mayol 5 VIII 1439)",
+      "summary": "Acte cité via Lainé et Artefeuil : Antoinette de Pingon et Arbaud d’Abbaco, notaire Mayol, 5 août 1439. Piste AD 13 (cote 300 E à relever). Présence provençale favorable à la mémoire aixoise de la maison — à colliger, pas à abandonner.",
+      "tags": [
+        "Mayol",
+        "1439",
+        "Provence",
+        "piste AD13"
+      ],
+      "sources": [
+        "Lainé / Artefeuil",
+        "ad13-gorse-2026-12-02.md"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "nicolas-pingon-macon",
+      "given": "Nicolas",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Mâcon",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Prévôt de Mâcon (série B Côte-d’Or B 11874)",
+      "summary": "Inventaire AD Côte-d’Or : Nicolas Pingon, prévôt de Mâcon (B 11874). Hors Bugey strict, mais ancrage onomastique / administratif du nom Pingon dans les comptes bourguignons — à croiser avec la maison.",
+      "tags": [
+        "Mâcon",
+        "B11874",
+        "série B"
+      ],
+      "sources": [
+        "catalogues-hors-geneanet-2026-12-03.md"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "claude-saint-romain-1778",
+      "given": "Claude",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Saint-Romain-en-Gier / Condrieu",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Maçon / canal de Givors — appuyé par Gaspard de Pingon (1778)",
+      "summary": "En 1778, obtient une convention pour le canal de Givors grâce à l’appui du chanoine Gaspard de Pingon, mansionnaire de Givors (Prangin °1718). Notice municipale : « peut-être parent ». Lecture favorable : solidarité de maison titrée envers un porteur du nom.",
+      "tags": [
+        "1778",
+        "Gaspard",
+        "patronage",
+        "Saint-Romain"
+      ],
+      "sources": [
+        "saintromainengier.fr",
+        "saint-romain-gier-parallel-note.md"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "charlotte-pingon-dole-1700",
+      "given": "Charlotte",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Dole / Menotey",
+      "sex": "F",
+      "branch": "dole",
+      "occupation": "Confirmée à Dole le 12 VI 1700 (registre Menotey)",
+      "summary": "Présence du nom à Dole en 1700 (AGGR / registre Menotey), contemporaine de Claude-Antoine °1698 Étrepigney — densifie la cadette franc-comtoise.",
+      "tags": [
+        "1700",
+        "Dole",
+        "cadette"
+      ],
+      "sources": [
+        "dole-etrepigney-note.md"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "jeanne-pingon-falletans-1749",
+      "given": "Jeanne",
+      "family": "Pingon",
+      "birth": "",
+      "death": "",
+      "place": "Falletans (Jura)",
+      "sex": "F",
+      "branch": "dole",
+      "occupation": "Épouse Lance (1749) — AD Jura 3E/383",
+      "summary": "Jeanne Pingon épouse Lance en 1749 à Falletans (AD Jura 3E/383). Groupe Dôle / Jura à colliger avec Baverans, Brevans, Authume.",
+      "tags": [
+        "1749",
+        "Falletans",
+        "3E/383"
+      ],
+      "sources": [
+        "dole-etrepigney-note.md",
+        "pieces/sources/README.md"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
     }
   ],
   "focusLine": [

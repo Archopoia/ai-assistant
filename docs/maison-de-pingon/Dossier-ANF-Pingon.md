@@ -18,7 +18,7 @@ Les porteurs vivants du nom — Jean, Pierre et Hugues « de Pingon », descenda
 
 Ce que l’on sait de la maison savoyarde repose sur des sources classiques. Il y a les preuves de Malte de 1548–1549. Il y a l’article Pingon de l’*Armorial* de Foras. Il y a la critique de Mareschal, reprise par Muratore, sur les origines. Il y a surtout le fonds **Pingon de Prangin**, aux Archives du Rhône, sous les cotes **1E2328 à 1E2397**.
 
-La famille sort du Bugey. Elle sert les ducs de Savoie. Elle tient Pingon à La Motte, aujourd’hui La Motte-Servolex. Elle reçoit Cusy. Emmanuel-Philibert de Pingon (1525–1582) en est la figure connue. Ce n’est pas une chevalerie inventée pour Aix en 1225. Ce n’est pas le lignage napolitain Pignone. Ce sont des secrétaires-notaires, élevés par des charges et par des seigneuries.
+La famille sort du Bugey. Elle sert les ducs de Savoie. Elle tient Pingon à La Motte, aujourd’hui La Motte-Servolex. Elle reçoit Cusy. Emmanuel-Philibert de Pingon (1525–1582) en est la figure connue. Socle de terrain : secrétaires-notaires, Malte La Motte 1548–49, Foras. Mémoire d’ancienneté : généalogie officielle Aix / Henry 1225 (Guichenon 27-23, arrêt 1779) — **conservée**. Pignone de Naples : dossier parallèle (BnF DB 524 ≠ DB 525 Pingon/Pingone).
 
 En 1773, Aimé-Vincent-Gaspard de Pingon, comte de Sallenôves, se marie encore comme seigneur de Pingon, de Marlioz et de Prangin. Le détail est dans l’inventaire du fonds Rhône. Gaspard de Pingon, né en 1718, chanoine-comte de Lyon, gagne la Savoie en décembre 1790. Le fonds s’arrête ensuite, vers 1790. La maison sort des catalogues de noblesse subsistante. Que ce soit une extinction en mâles ou un simple silence documentaire, plus personne n’instruit cette maison au sens de l’ANF.
 
