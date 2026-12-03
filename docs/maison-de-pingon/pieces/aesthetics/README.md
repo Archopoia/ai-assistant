@@ -15,3 +15,7 @@ Dig 3 déc. 2026 ~13h (Europe/Paris). Catalogue narratif : [`../sources/esthetiq
 | `casa-pingone1-torino.jpg` | Idem, autre vue | Commons | Emmanuel-Philibert |
 | `maison-pingon-annecy-1.jpg` | Maison Pingon, Annecy | Commons CC BY-SA | Homonymie / urbain Annecy |
 | `maison-pingon-annecy-2.jpg` | Idem | Commons | Homonymie / urbain Annecy |
+| `blasonario-pingon.JPG` | Planche Blasonario — armes antiques (fasce d’or) | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) | Maison (Filiberto) |
+| `blasonario-pingonc.JPG` | Planche Blasonario — barons de Cusy (pointes) | Appendices6 | Pingon-Cusy ; Beroldus 1582 |
+| `blasonario-pingonc1.jpg` | Planche Blasonario — écartelé antique / Cusy | Appendices6 · SDF | Jacques Sylvestre 1689 |
+| `blasonario-pingonebologna.JPG` | Planche Blasonario — sautoir + chef SS. M. & L. | Appendices6 | Charles Emmanuel 1589 |
