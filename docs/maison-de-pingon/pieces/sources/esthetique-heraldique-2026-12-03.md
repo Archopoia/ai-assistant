@@ -105,8 +105,9 @@ Libraires et notices lient à la maison savoyarde (sans acte dans ce dig) :
 |----------|------------|--------|
 | **Pierre-Joseph de Pingon** (†1988) | Ingénieur Arts et Métiers ; brevets grues / engins ; bureau Annecy ; Mécalac 1975 | [grutiers.net](https://www.grutiers.net/les-fabricants-par-pays/pingon/) ; PDF kran-info |
 | **Jean de Pingon** (°1952 Annecy) | Écrivain (*Bérold*) ; Ligue savoisienne ; négatifs BGE oct. 1995 (Winteregg) ; reportage INA 29 III 1996 | WP / Academic ; [BGE Iconographie](https://www.bge-geneve.ch/iconographie/fonds/wint-fonds-datelier-de-daniel-winteregg/wint-n-negatifs/wint-n-24-classeur-de-negatifs-49) ; mediaclip INA |
-| **Pierre de Pingon °1952** | chercheur indépendant ; TCD 2022 / Peter Lang 2026 | Déjà au journal — **autre** Pierre que Pierre-Joseph |
-| **Hugues de Pingon** | Lead GD / Discording Tales | Carte `hugues` ; fils de Claude |
+| **Pierre de Pingon °1952** | chercheur indépendant | Déjà au journal — **autre** Pierre que Pierre-Joseph |
+| **Hugues de Pingon** | Lead GD / Discording Tales | Carte `hugues` ; fils de Jean |
+| **Laureline de Pingon** | — | Carte `laureline` ; fille de Jean (premier mariage) |
 
 Esthétique moderne : logo / engins Mécalac et grues Pingon = **industrie**, pas héraldique. Ne pas mélanger avec l’écu azur/or sauf filiation prouvée.
 
