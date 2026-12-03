@@ -50,7 +50,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 |------|------|
 | `monographie.html` | Récit (tabs Savoie / Aranc). Anchors: `#antiquite`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#anf`, … |
 | `arbre.html` | Canvas pan/zoom, all lines |
-| `personnes.html` | Annuaire ↔ `arbre.html#id` |
+| `personnes.html` | Annuaire ↔ `arbre.html#id`. Right-hand fiche (`#people-detail`) sticks under the header while the roster scrolls — do not put `overflow: hidden` back on `.people-app` (pins the fiche to the list). |
 | `preuves.html` | Gallery — `panels` must include every tab (`geneanet`, `methode`, `armoiries`, …) |
 | `recherche.html` | **Archive** searchable (dig journal + Pignone + esthétique + OCR) |
 | `REGLE-ARCHIVES.md` | Permanent archive rule |

@@ -795,28 +795,42 @@ main > h3,
   display: grid;
   grid-template-columns: 1fr min(380px, 40vw);
   gap: 0;
+  align-items: start;
   min-height: calc(100vh - 8rem);
   border: 1px solid var(--rule);
   border-radius: 14px;
-  overflow: hidden;
   background: var(--surface);
   box-shadow: var(--shadow);
 }
-@media (max-width: 920px) {
-  .people-app { grid-template-columns: 1fr; min-height: auto; }
-  .people-detail { border-top: 1px solid var(--rule); max-height: 48vh; }
-}
 .people-list {
-  overflow: auto;
+  overflow: hidden;
   padding: 1rem 1.1rem 1.5rem;
+  border-radius: 13px 0 0 13px;
   background:
     linear-gradient(180deg, rgba(247, 248, 252, 0.95), rgba(238, 241, 247, 0.65));
 }
 .people-detail {
+  position: sticky;
+  top: 4.75rem;
+  align-self: start;
+  max-height: calc(100vh - 5.75rem);
   overflow: auto;
   padding: 1.1rem 1.15rem 1.6rem;
   border-left: 1px solid var(--rule);
+  border-radius: 0 13px 13px 0;
   background: #fbfcfe;
+}
+@media (max-width: 920px) {
+  .people-app { grid-template-columns: 1fr; min-height: auto; }
+  .people-list { border-radius: 13px 13px 0 0; }
+  .people-detail {
+    position: static;
+    top: auto;
+    max-height: none;
+    border-top: 1px solid var(--rule);
+    border-left: 0;
+    border-radius: 0 0 13px 13px;
+  }
 }
 .people-detail .empty, .people-list .empty {
   color: var(--muted);
