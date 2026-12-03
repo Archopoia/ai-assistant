@@ -1,12 +1,13 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~16h45 (Europe/Paris) — merge Blasonario Appendices6 + Pinget digs.
+Mise à jour : 3 déc. 2026, ~16h55 (Europe/Paris) — souche Aix Equessery/Germi + Blasonario Appendices6.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
-| Arrêt Turin 19 I 1779 | [IA VEAE082423](https://archive.org/details/VEAE082423) | [`arret-1779-extraits.md`](arret-1779-extraits.md). Aranc mène à Dôle. Michel est chapelain en 1457 |
+| Equessery 1332 + Germi 1337 (carte) | Arrêt 1779 + AD13 30x E / AST | [`ad13-equessery-1332-germi-1337-map.md`](ad13-equessery-1332-germi-1337-map.md) · OCR [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arret-1779-equessery-germi-ocr.txt). Originaux salle |
+| Arrêt Turin 19 I 1779 | [IA VEAE082423](https://archive.org/details/VEAE082423) | [`arret-1779-extraits.md`](arret-1779-extraits.md). Souche Aix + Aranc → Dôle. Michel chapelain 1457 |
 | Perrillat 2018 | [HAL hal-04916109](https://hal.science/hal-04916109/document) | [`perrillat-2018-note.md`](perrillat-2018-note.md) |
 | Cadette Dôle / Étrepigney 1698 | Inventaire AD Rhône 1E2328 + arrêt | [`dole-etrepigney-note.md`](dole-etrepigney-note.md) |
 | Vieu 1725 lacune AD | FranceGenWeb commune | [`vieu-1725-lacune-note.md`](vieu-1725-lacune-note.md) |
@@ -19,7 +20,7 @@ Mise à jour : 3 déc. 2026, ~16h45 (Europe/Paris) — merge Blasonario Appendic
 | Falletans 1749 | AD Jura `3E/383` | Jeanne épouse Lance. À colliger (voir la note Dôle) |
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md). C.F. Depingon, écuyer. J.B., juge de paix |
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
-| Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Non lu. 1819 contre 1823 |
+| Foras IV *de Pingon* (side note) | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Adversaire / hors ligne. 1819 vs 1823 |
 | Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Fils à Aranc : Antoine (1424), Benoît fils de Claude (sans année). Vue 30 : Joseph pigoz, sans père. Pont non fait |
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
@@ -33,7 +34,7 @@ Mise à jour : 3 déc. 2026, ~16h45 (Europe/Paris) — merge Blasonario Appendic
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 | Abbé Pingon testament 1767 | AD 21 `B 12140` | [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md). Legs école à Arrens-en-Bugey (= Aranc) |
-| Thèse connective Bugey | Foras + arrêt + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Cusy ← Pierre ← Aranc ; Aix = mémoire 27-23 conservée |
+| Thèse connective Bugey | Arrêt + Equessery/Germi + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Souche Aix ; bras Aranc → Cusy ; Foras = side note |
 | BnF Ulysse Robert (store) | manuscrits@bnf.fr | [`bnf-cabinet-titres-pingon-ulysse-robert.md`](bnf-cabinet-titres-pingon-ulysse-robert.md) |
 | Preuves always-fill | règle agent | [`pingon-preuves-always-fill.md`](pingon-preuves-always-fill.md) |
 | Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) — 37 textes |

@@ -9,7 +9,7 @@ Il est loisible à **Gaspard Vincent de Pingon de Prangin** (ordre des Saints Ma
 ## Schéma agnatique que l’arrêt assume
 
 ```
-Bermond de Pingon (chevalier d’Aix, 1332)   [légende aixoise, critique Mareschal]
+Bermond de Pingon (chevalier d’Aix, 1332)   ← acte Equessery 23 VII 1332
 └── Pierre Ier  (= souche des deux cadettes, selon l’arrêt)
     ├── Jean  → branche Savoie / Prangin (= suppliants 1779, devenue « aînée » après extinction Aix ~1566/1600)
     │     └── … → Louis II → Emmanuel-Philibert → … → Gaspard / Gaspard-Vincent
@@ -19,6 +19,19 @@ Bermond de Pingon (chevalier d’Aix, 1332)   [légende aixoise, critique Maresc
 ```
 
 Pierre, secrétaire ducal, est **fils de Jean** et **neveu de François d’Aranc**.
+
+## Pièces aixoises citées / retenues (souche)
+
+| Date | Acte | Contenu utile |
+|------|------|----------------|
+| **23 VII 1332** | reconnaissance de fief (notaire **Guillaume Equeffery / Equessery**) | Jacques … → **noble Bermond de Pingon d’Aix en Provence** |
+| **9 I 1337** | vente (notaire **Jacquet Gérmi / Germi**) | Noble Jacquet d’Aix → **Alaface**, veuve de Bermond, mère et au nom de **Louis** et **Peyret** |
+| 23 XII 1337 | quittance (Bertrand Noble) | Vicaires Ste-Marie-Madeleine d’Aix → Alaface pour Louis & Peyret |
+| 7 III 1337 / vidimus 1572 | lettres Bohême | **Guillaume** archidiacre d’Orange, procureur général du roi de Bohême |
+| 4 XI 1352 | reconnaissance (Pierre De-Rosleto) | → **Pierre**, fils/héritier de Bermond ; tuteur de Bermond & Hugues (fils de Louis) |
+| 15 XI 1391 / 6 V … | reconnaissances (Pierre Sevequery) | → **Hugues de Pingon d’Aix** |
+
+OCR collationné : [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arret-1779-equessery-germi-ocr.txt). Carte AD13 / Turin : [`ad13-equessery-1332-germi-1337-map.md`](ad13-equessery-1332-germi-1337-map.md). Les originaux ne sont **pas** en ligne.
 
 ## Pièces Aranc citées / retenues
 
@@ -48,7 +61,9 @@ Pistes collatérales, qui ne sont pas une filiation. Charlotte PINGON est confir
 
 ## Usage pour la dig
 
-- Acte récognitif pour la **maison titrée**, sous réserve de la légende d’Aix.
+- Acte récognitif pour la **maison titrée** : souche **Aix** (Bermond 1332 → …) + cadettes Bugey / Savoie / Dôle.
+- Priorité salle : **originaux** Equessery 1332 et Germi 1337 (AD13 série **30x E** Aix ; copies AST Turin / carton 1E2328). Voir `ad13-equessery-1332-germi-1337-map.md`.
 - L’arrêt place la postérité de François d’Aranc à **Dôle**, pas chez les cultivateurs Pigoz restés à Aranc.
 - Pistes. Registres des Archives du Jura à Étrepigney, en 1698. État civil de Dole pour Augustin Charles, en 1779. Archives de la chapellenie d’Aranc et de Michel, en 1457. Lire en salle la « généalogie Dôle » de la cote 1E2328.
 - Olivier Gorse, AD 13, 2 décembre 2026. Les AD 13 n’ont pas cet arrêt. En 1779 la famille n’était plus du ressort de la Cour des comptes d’Aix. L’exemplaire en vente est l’original remis au destinataire, ou une copie reliée faite ensuite. Les actes provençaux qu’il cite, avec date et notaire, sont la seule suite à Marseille. Voir `ad13-gorse-2026-12-02.md`.
+- Foras / Mareschal : notes adversaires hors ligne — **pas** le cadre de lecture de l’arrêt.
