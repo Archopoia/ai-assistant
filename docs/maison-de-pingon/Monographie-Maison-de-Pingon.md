@@ -27,7 +27,7 @@ Louis II de Pingon meurt en 1539. Il est secrétaire ducal, bourgeois de Chambé
 
 ## Ce que disent les preuves de Malte (1548–1549)
 
-Quand le frère d’Antoine (ou plutôt Antoine lui-même, jeune écuyer) veut entrer chez les chevaliers de Saint-Jean, on ouvre une enquête classique. Le chapitre se tient à Lyon le 1er juin 1548. L’enquête se tient à Rumilly le 8 mai 1549. Des gentilshommes savoyards témoignent sous serment.
+Quand le frère d’Antoine (ou plutôt Antoine lui-même, jeune écuyer) veut entrer chez les chevaliers de Saint-Jean, on ouvre une enquête classique. Le chapitre se tient à Lyon le 1er juin 1548. L’enquête se tient à Rumilly le 8 mai 1549. Des gentilshommes savoisiens témoignent sous serment.
 
 Ils disent tous à peu près la même chose.
 
@@ -62,7 +62,7 @@ Elle commence fort. « La maison de Pingon est originaire de Provence. » Le pre
 
 On y trouve aussi **Guillaume de Pingon**. On le dit originaire d’Aix, grand chancelier du roi de Bohême, archidiacre d’Orange, et même chancelier de **Robert** à Naples. Les renvois vont à Nostradamus et aux archives de Cusy et de Nice.
 
-Puis on arrive aux gens qu’on connaît mieux. Louys II. Le château de Pingon. **Philibert, baron de Cusy**. Le contrat d’Aix de **1566**, où les Savoyards se font associer aux héritages des « Pingons de Provence » éteints, et reprennent les armes pleines. Ensuite Bérard, Aymé, les branches d’Annecy, de Tarentaise, de Prangin, et les autres.
+Puis on arrive aux gens qu’on connaît mieux. Louys II. Le château de Pingon. **Philibert, baron de Cusy**. Le contrat d’Aix de **1566**, où les Savoisiens se font associer aux héritages des « Pingons de Provence » éteints, et reprennent les armes pleines. Ensuite Bérard, Aymé, les branches d’Annecy, de Tarentaise, de Prangin, et les autres.
 
 Tout ça lit comme l’histoire officielle de la maison — **à conserver**. La partie aixoise n’est pas dans les témoignages Malte 1548–49 (qui ancrent La Motte) ; Guichenon demande une **preuve littérale** du chancelierat de Guillaume ; la réponse cite la carte en parchemin, l’inventaire de Cusy et Nostradamus. Pièces à colliger, pas à effacer du récit.
 
@@ -74,7 +74,7 @@ Une fois Filiberto installé à Cusy, la famille se déploie.
 
 - **Barons de Cusy.** Philibert, puis Bérard (mort en 1624, tombeau à la Quaille), puis Aymé (mort en 1649, inhumé à Cusy, chapelle Saint-Georges, marié à Suzanne de Montmayeur), puis Jacques et les suivants.
 - **Annecy.** Antoine François, capitaine, sergent-major, mort en 1662, enterré à Saint-Dominique d’Annecy. Il a beaucoup d’enfants, dont des religieuses.
-- **Tarentaise et Moustier**, **château de Pingon et La Motte**, **Prangin**. D’autres rameaux, toujours dans l’orbite savoyarde et piémontaise.
+- **Tarentaise et Moustier**, **château de Pingon et La Motte**, **Prangin**. D’autres rameaux, toujours dans l’orbite savoisienne et piémontaise.
 
 On a aussi des chevaliers de Rhodes, ou de Malte, dans la tradition familiale. Antoine, au milieu du XVIe siècle. Amad, mort à Rhodes en 1463, et Nicol. Ceux-là ne tiennent souvent que sur la fameuse carte en parchemin.
 
@@ -127,7 +127,7 @@ Mais pour l’essentiel, le portrait est déjà net.
 
 ## Portrait final
 
-Les **de Pingon** sont une famille savoyarde de notaires, devenus seigneurs de Pingon, à La Motte, puis barons de Cusy, très liés à la cour ducale. Leur gloire intellectuelle, c’est Filiberto. Leur force intellectuelle, c’est Filiberto et l’arbre qu’il porte. La maison assume cette mémoire d’ancienneté. Le dossier Pignone de Naples reste parallèle — onomastique ouverte, pas fusionnée ici.
+Les **de Pingon** sont une famille savoisienne de notaires, devenus seigneurs de Pingon, à La Motte, puis barons de Cusy, très liés à la cour ducale. Leur gloire intellectuelle, c’est Filiberto. Leur force intellectuelle, c’est Filiberto et l’arbre qu’il porte. La maison assume cette mémoire d’ancienneté. Le dossier Pignone de Naples reste parallèle — onomastique ouverte, pas fusionnée ici.
 
 ---
 

@@ -13,7 +13,7 @@ Provence (Pigono / Pingon / « Pignone »)
         │
         ├── branche restée à Aix  → extinction (~Honorat / Magdeleine) → traité 11 VI 1566
         │                              ↓
-        │                         cadette savoyarde = de Pingon (La Motte / Cusy / Prangin)
+        │                         cadette savoisienne = de Pingon (La Motte / Cusy / Prangin)
         │
         └── branche partie avec Charles d’Anjou → Giacomo Campagnola dit Pignone
                      ↓
@@ -45,12 +45,12 @@ Pistes à colliger en salle (AD 13 / Aups) pour solidifier l’exhibit :
 ## Exhibit B — Acte de convention 1566 (Moréri + **arrêt 1779 OCR**)
 
 ### Moréri 1759
-Cadette savoyarde ; transport des armes pleines ; **Magdeleine** ; **11 juin 1566**.
+Cadette savoisienne ; transport des armes pleines ; **Magdeleine** ; **11 juin 1566**.
 
 ### Arrêt 1779 (PDF local, OCR) — upgrade majeur
 Filiberto passe par Aix ; la ligne aînée « s’est éteinte en **Magdalain de Pingon en 1566**, comme il en résulte de l’**Acte de convention** de la même année **Delfin Notaire** » ; armes aînées vues à **Saint-Dominique d’Aix** : *d’azur à la fasce d’or*.
 
-Dans la *Vita* latine jointe : chapelle Pingon chez les Dominicains ; titres reçus de la veuve de **Claude** ; **Honorat** fils de Claude mort ; deux sœurs ; clause d’**agnation** savoyarde dans les dernières volontés.
+Dans la *Vita* latine jointe : chapelle Pingon chez les Dominicains ; titres reçus de la veuve de **Claude** ; **Honorat** fils de Claude mort ; deux sœurs ; clause d’**agnation** savoisienne dans les dernières volontés.
 
 ### Notaire identifié
 **Balthasar Delphin Hupais** (Delphin / Delfin), notaire royal d’Aix **1564–1591** (anciennesfamillesdeprovence). Allié aux **Arbaud** (sa mère Louise Arbaud). C’est le candidat unique et daté pour l’acte 1566.
@@ -77,7 +77,7 @@ Nobiliaires napolitains (nobili-napoletani, Genmarenostrum, stemmadi) :
 - Armes : *d’azur à la fasce d’or* **+ cinq pigne d’or**
 
 **Sémantique parlante.** *Pigne* = pomme de pin en **provençal** (Académie : emprunt à *pinha*). Le sobriquet *Pignone* et les meubles héraldiques sont du même champ lexical provençal que *Pigono / Pingon*.  
-**Lecture advocacy :** les pigne napolitaines ne sont pas un ornement aléatoire ; elles **disent** Provence. La fasce d’or commune avec Pingon est alors lisible comme **armes de souche**, les pigne comme **brisure / parlante** du bras parti à Naples — ou comme armes pleines du sobriquet, la fasce nue savoyarde étant une simplification de cadet.
+**Lecture advocacy :** les pigne napolitaines ne sont pas un ornement aléatoire ; elles **disent** Provence. La fasce d’or commune avec Pingon est alors lisible comme **armes de souche**, les pigne comme **brisure / parlante** du bras parti à Naples — ou comme armes pleines du sobriquet, la fasce nue savoisienne étant une simplification de cadet.
 
 ---
 
