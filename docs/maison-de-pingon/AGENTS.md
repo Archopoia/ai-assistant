@@ -12,6 +12,7 @@ Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux — tree canvas shows **all** by default; Personnes lists all.
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html?view=pieces` tabs) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)
 6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive (Journal + Pièces si visuel) + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`. Nav label is **Archive** only (Preuves / Recherche merged).
+6b. **Toast « dernières recherches ».** Every dig / smart-merge that lands on `main` **must** rewrite `data/latest-changes.json` in the same commit: new unique `id`, ISO `at` (Europe/Paris offset), short `title`, 1–2 sentence `summary`, and `href` into Archive (or the touched page). The site-wide popup (`assets/site-ux.js`) reads only that file on refresh.
 7. **No outgoing email** unless the human explicitly asks.
 8. **Geneanet = pistes**, never sole proof — but keep and display every useful tree capture.
 9. **Git:** feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push, PR → merge `main` so GitHub Pages updates.
@@ -59,6 +60,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
 | `branches.html` | Branch map (all ensembles) |
 | `data/family.json` | Source of truth for people |
+| `data/latest-changes.json` | One-entry payload for the bottom-right refresh toast (update on every dig merge) |
 | `Dossier-ANF-Pingon.md` | ANF chemin (best case = branche restée à Aranc) |
 | `Monographie-Maison-de-Pingon.md` | Long-form synthesis (keep exhaustive) |
 | `pieces/aesthetics/` | Heraldic / aesthetic captures |
