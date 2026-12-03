@@ -20,6 +20,6 @@ Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les
 - Récit : `…/monographie.html`
 - Recherche : `…/recherche.html`
 
-## Verdict recherche (2026-12-01)
+## Verdict recherche (2026-12-03)
 
-La maison titrée est **originaire d’Aranc**, d’après les Archives du Rhône. Des nobles d’Aranc sont là dès **1424**. La lignée vivante est documentée depuis **1725**. **Il n’y a pas de pont agnatique** prouvé entre les deux.
+La maison titrée est **originaire d’Aranc**, d’après les Archives du Rhône. Des nobles d’Aranc sont là dès **1424**. La lignée vivante est documentée depuis **1725** (Geneanet ; actes à colliger). **Il n’y a pas de pont agnatique** prouvé entre les deux. Dig online du 3 décembre : même verdict — levier restant = salle (Rivat 1644, carton 1E2328, Foras IV, chapitre Pierre).

@@ -1,5 +1,7 @@
 # Chaîne agnatique — état de la preuve (2 déc. 2026, 13h50, Paris)
 
+> Addendum **3 déc. 2026 ~11h (Europe/Paris)** : dig online complet (OCR 1779, inventaire 1E2328, mails AD Rhône, TOC Peter Lang, REGAIN). **Toujours aucun acte père→fils 1424–1644.** Voir `dig-agnatique-online-2026-12-03.md`.
+
 Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
 
 ## Verdict
