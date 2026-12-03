@@ -19,6 +19,6 @@ Mise à jour : 3 déc. 2026 ~13h (Europe/Paris). Dig esthétique.
 - **Pignone (Naples)** : fasce + cinq pigne — homonymie / greffe, pas Bugey.
 - Dig large : [`esthetique-heraldique-2026-12-03.md`](esthetique-heraldique-2026-12-03.md).
 
-Sources secondaires : [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) ; [WP Armorial Savoie](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie) ; SVG Commons `Blason_famille_Pingon.svg` (CC BY-SA).
+Sources secondaires : [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) ; [WP Armorial Savoie](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie) ; [Blasonario Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) ; SVG Commons `Blason_famille_Pingon.svg` (CC BY-SA).
 
-Fichiers locaux : `../blason-pingon.png` (960×1056) · `../aesthetics/Blason_famille_Pingon.svg`. **À croiser** Foras IV p. 393–424 en salle (Rietstap : variante écartelée en sautoir — OCR non lu ici).
+Fichiers locaux : `../blason-pingon.png` (960×1056) · `../aesthetics/Blason_famille_Pingon.svg` · planches Blasonario `../aesthetics/blasonario-pingon*.JPG|jpg`. Fiche complète : [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md). **À croiser** Foras IV p. 393–424 en salle (Rietstap : variante écartelée en sautoir — OCR non lu ici).

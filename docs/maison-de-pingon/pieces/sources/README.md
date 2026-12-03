@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~16h40 (Europe/Paris) — Pinget + AD13/AD73/Gros.
+Mise à jour : 3 déc. 2026, ~16h45 (Europe/Paris) — merge Blasonario Appendices6 + Pinget digs.
 
 ## Colligés (notes dans ce dossier)
 
@@ -52,6 +52,7 @@ Mise à jour : 3 déc. 2026, ~16h40 (Europe/Paris) — Pinget + AD13/AD73/Gros.
 | Memorie Pingon 1792 | IA TO0E047504 | [`dig-memorie-pingon-1792-2026-12-03.md`](dig-memorie-pingon-1792-2026-12-03.md) · OCR [`extraits/memorie-pingon-1792-antiquite-ocr.txt`](extraits/memorie-pingon-1792-antiquite-ocr.txt) |
 | Dig 1566 + Nostredame | Arrêt OCR + Google Books | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md) · crops [`nostredame-1614/`](nostredame-1614/) · OCR [`extraits/`](extraits/) |
 | Esthétique / héraldique 3 déc. 2026 | Armorial, Lochieu, Dupra, médaille, Pignone, Mécalac | [`esthetique-heraldique-2026-12-03.md`](esthetique-heraldique-2026-12-03.md) · `../aesthetics/` |
+| Blasonario Appendices6 — Pingon | [blasonariosubalpino.it](https://www.blasonariosubalpino.it/Appendices6.html) | [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) · HTML [`extraits/blasonario-appendices6-pingon.html`](extraits/blasonario-appendices6-pingon.html) · 4 planches `../aesthetics/blasonario-*` |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` — exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
