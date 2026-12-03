@@ -672,8 +672,69 @@
             .join("")}</ul>`
         : "";
 
+    const hrefOf = (url) => {
+      if (!url) return null;
+      if (/^https?:\/\//i.test(url) || url.startsWith("mailto:")) return url;
+      return url; // relative to site root pages (arbre.html → pieces/…)
+    };
+
+    const sourceHtml = (sources) => {
+      if (!sources || !sources.length) return "";
+      const items = sources
+        .map((s) => {
+          if (typeof s === "string") return `<li>${escapeHtml(s)}</li>`;
+          const label = escapeHtml(s.label || s.title || "Source");
+          const kind = s.kind ? `<span class="src-kind">${escapeHtml(s.kind)}</span>` : "";
+          const url = hrefOf(s.url);
+          if (url) {
+            return `<li>${kind}<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a></li>`;
+          }
+          return `<li>${kind}${label}</li>`;
+        })
+        .join("");
+      return `<p class="section-title">Sources</p><ul class="source-list">${items}</ul>`;
+    };
+
+    const mediaHtml = (media) => {
+      if (!media || !media.length) return "";
+      const figs = media
+        .map((m) => {
+          const src = escapeHtml(hrefOf(m.src) || "");
+          const cap = escapeHtml(m.caption || "");
+          const credit = m.credit ? `<span class="media-credit">${escapeHtml(m.credit)}</span>` : "";
+          const link = m.url
+            ? `<a href="${escapeHtml(hrefOf(m.url))}" target="_blank" rel="noopener noreferrer">source</a>`
+            : "";
+          return `<figure class="drawer-media"><img src="${src}" alt="${cap}" loading="lazy" /><figcaption>${cap}${credit ? " · " + credit : ""}${link ? " · " + link : ""}</figcaption></figure>`;
+        })
+        .join("");
+      return `<p class="section-title">Portraits &amp; lieux</p><div class="drawer-media-grid">${figs}</div>`;
+    };
+
+    const linkListHtml = (items, title) => {
+      if (!items || !items.length) return "";
+      const lis = items
+        .map((it) => {
+          const label = escapeHtml(it.label || it.title || "Lien");
+          const kind = it.kind ? `<span class="src-kind">${escapeHtml(it.kind)}</span>` : "";
+          const extra = [it.place, it.note].filter(Boolean).map(escapeHtml).join(" — ");
+          const url = hrefOf(it.url);
+          const head = url
+            ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`
+            : label;
+          return `<li>${kind}${head}${extra ? `<span class="link-note"> — ${extra}</span>` : ""}</li>`;
+        })
+        .join("");
+      return `<p class="section-title">${title}</p><ul class="source-list">${lis}</ul>`;
+    };
+
+    const occupation = p.occupation
+      ? `<p class="drawer-occupation">${escapeHtml(p.occupation)}</p>`
+      : "";
+
     drawer.innerHTML = `
       <h2>${escapeHtml(displayName(p))}</h2>
+      ${occupation}
       <div class="pill-list">
         <span class="pill">${escapeHtml(branchOf(p.branch))}</span>
         ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`).join("")}
@@ -684,12 +745,17 @@
       ${conflictHtml}
       <p class="section-title">Notice</p>
       <p>${escapeHtml(p.summary || "Pas encore de notice.")}</p>
+      ${mediaHtml(p.media)}
       ${rel(parents, "Parents")}
       ${rel(spouses, "Union")}
       ${rel(children, "Enfants")}
-      ${(p.sources || []).length ? `<p class="section-title">Sources</p><p>${escapeHtml(p.sources.join(" · "))}</p>` : ""}
+      ${linkListHtml(p.possessions, "Maisons &amp; possessions")}
+      ${linkListHtml(p.companies, "Entreprises")}
+      ${linkListHtml(p.links, "Articles, wikis &amp; PDF")}
+      ${sourceHtml(p.sources)}
       <div class="btn-row">
         <a class="btn btn-ghost" href="preuves.html">Voir les pièces</a>
+        <a class="btn btn-ghost" href="recherche.html#dossiers-membres">Archive dossiers</a>
         <a class="btn btn-ghost" href="monographie.html">Lire la monographie</a>
       </div>
     `;

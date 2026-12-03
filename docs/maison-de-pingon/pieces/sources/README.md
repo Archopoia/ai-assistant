@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~13 h 30 (Europe/Paris).
+Mise à jour : 3 déc. 2026, ~13 h 00 (Europe/Paris).
 
 ## Colligés (notes dans ce dossier)
 
@@ -37,6 +37,7 @@ Mise à jour : 3 déc. 2026, ~13 h 30 (Europe/Paris).
 | Pignone del Carretto ↔ Pingon | Nobiliaires Naples + Treccani + Malte 1548–49 + Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md). Verdict critique : pas d’agnation fermée |
 | Plaidoyer connexion (advocacy) | Moréri 1759, traité 1566, arrêt 1779, Pigono=Pingon, nobiliaires Naples | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md). Meilleur dossier **pour** le lien |
 | Dig 1566 + Nostredame / Guillaume | Arrêt 1779 + Nostredame 1614 + Guichenon + Delphin Hupais | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md). Convention **Delfin** 1566 ; **Nostredame p.360** = chancelier de Robert à Naples ; crops [`nostredame-1614/`](nostredame-1614/) |
+| Dossiers membres (wikis / portraits / maisons / entreprises / presse) | Commons Dupra + Sindon ; WP/Treccani Filiberto ; Mécalac/Transcâble ; Ligue savoisienne ; Le Progrès Aranc | [`dig-membres-dossiers-2026-12-03.md`](dig-membres-dossiers-2026-12-03.md) · médias [`../media/members/`](../media/members/) · PDF [`members/`](members/) · cartes `data/family.json` |
 | Extraits OCR / textes cités | Moréri, arrêt 1779, Guichenon, Artefeuil, Lainé, inventaire Guichenon | [`extraits/`](extraits/) — toujours avec en-tête de citation |
 | Règle archives (site) | — | [`../../REGLE-ARCHIVES.md`](../../REGLE-ARCHIVES.md) · [`../../AGENTS.md`](../../AGENTS.md) · archive = `recherche.html` |
 
