@@ -689,6 +689,7 @@
       ${rel(children, "Enfants")}
       ${(p.sources || []).length ? `<p class="section-title">Sources</p><p>${escapeHtml(p.sources.join(" · "))}</p>` : ""}
       <div class="btn-row">
+        <a class="btn" href="personnes.html#${escapeHtml(p.id)}">Fiche personnes</a>
         <a class="btn btn-ghost" href="preuves.html">Voir les pièces</a>
         <a class="btn btn-ghost" href="monographie.html">Lire la monographie</a>
       </div>
