@@ -187,6 +187,7 @@
         </div>
       </article>
     `;
+    detailEl.scrollTop = 0;
 
     detailEl.querySelectorAll("[data-goto]").forEach((a) => {
       a.addEventListener("click", (ev) => {

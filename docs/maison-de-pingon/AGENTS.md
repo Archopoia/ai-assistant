@@ -85,6 +85,8 @@ Do not restyle. `assets/site.css` is the heraldic azure / or / argent layout. Do
 
 `#ligne-datee` is filled from `focusLine`. An absent date must render as absent. Do not invent a year to fill a gap.
 
+On Personnes, `#people-detail` stays beside the roster while the page scrolls (`position: sticky` on the aside, `align-items: start` on `.people-app`). Do not put `overflow: hidden` back on `.people-app`: that pins the fiche to the top of the list and hides it once the reader has scrolled.
+
 ### Anchors that must keep working
 
 Récit, Savoie tab (`inSavoie`): `#savoie`, `#medieval`, `#savoy`, `#pignone`, `#dole`.
