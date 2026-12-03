@@ -34,6 +34,7 @@ Mise à jour : 3 déc. 2026, ~13 h 30 (Europe/Paris).
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 | Abbé Pingon testament 1767 | AD 21 `B 12140` | [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md). Legs école à Arrens-en-Bugey (= Aranc) |
+| Thèse connective Bugey | Foras + arrêt + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Cusy ← Pierre ← Aranc ; Pingone/Aix = greffe |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
