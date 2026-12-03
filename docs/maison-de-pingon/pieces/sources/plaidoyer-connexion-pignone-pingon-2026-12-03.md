@@ -20,7 +20,7 @@ Provence (Pigono / Pingon / « Pignone »)
                Pignone de Naples → × Del Carretto 1580 → Pignone del Carretto
 ```
 
-Le **pont narratif** entre les deux bras : **Guillaume de Pingon**, dit grand chancelier du roi **Robert** de Naples (tradition Guichenon / arrêt 1779 / Clagahé).
+Le **pont narratif** entre les deux bras : **Guillaume de Pingon** d’Aix, archidiacre d’Orange, dit **grand chancelier de Robert à Naples** par **Nostredame 1614 p.360** (confirmé partiellement Orange/Bohême par Guichenon + arrêt 1779).
 
 Le double cognome **del Carretto** n’est pas le lien Pingon : c’est l’étiquette moderne sous laquelle survit le bras napolitain. Prouver Pingon ↔ **Pignone** prouve Pingon ↔ **Pignone del Carretto**.
 
@@ -42,31 +42,29 @@ Pistes à colliger en salle (AD 13 / Aups) pour solidifier l’exhibit :
 
 ---
 
-## Exhibit B — Traité d’armes du 11 juin 1566 (Moréri 1759)
+## Exhibit B — Acte de convention 1566 (Moréri + **arrêt 1779 OCR**)
 
-*Le grand dictionnaire historique* (éd. 1759, art. Pingon, Wikisource) affirme, d’après « Mém. remis par la famille » :
+### Moréri 1759
+Cadette savoyarde ; transport des armes pleines ; **Magdeleine** ; **11 juin 1566**.
 
-1. La maison de Pingon en Savoie est la **branche cadette** de celle de Pingon d’Aix.
-2. Mêmes armes de base : *fasce d’or en champ d’azur*.
-3. À l’extinction de la ligne aînée, **Magdeleine de Pingon**, « chevalier », résident à Aix, remet le droit aux armes **pleines** aux Savoyards.
-4. Date : **traité du 11 juin 1566**.
+### Arrêt 1779 (PDF local, OCR) — upgrade majeur
+Filiberto passe par Aix ; la ligne aînée « s’est éteinte en **Magdalain de Pingon en 1566**, comme il en résulte de l’**Acte de convention** de la même année **Delfin Notaire** » ; armes aînées vues à **Saint-Dominique d’Aix** : *d’azur à la fasce d’or*.
 
-**Lecture advocacy :** c’est un **acte d’agnation héraldique** Aix → Savoie, contemporain de Filiberto. S’il existe encore (Cusy / AD 13 / inventaires familiaux), c’est la pièce maîtresse du bras Aix–Savoie.  
-**État :** cité ; original **non retrouvé** ici. Priorité absolue de chasse.
+Dans la *Vita* latine jointe : chapelle Pingon chez les Dominicains ; titres reçus de la veuve de **Claude** ; **Honorat** fils de Claude mort ; deux sœurs ; clause d’**agnation** savoyarde dans les dernières volontés.
+
+### Notaire identifié
+**Balthasar Delphin Hupais** (Delphin / Delfin), notaire royal d’Aix **1564–1591** (anciennesfamillesdeprovence). Allié aux **Arbaud** (sa mère Louise Arbaud). C’est le candidat unique et daté pour l’acte 1566.
+
+**État :** plus une date orpheline — **année + convention + notaire + extinction nominative** dans un arrêt d’État. Original Delfin encore à tirer aux AD 13. Détail : [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md).
 
 ---
 
 ## Exhibit C — Arrêt de Turin, 19 janvier 1779 (acte d’État)
 
 La Chambre des comptes du roi de Sardaigne autorise Prangin / Lyon (puis Dôle) à porter les armes pleines de la maison « **originaire de la ville d’Aix en Provence** ».  
-Descriptions de l’édition originale (Clagahé, Montolieu, Saffroy 47512) énumèrent parmi les ancêtres :
+L’OCR du PDF imprime surtout Aix + Magdalain 1566 + Guillaume **Orange/Bohême**. Les notices libraires (Clagahé) ajoutent « Guillaume, grand chancelier du roy Robert de Naples » — formulation qui vient **de Nostredame p.360**, pas du corps OCR de l’arrêt.
 
-- Pierre, consul / recteur d’Aix  
-- **Guillaume, grand chancelier du roy Robert de Naples**  
-- Henry, gouverneur de Valence et Die pour Amé de Savoie  
-- François d’Aranc, etc.
-
-**Lecture advocacy :** un tribunal souverain a **reçu** la généalogie Aix + le personnage « Naples ». Ce n’est pas une preuve critique moderne, mais c’est une **reconnaissance institutionnelle** utilisable dans un plaidoyer (puis à corroborer par les registres angevins).
+**Lecture advocacy :** tribunal souverain = reconnaissance **Aix**. Le personnage Naples est maintenant **colligé en primaire historiographique 1614** (pas seulement blurb).
 
 ---
 
@@ -83,19 +81,29 @@ Nobiliaires napolitains (nobili-napoletani, Genmarenostrum, stemmadi) :
 
 ---
 
-## Exhibit E — Pont « Guillaume / Robert de Naples »
+## Exhibit E — Guillaume / Guilhem (Nostredame 1614 **+** Guichenon **+** arrêt)
 
-Trois traditions convergent sur un Pingon au service du roi Robert (Naples / Provence angevine) :
+### Nostredame 1614 p.360 (Google Books `uErLFTZ_ThEC`) — pièce maîtresse
 
-| Source | Formulation |
-|--------|-------------|
-| Guichenon H 97 (27-23) | Guillaume, chancelier de Bohême, archidiacre d’Orange, chancelier de Robert à Naples (via Nostradame) |
-| Arrêt 1779 / notices de vente | Guillaume, grand chancelier du roy Robert de Naples |
-| Clagahé (catalogue) | Même formulation dans le résumé de l’édition 1779 |
+> Guillaume de Pingon, **originaire d’Aix**, pancartes consulaires ; Archidiacre d’Orenge ; **« grand Chancelier de Robert à Naples »** ; puis du Roy d’**Hongrie**.
 
-**Lecture advocacy :** si Guillaume est réel dans les registres de la chancellerie angevine / provençale, il **situe** le lignage Pingon/Pigono dans le même appareil d’État que celui qui produit les milites provençaux passés à Naples (dont Campagnola/Pignone). Même s’il n’est pas l’ancêtre direct de Giacomo, il prouve la **circulation** du nom dans le vivier angevin.
+Même homme p.341 : **Guilhem** de Pingon, Archidiacre d’Orenge (cercle Thoronet, ~1340).  
+Crops : [`nostredame-1614/`](nostredame-1614/).
 
-**À chercher :** registres de Robert d’Anjou ; Nostradamus *Histoire de Provence* (folia cités) ; inventaire Cusy mentionné par Guichenon.
+### Guichenon (IA) — Bohême 1333
+Guillaume, Archidiacre d’Orange, **Chancelier du roi de Bohême**, ambassadeur pour le mariage Luxembourg–Savoie (articles 1333).
+
+### Arrêt 1779 — même office diplomatique
+Lettres du roi de **Bohême** : Guillaume, archidiacre d’**Aurenge**, **procureur général** pour négocier avec Savoie. Pas de « Naples » dans l’OCR.
+
+### Pont Aix → Piémont déjà chez Nostredame
+p.560 / p.618 : **Jean** de Pingon, secrétaire-archivaire de **Yolande** ; descendance « en **Piedmont** ».  
+p.219 : **Pierre** consul d’Aix sous **Charles Ier d’Anjou** (~1256) — même horizon que Campagnola/Pignone.
+
+### Arbaud ≠ collage
+p.561 = Arbaud (Baumettes), pas Pingon. Barthélémi d’Arbaud = autre « chancelier de Robert » (Artefeuil). Deux notices distinctes dans Nostredame.
+
+**Lecture advocacy :** la tradition Naples n’est plus un blurb libraire — elle a une **source 1614**. Orange+Bohême est **triple** (Nostredame titre Orange + Guichenon + arrêt). Le maillon encore ouvert = **registre de chancellerie** de Robert.
 
 ---
 
@@ -121,12 +129,12 @@ Donc : **prouver Pignone ↔ Pingon = prouver Pignone del Carretto ↔ Pingon.**
 
 ## Chaîne de preuves encore manquantes (ordre de chasse)
 
-1. **Original du traité 11 VI 1566** (Magdeleine de Pingon, Aix → Philibert / Louis). Cusy, AD 13, fonds Rhône 1E2328 annexes, AST Turin.
-2. **Actes Aix** Pigono/Pingon XIVe–XVIe (consuls, Bermond, Honorat, Magdeleine) — Haitzé, Artefeuil, Lainé, minutes Mayol.
-3. **Chancellerie de Robert** : occurrence de Guillaume Pingon / Pigono / Pignon.
-4. **Registres angevins** : Giacomo Campagnola — toponyme d’origine exact (quelle Campagnola ? Provence ? Italie du Nord ?) ; toute mention Pigono/Pingon.
-5. **Comparaison héraldique primaire** : blasons Pigono d’Aix avant 1566 vs Pignone Libro d’Oro vs Pingon Malte.
-6. **Y-DNA** (long shot) : porteurs Pingon vivants vs collatéraux Pignone encore testables.
+1. **Minutes Delphin Hupais 1566** (convention Magdalain) — AD 13 ; jour Moréri 11 VI à croiser.
+2. **Chancellerie de Robert** : colliger Nostredame p.360 (Guillaume Pingon) dans les registres angevins / Naples.
+3. **Fonds Guichenon inventoriés** : « Preuves / Mémoires / Gen. de la maison de Pingon ».
+4. **Toponyme Campagnola** + actes Giacomo ; parallèle avec Pierre consul Aix ~1256.
+5. **Comparaison héraldique primaire** : armes Pigono d’Aix avant 1566 vs Pignone vs Pingon Malte.
+6. **Y-DNA** (long shot).
 
 ---
 
@@ -135,13 +143,14 @@ Donc : **prouver Pignone ↔ Pingon = prouver Pignone del Carretto ↔ Pingon.**
 | Maillon | Force actuelle | Commentaire |
 |---------|----------------|-------------|
 | Pigono = Pingon en Provence | **Forte** | Nobiliaires écrivent « ou » |
-| Aix → Savoie (1566 / 1779) | **Moyenne+** | Tradition + acte d’État ; original 1566 manquant |
-| Provence → Naples (Campagnola) | **Moyenne** | Consensus nobiliaire ; pas encore croisé aux registres |
-| Guillaume / Robert | **Faible→moyenne** | Répété, non colligé en primaire |
+| Aix → Savoie (1566 / 1779) | **Forte−** | Arrêt + Delfin/Delphin Hupais ; minutes 1566 manquantes |
+| Aix Pingon XIIIe–XVe (Nostredame + Lainé) | **Forte** | Pierre consul ~1256 ; Bermond ; Jean Yolande→Piémont ; Antoinette 1439 |
+| Guillaume Aix / Orange / Naples | **Forte−** | Nostredame p.360 explicite ; Orange+Bohême = Guichenon+arrêt ; chancellerie Robert encore à colliger |
+| Provence → Naples (Campagnola) | **Moyenne** | Consensus nobiliaire ; parallèle chronologique avec Pierre consul sous Charles Ier |
 | Pingon ↔ Pignone père→fils | **Non fermé** | C’est le but ; aucun acte trouvé |
 | Pingon ↔ del Carretto direct | **Nulle** | Lien seulement via Pignone |
 
-**État du plaidoyer :** on peut déjà plaider une **communauté d’origine provençale plausible** et une **reconnaissance Aix–Savoie**. On ne peut pas encore produire l’acte père→fils jusqu’à Pignone del Carretto. La prochaine pièce qui ferait basculer le dossier : **le traité de 1566** ou un **Guillaume** dans les rôles de Robert.
+**État du plaidoyer :** Aix–Savoie **et** Guillaume Naples sont maintenant **sourcés**. Le saut agnatique vers **Pignone del Carretto** reste ouvert. Prochaines pièces : **minutes Delfin 1566** ; **registre Robert** ; toponyme Campagnola.
 
 ---
 
@@ -152,6 +161,10 @@ Donc : **prouver Pignone ↔ Pingon = prouver Pignone del Carretto ↔ Pingon.**
 - https://librairie-ancienne-clagahe.fr/livre/arret-de-la-royale-chambre-des-comptes-concernant-les-armoiries-de-la-maison-pingon-originaire-de-la-ville-daix-en-provence-en-date-du-19-janvier-1779/  
 - https://www.nobili-napoletani.it/Pignone.htm  
 - http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm  
-- Arrêt 1779 IA VEAE082423 / Gallica bpt6k1505128b  
-- Guichenon H 97 (Folia) ; notes locales `arret-1779-extraits.md`, `ad13-gorse-2026-12-02.md`  
-- Académie française, art. *pigne* (étymologie provençale)
+- Arrêt 1779 IA VEAE082423 / Gallica bpt6k1505128b + PDF local OCR  
+- Nostredame 1614 Google Books `uErLFTZ_ThEC` (crops `nostredame-1614/`) ; Gallica `bpt6k201041d`  
+- Guichenon *Histoire généalogique…* IA `gri_33125010872857` ; inventaire titres IA `inventairedesti00unkngoog`  
+- Lainé IA `archivesgnalogi03laingoog` ; Artefeuil IA `bub_gb_qaJYAAAAMAAJ`  
+- anciennesfamillesdeprovence : Delphin Hupais  
+- Dig : [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md)  
+- Académie française, art. *pigne*
