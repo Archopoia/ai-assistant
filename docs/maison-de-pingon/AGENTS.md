@@ -24,7 +24,7 @@ If a commit would remove text, people, or images from this site, **stop**. Archi
 |------|------|
 | `monographie.html` | Récit (tabs Savoie / Aranc) |
 | `arbre.html` | Canvas pan/zoom, all lines |
-| `personnes.html` | Annuaire ↔ `arbre.html#id` |
+| `personnes.html` | Annuaire ↔ `arbre.html#id`. The right-hand fiche (`#people-detail`) sticks under the header while the roster scrolls. Do not put `overflow: hidden` back on `.people-app` — that pins the fiche to the top of the list. |
 | `preuves.html` | Gallery of pièces |
 | `recherche.html` | **Archive** searchable (dig journal + Pignone + OCR) |
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
