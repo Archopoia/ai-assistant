@@ -7,7 +7,7 @@
 **On ne prouve pas une filiation agnatique.** Les sources primaires et la critique savante séparent trois (voire quatre) objets :
 
 1. **Pignone / Pignone del Carretto** — lignage napolitain (Seggio di Montagna), titres Oriolo / Alessandria / Lupara.
-2. **de Pingon / Pingone** — maison savoyarde (Aranc → La Motte / Chambéry → Cusy → Prangin / Dôle).
+2. **de Pingon / Pingone** — maison savoisienne (Aranc → La Motte / Chambéry → Cusy → Prangin / Dôle).
 3. **De Pigono d’Aix** — famille provençale sur laquelle Filiberto aurait greffé une antiquité (thèse Mareschal).
 4. *(optionnel)* **Homonymes** Pigon / Pignon / Pingon Mathieu Pigoz — onomastique locale, hors titres napolitains.
 
@@ -33,11 +33,11 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
 
 | Fait | Source | Portée |
 |------|--------|--------|
-| « de Ping » dans l’usage français = forme courte / parlée de **de Pingon** (maison savoyarde) | Dossier ANF ; monographie | Pas une autre famille documentée sous ce libellé |
-| Nom territorial : château / lieu de **Pingon**, paroisse de **La Motte** (La Motte-Servolex), mandement de Chambéry ; « De Pingon » vers **1522** | Preuves Malte 1548–49 ; Merlotti/Treccani ; Mareschal | Toponyme savoyard, pas Campagnola |
+| « de Ping » dans l’usage français = forme courte / parlée de **de Pingon** (maison savoisienne) | Dossier ANF ; monographie | Pas une autre famille documentée sous ce libellé |
+| Nom territorial : château / lieu de **Pingon**, paroisse de **La Motte** (La Motte-Servolex), mandement de Chambéry ; « De Pingon » vers **1522** | Preuves Malte 1548–49 ; Merlotti/Treccani ; Mareschal | Toponyme savoisien, pas Campagnola |
 | Branches documentées : Cusy (ext. 1819), Annecy, Tarentaise, Prangin/Sallenôves, Dôle, Aranc (vivante, particule 1789/1906) | Foras ; AD Rhône 1E2328–2397 ; arrêt 1779 ; Dossier ANF | Aucune branche « del Carretto » |
 
-**Aucune source primaire savoyarde** des preuves de 1548–49 ne cite Pignone, Naples, Campagnola ou Del Carretto.
+**Aucune source primaire savoisienne** des preuves de 1548–49 ne cite Pignone, Naples, Campagnola ou Del Carretto.
 
 ---
 
@@ -53,7 +53,7 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
    Récit « officiel » : Aix 1225, Henry, branche aînée provençale jusqu’à Honorat, association **1566**, Guillaume « chancelier de Naples » via Nostradame. **Aucune graphie Pignone ni Campagnola.** Guichenon lui-même exige une preuve littérale du chancelierat ; la réponse avoue carte et inventaire Cusy seulement.
 
 4. **Arrêt Chambre des comptes (Turin), 19 I 1779**  
-   Valide armes et agnation **dans le cadre savoyard/sarde**, en reprenant la légende aixoise. Ce n’est pas une preuve de parenté avec Naples. Les AD 13 n’en ont pas copie (Gorse, 2 XII 2026).
+   Valide armes et agnation **dans le cadre savoisien/sarde**, en reprenant la légende aixoise. Ce n’est pas une preuve de parenté avec Naples. Les AD 13 n’en ont pas copie (Gorse, 2 XII 2026).
 
 5. **BnF Cabinet des titres**  
    Dossiers **séparés** Pignone vs Pingon/Pingone (monographie ; cotes 524/525 à colliger en salle). Séparation administrative = les érudits d’Ancien Régime ne fusionnaient pas les deux maisons.
@@ -70,7 +70,7 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
 | **Pingon-Cusy** | Même + deux pointes d’argent appointées vers la fasce | Brisure cadette |
 | **Pignone** (Naples) | *D’azzurro alla fascia d’oro accompagnata da cinque pigne d’oro, 3 in capo e 2 in punta* | Fasce d’or **+** pommes de pin parlantes |
 
-**Ressemblance partielle** (champ azur + fasce d’or) ; **différence décisive** (pignes). En héraldique, une brisure parlante napolitaine n’établit pas l’identité avec une fasce savoyarde nue. Hypothèse faible : emprunt ou convergence de mode ; **non** preuve d’agnation.
+**Ressemblance partielle** (champ azur + fasce d’or) ; **différence décisive** (pignes). En héraldique, une brisure parlante napolitaine n’établit pas l’identité avec une fasce savoisienne nue. Hypothèse faible : emprunt ou convergence de mode ; **non** preuve d’agnation.
 
 ---
 
@@ -80,7 +80,7 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
 1266–1300  Campagnola→Pignone   : Anjou → Naples / Abruzzo / Nocera
 1332+      Légende Bermond d’Aix : tradition Pingon (non prouvée à Aix, AD13 B1356–58 silencieuses)
 XVe        Pingon d’Aranc        : Bugey, testament François 1424 (AD69 1E2328)
-1522–1582  Pingon de La Motte/Cusy : service ducal savoyard (Filiberto)
+1522–1582  Pingon de La Motte/Cusy : service ducal savoisien (Filiberto)
 1580       Pignone × Del Carretto : Naples / Finale (matrilinéaire)
 1653       Principauté Alessandria (Calabre)
 1779       Arrêt armes Pingon     : Turin (légende Aix recyclee)
@@ -109,7 +109,7 @@ Les deux maisons **coexistent** du XVIe au XIXe **sans** acte d’agnation crois
 ## Ce que l’on peut affirmer sans forcer
 
 1. **Pignone del Carretto** = branche napolitaine des Pignone enrichie du prédicat **Del Carretto del Finale** (1580).
-2. **de Ping(on)** = maison savoyarde/bugiste documentée dès le XVe, ancrée à Pingon de La Motte au XVIe.
+2. **de Ping(on)** = maison savoisienne/bugiste documentée dès le XVe, ancrée à Pingon de La Motte au XVIe.
 3. La « connexion » traditionnelle repose sur **quatre confusions empilées** : (a) toponyme Pingon ≈ sobriquet Pignone ; (b) fasce d’or commune ; (c) greffe aixoise *Pigono* de Filiberto ; (d) fantôme « Guillaume chancelier de Naples ».
 4. **Pigono d’Aix ≠ Pignone de Naples ≠ Pingon de Savoie** — trois dossiers, trois géographies.
 5. Pour l’ANF / Livre d’or : invoquer Pignone del Carretto **affaiblit** un dossier Pingon (mélange de maisons).

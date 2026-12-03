@@ -16,7 +16,7 @@ Les porteurs vivants du nom — Jean, Pierre et Hugues « de Pingon », descenda
 
 ## La maison historique
 
-Ce que l’on sait de la maison savoyarde repose sur des sources classiques. Il y a les preuves de Malte de 1548–1549. Il y a l’article Pingon de l’*Armorial* de Foras. Il y a la critique de Mareschal, reprise par Muratore, sur les origines. Il y a surtout le fonds **Pingon de Prangin**, aux Archives du Rhône, sous les cotes **1E2328 à 1E2397**.
+Ce que l’on sait de la maison savoisienne repose sur des sources classiques. Il y a les preuves de Malte de 1548–1549. Il y a l’article Pingon de l’*Armorial* de Foras. Il y a la critique de Mareschal, reprise par Muratore, sur les origines. Il y a surtout le fonds **Pingon de Prangin**, aux Archives du Rhône, sous les cotes **1E2328 à 1E2397**.
 
 La famille sort du Bugey. Elle sert les ducs de Savoie. Elle tient Pingon à La Motte, aujourd’hui La Motte-Servolex. Elle reçoit Cusy. Emmanuel-Philibert de Pingon (1525–1582) en est la figure connue. Socle de terrain : secrétaires-notaires, Malte La Motte 1548–49, Foras. Mémoire d’ancienneté : généalogie officielle Aix / Henry 1225 (Guichenon 27-23, arrêt 1779) — **conservée**. Pignone de Naples : dossier parallèle (BnF DB 524 ≠ DB 525 Pingon/Pingone).
 
@@ -130,7 +130,7 @@ La maison titrée (Cusy / Prangin) s’efface des listes après la Révolution (
 
 La question n’est pas « avaient-ils un *de* ? » (oui, 1789) ni « étaient-ils considérés ? » (vice-châtelain, chanoine, *Sr*, *demoiselle*, dispense). L’article 3 exige une filiation mâle légitime jusqu’à un **auteur** muni d’un **acte récognitif**, puis transmission régulière.
 
-**Chemin à défendre — 2. Branche cadette / restée au village de la maison savoyarde.** Auteur : François 1424 / Antoine 1437 / Pierre secrétaire (Malte, Foras, 1E, arrêt 1779). Il faut la **chaîne agnatique** jusqu’à Joseph × Mollie puis Claude François. Documents en main, la chaîne vivante est solide depuis Joseph ; le pont 1424–1644 (et parents de Joseph) est **en file d’attente salle** (Rivat `3E1774–1780`, Barbier, 1E2328 physique, mairie Vieu). Avec ce pont, la Savoie annexée 1860 ouvre la voie. Sans lui, dépôt prématuré — **pas** dossier vain.
+**Chemin à défendre — 2. Branche cadette / restée au village de la maison savoisienne.** Auteur : François 1424 / Antoine 1437 / Pierre secrétaire (Malte, Foras, 1E, arrêt 1779). Il faut la **chaîne agnatique** jusqu’à Joseph × Mollie puis Claude François. Documents en main, la chaîne vivante est solide depuis Joseph ; le pont 1424–1644 (et parents de Joseph) est **en file d’attente salle** (Rivat `3E1774–1780`, Barbier, 1E2328 physique, mairie Vieu). Avec ce pont, la Savoie annexée 1860 ouvre la voie. Sans lui, dépôt prématuré — **pas** dossier vain.
 
 **Autre lecture — 1. Homonymie pure** (Noticia). Le faisceau (origine Aranc, Pierre, chapelle, Dôle fondatrice, patronage Gaspard, particule / *écuyer*) plaide plutôt pour une seule maison.
 
@@ -140,7 +140,7 @@ La question n’est pas « avaient-ils un *de* ? » (oui, 1789) ni « étaient-i
 
 ## Ce que l’ANF demanderait — état du chemin
 
-Statuts art. 3 : noblesse française ou du pays d’origine (territoires annexés) ; filiation mâle jusqu’à un auteur récognitif ; transmission régulière. Savoie après 1860 : **oui**, si rattachement à la maison savoyarde (chemin 2).
+Statuts art. 3 : noblesse française ou du pays d’origine (territoires annexés) ; filiation mâle jusqu’à un auteur récognitif ; transmission régulière. Savoie après 1860 : **oui**, si rattachement à la maison savoisienne (chemin 2).
 
 Chaîne vivante père→fils : claire depuis Joseph × Mollie. Qualité noble de l’auteur : **déjà** documentée pour François / Pierre / Cusy–Prangin. Maillon manquant : entre Antoine (1437) et Jean-Antoine (1644), plus collation parents de Joseph. 1906 = particule, pas auteur — l’auteur, c’est le carton XVe / Malte / Foras, une fois la chaîne fermée.
 
