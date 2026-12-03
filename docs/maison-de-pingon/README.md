@@ -2,6 +2,10 @@
 
 Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les preuves et le journal restent à part.
 
+## Règle d’archives (obligatoire)
+
+**`recherche.html` = archive de TOUT.** Chaque trouvaille (citation, PDF, crop, URL, OCR, négatif utile) y est versée, sourcée, et stockée sous `pieces/`. Voir [`REGLE-ARCHIVES.md`](REGLE-ARCHIVES.md) et [`AGENTS.md`](AGENTS.md).
+
 ## Pages
 
 | Page | Rôle |
@@ -10,9 +14,10 @@ Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les
 | `monographie.html` | Récit. Sous-onglets : lignée savoyarde, lignée d’Aranc |
 | `branches.html` | Ancienne carte des branches. Renvoie au récit |
 | `arbre.html` | Arbre (fiches, recherche) |
-| `recherche.html` | Journal vivant des sources |
+| `recherche.html` | **Archive vivante** de toutes les sources + journal |
 | `preuves.html` | Galerie : images 1789/1906, PDF, aperçus Guichenon |
 | `data/family.json` | Données |
+| `REGLE-ARCHIVES.md` | Règle permanente de conservation |
 
 ## Live
 
