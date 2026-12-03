@@ -18,7 +18,7 @@ L’extraction de l’agent est déjà dans le store `/cursor/stores/self/guiche
 - Natif du **château**, ou du **lieu, de Pingon**, paroisse de **La Motte**, mandement de **Chambéry**.
 - Père Louys, « Maistre ». Grand-père Louys, époux de Bona de Gruet. Ayeul Pierre, époux de Girarde du Rovenor. Mère Françoise Chabaud, ou Chabeu.
 - **Aucun** Aix, aucune Provence mythique, aucun Naples, aucun Pignone dans les preuves contemporaines.
-- La généalogie **27-23** porte ensuite Henry d’Aix (1225) et Nostradame — **mémoire d’antiquité** que Filiberto et l’arrêt 1779 enregistrent. Mareschal / Muratore et Guichenon 27-21 la contestent ; le site **garde les deux écritures** (La Motte terrain + Aix tradition).
+- La généalogie **27-23** porte ensuite Henry d’Aix (1225) et Nostradame — **mémoire d’antiquité** que Filiberto et l’arrêt 1779 enregistrent. Mareschal / Muratore et Guichenon 27-21 proposent d’autres lectures ; le site **garde les deux écritures** (La Motte terrain + Aix tradition).
 
 La « Malte **1737** » de Noticia vise **François-Marie-Hyacinthe**, des Feuillets. Elle ne vise **pas** ce dossier Anthoine de 1548–49.
 
