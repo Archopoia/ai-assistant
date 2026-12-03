@@ -1,5 +1,5 @@
 /**
- * Archive UX for recherche.html
+ * Archive UX for recherche.html (Journal mode of unified Archive).
  * Patterns: skills.sh research-compendium (archive everything) +
  * auto-research-repo public TOC + newsletter/journal archive search+category chips.
  */

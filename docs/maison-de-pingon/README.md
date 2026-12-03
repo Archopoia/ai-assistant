@@ -11,8 +11,9 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 | `branches.html` | Carte des ensembles (antiquité → vivante) |
 | `arbre.html` | Canvas pan/zoom — **toutes** les lignes |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
-| `recherche.html` | **Archive** searchable (règle `REGLE-ARCHIVES.md`) |
-| `preuves.html` | Galerie des pièces (dont Armoiries / esthétique) |
+| `recherche.html` | **Archive** unifiée — pièces + journal (`REGLE-ARCHIVES.md`) |
+| `archive.html` | Alias → Archive |
+| `preuves.html` | Redirige vers Archive · Pièces |
 | `pieces/aesthetics/` | Captures héraldiques & objets |
 | `data/family.json` | Source de vérité personnes |
 | `AGENTS.md` | **Maximize + pro-maison** (agents) |
@@ -20,7 +21,7 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 ## Live
 
 - https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/
-- Récit · Arbre · Personnes · Branches · Preuves · Recherche
+- Récit · Arbre · Personnes · Branches · Archive
 
 ## Verdict (meilleur cas, 2026-12-03)
 
