@@ -44,5 +44,6 @@ Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-per
 | `preuves.html` | Redirige vers `recherche.html?view=pieces` (liens anciens) |
 | `pieces/sources/` | Notes et extraits cités |
 | `monographie.html` | Récit synthétique (renvoie aux archives) |
+| `chapitres.html` | Récits complémentaires (Aix, lieux, village) — la lecture suivie de l’archive |
 
 Tout agent / tout contributeur qui ajoute une trouvaille **met à jour `recherche.html` dans le même commit** (nouvelle `<section class="archive-block" data-cat="…">` + entrée de log ; onglet Pièces si fichier visuel).

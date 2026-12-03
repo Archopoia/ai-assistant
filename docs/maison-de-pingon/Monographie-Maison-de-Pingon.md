@@ -2,6 +2,8 @@
 
 *Synthèse décembre 2026, **texte intégral restauré**. Pièces Guichenon H 97, arrêt 1779, Malte 1548–49, Foras, Treccani, Blasonario, digs Aranc. Rule: maximize information; read in favor of de Pingon; keep terrain **and** antiquity.*
 
+Récit web : [`monographie.html`](monographie.html). Chapitres tirés de l’archive (Aix, lieux et offices, village à côté de la ligne) : [`chapitres.html`](chapitres.html).
+
 **Deux écritures, toutes deux conservées.** (1) Preuves de Malte / La Motte / Poncin / Aranc — socle de terrain. (2) Généalogie officielle 27-23 / Filiberto / arrêt 1779 — mémoire d’ancienneté (Henry 1225, Bermond, Guillaume). Critiques Mareschal/Muratore = documentées, pas le verdict du site.
 
 ---

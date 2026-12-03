@@ -8,6 +8,7 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 |------|------|
 | `index.html` | Renvoie au récit |
 | `monographie.html` | Récit (onglets Savoie / Aranc) |
+| `chapitres.html` | Chapitres tirés de l’archive (Aix, lieux, village) |
 | `branches.html` | Carte des ensembles (antiquité → vivante) |
 | `arbre.html` | Canvas pan/zoom — **toutes** les lignes |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
@@ -21,7 +22,7 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 ## Live
 
 - https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/
-- Récit · Arbre · Personnes · Branches · Archive
+- Récit · Chapitres · Arbre · Personnes · Branches · Archive
 
 ## Verdict (meilleur cas, 2026-12-03)
 
