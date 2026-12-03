@@ -16,14 +16,74 @@
   /** @type {Record<string, any[]>} */
   let kidsOf = {};
   /** @type {Set<string>} */
-  let activeBranches = new Set(["aranc", "collateral", "aranc-medieval"]);
+  let activeBranches = new Set([
+    "savoy-tradition",
+    "aranc-medieval",
+    "savoy",
+    "aranc",
+    "dole",
+    "collateral",
+  ]);
   /** @type {Set<string>} */
   let focusSet = new Set();
   /** @type {Set<string>} */
   let openIds = new Set();
   let selectedId = null;
 
-  const BRANCH_ORDER = ["aranc-medieval", "savoy", "aranc", "dole", "collateral"];
+  const BRANCH_ORDER = [
+    "savoy-tradition",
+    "aranc-medieval",
+    "savoy",
+    "aranc",
+    "dole",
+    "collateral",
+  ];
+
+  /* ——— Canvas pan / zoom (all lines at once) ——— */
+  const viewport = document.getElementById("tree-viewport");
+  let view = { x: 0, y: 0, scale: 1 };
+  let dragging = false;
+  let dragOrigin = null;
+
+  function applyView() {
+    if (!stage) return;
+    stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
+    const label = document.getElementById("zoom-label");
+    if (label) label.textContent = `${Math.round(view.scale * 100)} %`;
+  }
+
+  function zoomBy(factor, cx, cy) {
+    if (!viewport) return;
+    const rect = viewport.getBoundingClientRect();
+    const px = (cx ?? rect.width / 2) - rect.left;
+    const py = (cy ?? rect.height / 2) - rect.top;
+    const next = Math.min(2.8, Math.max(0.28, view.scale * factor));
+    const wx = (px - view.x) / view.scale;
+    const wy = (py - view.y) / view.scale;
+    view.scale = next;
+    view.x = px - wx * view.scale;
+    view.y = py - wy * view.scale;
+    applyView();
+  }
+
+  function resetView() {
+    view = { x: 24, y: 16, scale: 0.72 };
+    applyView();
+  }
+
+  function fitView() {
+    if (!viewport || !stage) return;
+    const pad = 48;
+    const vw = viewport.clientWidth - pad * 2;
+    const vh = viewport.clientHeight - pad * 2;
+    const sw = Math.max(stage.scrollWidth, stage.offsetWidth, 800);
+    const sh = Math.max(stage.scrollHeight, stage.offsetHeight, 600);
+    const scale = Math.min(1.2, Math.max(0.28, Math.min(vw / sw, vh / sh)));
+    view.scale = scale;
+    view.x = pad + (vw - sw * scale) / 2;
+    view.y = pad;
+    applyView();
+  }
 
   function audit() {
     return data.dateAudit || {};
@@ -742,14 +802,19 @@
       rebuildLinks();
       openIds = new Set();
       (data.focusLine || []).forEach((id) => openAncestors(id, openIds));
-      ["aranc-medieval", "savoy", "dole"].forEach((branchId) => {
+      ["savoy-tradition", "aranc-medieval", "savoy", "dole"].forEach((branchId) => {
         data.people
           .filter((p) => p.branch === branchId)
           .forEach((p) => openIds.add(p.id));
       });
+      // default: every branch visible (canvas of the whole house)
+      activeBranches = new Set(data.branches.map((b) => b.id));
       renderChips();
       renderConflicts();
       renderTree();
+      requestAnimationFrame(() => {
+        fitView();
+      });
       const hash = location.hash.replace(/^#/, "");
       if (hash && byId[hash]) {
         if (!activeBranches.has(byId[hash].branch)) activeBranches.add(byId[hash].branch);
@@ -757,12 +822,9 @@
         renderChips();
         renderTree();
         selectPerson(hash, false);
-        stage.querySelector(`.person-card[data-id="${hash}"]`)?.scrollIntoView({
-          block: "center",
-          inline: "nearest",
-        });
+        requestAnimationFrame(() => fitView());
       } else {
-        selectPerson("augustin-1761", false);
+        selectPerson("emmanuel-philibert", false);
       }
     } catch (err) {
       drawer.innerHTML = `<p class="empty">Impossible de charger l’arbre (${escapeHtml(err.message)}).</p>`;
@@ -773,24 +835,76 @@
   searchInput?.addEventListener("input", () => renderTree());
   document.getElementById("btn-focus-aranc")?.addEventListener("click", () => {
     setBranches(["aranc", "collateral"], "augustin-1761");
+    requestAnimationFrame(fitView);
   });
   document.getElementById("btn-focus-savoy")?.addEventListener("click", () => {
-    setBranches(["savoy"], "emmanuel-philibert");
+    setBranches(["savoy-tradition", "savoy", "aranc-medieval"], "emmanuel-philibert");
+    requestAnimationFrame(fitView);
   });
   document.getElementById("btn-all")?.addEventListener("click", () => {
-    setBranches(data.branches.map((b) => b.id), selectedId);
+    setBranches(
+      data.branches.map((b) => b.id),
+      selectedId
+    );
+    data.people.forEach((p) => openIds.add(p.id));
+    renderTree();
+    requestAnimationFrame(fitView);
   });
   document.getElementById("btn-expand")?.addEventListener("click", () => {
     data.people.forEach((p) => openIds.add(p.id));
     renderTree();
+    requestAnimationFrame(fitView);
   });
   document.getElementById("btn-line")?.addEventListener("click", () => {
     openIds = new Set();
     (data.focusLine || []).forEach((id) => openAncestors(id, openIds));
     renderTree();
-    const card = stage.querySelector('.person-card[data-id="jean-antoine-pingon"]');
-    card?.scrollIntoView({ block: "center", inline: "nearest" });
+    selectPerson("jean-antoine-pingon", false);
+    requestAnimationFrame(fitView);
   });
+  document.getElementById("btn-zoom-in")?.addEventListener("click", () => zoomBy(1.18));
+  document.getElementById("btn-zoom-out")?.addEventListener("click", () => zoomBy(1 / 1.18));
+  document.getElementById("btn-zoom-fit")?.addEventListener("click", () => fitView());
+  document.getElementById("btn-zoom-reset")?.addEventListener("click", () => resetView());
+
+  if (viewport) {
+    viewport.addEventListener(
+      "wheel",
+      (ev) => {
+        if (ev.ctrlKey || ev.metaKey || Math.abs(ev.deltaY) > 0) {
+          ev.preventDefault();
+          const factor = ev.deltaY < 0 ? 1.1 : 1 / 1.1;
+          zoomBy(factor, ev.clientX, ev.clientY);
+        }
+      },
+      { passive: false }
+    );
+    viewport.addEventListener("pointerdown", (ev) => {
+      if (ev.button !== 0) return;
+      if (ev.target.closest("button, a, input, .person-card, .twig, .time-axis")) return;
+      dragging = true;
+      dragOrigin = { x: ev.clientX - view.x, y: ev.clientY - view.y };
+      viewport.classList.add("is-panning");
+      viewport.setPointerCapture(ev.pointerId);
+    });
+    viewport.addEventListener("pointermove", (ev) => {
+      if (!dragging || !dragOrigin) return;
+      view.x = ev.clientX - dragOrigin.x;
+      view.y = ev.clientY - dragOrigin.y;
+      applyView();
+    });
+    const endPan = (ev) => {
+      if (!dragging) return;
+      dragging = false;
+      dragOrigin = null;
+      viewport.classList.remove("is-panning");
+      try {
+        viewport.releasePointerCapture(ev.pointerId);
+      } catch (_) {}
+    };
+    viewport.addEventListener("pointerup", endPan);
+    viewport.addEventListener("pointercancel", endPan);
+  }
 
   init();
 })();

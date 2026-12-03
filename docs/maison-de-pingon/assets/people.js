@@ -16,7 +16,14 @@
   let activeBranches = new Set();
   let selectedId = null;
 
-  const BRANCH_ORDER = ["aranc-medieval", "savoy", "aranc", "dole", "collateral"];
+  const BRANCH_ORDER = [
+    "savoy-tradition",
+    "aranc-medieval",
+    "savoy",
+    "aranc",
+    "dole",
+    "collateral",
+  ];
 
   function escapeHtml(s) {
     return String(s ?? "")

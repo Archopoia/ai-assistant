@@ -2,8 +2,8 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "Monographie familiale, Bugey et Savoie",
-    "updated": "2026-12-02",
-    "bridgeStatus": "geographic_yes_agnatic_unproven",
+    "updated": "2026-12-03",
+    "bridgeStatus": "best_case_aranc_root_tradition_aix_defended",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
       "Requête Belley 9 V 1906 (Me Zina / Jean Julien)",
@@ -28,7 +28,10 @@
       "Martyrologe Goussancourt 1643 — Frère Antoine Pingon †1551 (Malte)",
       "Faure David-Nillet — Antoine °28 II 1680 fils d’Estienne laboureur ; Antoine-François °1763 †Neyron 1802",
       "Wikisource Grand dictionnaire historique 1759 — Hyacinthe × Malyvert ; frère Marie-Hyacinthe chevalier de Malte / Fluillets",
-      "Geneanet dubreuil — forme PINGON MATHIEU PIGOZ ; Joseph ← Claude × Galeroz ; Antoine 1680–1746 ; remariage Claude × Marie Savey"
+      "Geneanet dubreuil — forme PINGON MATHIEU PIGOZ ; Joseph ← Claude × Galeroz ; Antoine 1680–1746 ; remariage Claude × Marie Savey",
+      "Guichenon H 97 pièce 27-23 — Henry Aix 1225, Bermond, Guillaume, contrat Aix 1566",
+      "Arrêt 1779 — Bermond 1332 ; Jean 1295 ; Louis & Peyret 1337 ; armes pleines",
+      "Blasonario transalpino — Pingone = Cusy/Prangin/Sallenove"
     ]
   },
   "branches": [
@@ -42,13 +45,19 @@
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
       "color": "#2f5a96",
-      "note": "Chez lucile1950, Joseph vient de Claude, né en 1668, et d’Anne (Galeroz) Jasseron. Claude vient d’Étienne, mort en 1705, qui vient de Jean-Antoine, marié en 1644. Faust3 omet les parents de Joseph. La particule est dans le registre de 1789. Belley rectifie le nom en 1906. Aucun pont agnatique vers Cusy n’est prouvé."
+      "note": "Chez lucile1950, Joseph ← Claude °1668 × Anne (Galeroz) Jasseron ← Étienne ← Jean-Antoine × 1644. Particule 1789, Belley 1906, Depingon écuyer 1790. Meilleure lecture : branche restée à Aranc ; maillon 1424–1644 en salle."
+    },
+    {
+      "id": "savoy-tradition",
+      "label": "Antiquité de maison (Guichenon / Filiberto)",
+      "color": "#a67c2a",
+      "note": "Généalogie officielle 27-23 et arbre retenu par l’arrêt de Turin 1779 : Henry d’Aix (1225), Bermond (1332), Guillaume, Rhodes. Lecture privilégiée pour la maison — tradition familiale à défendre, à croiser avec Malte 1548–49 et Aranc."
     },
     {
       "id": "savoy",
       "label": "Maison savoyarde Cusy–Prangin",
       "color": "#8f7328",
-      "note": "Cusy, Prangin, Sallenôves. L’inventaire des Archives du Rhône dit la maison « originaire d’Aranc ». Elle est hors des listes modernes de noblesse subsistante."
+      "note": "Cusy, Prangin, Sallenôves — maison titrée « originaire d’Aranc » (AD Rhône). Filiberto, Malte, arrêt 1779, armes pleines. Continuité documentée jusqu’à 1819."
     },
     {
       "id": "collateral",
@@ -74,14 +83,18 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc-medieval",
-      "occupation": "Damoiseau",
-      "summary": "Il est le père de François. Il est cité dans le testament de 1424, Archives du Rhône, cote 1E2328. Sa qualité est noble, ou damoiseau, au lieu d’Aranc.",
+      "occupation": "Damoiseau d’Aranc ; Pierre Ier de l’arrêt (souche des cadettes)",
+      "summary": "Père de François (testament 1424, 1E2328). L’arrêt de 1779 le place comme Pierre Ier, souche des deux cadettes, fils de Bermond dans la lecture de maison, père de Jean (branche Savoie/Prangin) et de François d’Aranc. Qualité noble / damoiseau à Aranc. Nœud qui unit antiquité Guichenon et nobles d’Aranc.",
       "tags": [
         "1424",
         "souche Aranc",
-        "1E2328"
+        "1E2328",
+        "Pierre Ier arrêt",
+        "tradition + 1E2328"
       ],
-      "parents": [],
+      "parents": [
+        "bermond-aix-1332"
+      ],
       "spouses": [],
       "children": [
         "francois-1424",
@@ -129,7 +142,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Frère de François ; père de Pierre le secrétaire (arrêt 1779)",
-      "summary": "Il est le frère de François, d’après le testament de 1424. Selon l’arrêt de 1779, il est le père de Pierre, le secrétaire, et le chef de la branche de Savoie et de Prangin, devenue « aînée » après l’extinction d’Aix.",
+      "summary": "Frère de François (testament 1424). Selon l’arrêt 1779, père de Pierre le secrétaire et chef de la branche de Savoie / Prangin, devenue « aînée » après l’extinction d’Aix (~1566). Lecture privilégiée : pont Aranc → Cusy.",
       "tags": [
         "1424",
         "arrêt 1779"
@@ -157,7 +170,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie ; conseiller d’État ; chambellan",
-      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445. Le 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467, à la chapelle des Dominicains, par Pierre de Pingon, secrétaire, conseiller et chambellan de Blanche de Montferrat (bibliothèque municipale de Chambéry, Heid-Guillaume). C’est le pont vers Prangin et Cusy.",
+      "summary": "Fils de Jean, neveu de François d’Aranc (arrêt 1779 ; donation 1457 ; vente 1445). Secrétaire ducal, conseiller d’État, chambellan. Foras : notaire de Poncin, secrétaire 1448 — fondateur de Cusy. Donne à Michel chapelain d’Aranc (29 I 1457). Offrande aux Dominicains de Chambéry (1467). Nœud maximal Aranc ↔ Savoie. Chaîne jusqu’à Louis II (testament 1534).",
       "tags": [
         "secrétaire ducal",
         "pont Savoie",
@@ -1369,11 +1382,17 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Secrétaire ducal, bourgeois de Chambéry",
-      "summary": "Il est le père d’Emmanuel-Philibert et d’Antoine, reçu à Malte en 1549. Il est marié en secondes noces à Françoise de Chabeu.",
+      "summary": "Secrétaire ducal, bourgeois de Chambéry ; seigneur de Pingon (La Motte). Meurt 1539. Père d’Emmanuel-Philibert et d’Antoine (Malte 1549). Vers 1522 la particule « De Pingon » s’affirme sur le lieu. Testament 20 III 1534 : la chaîne remonte jusqu’à Pierre le secrétaire (arrêt).",
       "tags": [
-        "historique"
+        "historique",
+        "Malte",
+        "Chambéry",
+        "1522 De Pingon"
       ],
-      "parents": [],
+      "parents": [
+        "louis-ier",
+        "bona-gruet"
+      ],
       "spouses": [
         "francoise-chabeu"
       ],
@@ -1413,11 +1432,19 @@
       "place": "Chambéry → Cusy",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Conseiller d’État, vice-chancelier de Savoie, baron de Cusy",
-      "summary": "On l’appelle « Monsù Pingon ». C’est la figure centrale. Il invente une origine aixoise, critique de Mareschal et de Muratore. Les preuves de Malte de 1548–1549, pour la branche, placent le château de Pingon à La Motte.",
+      "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie)",
+      "summary": "« Monsù Pingon », Filiberto Pingone (Chambéry 1525 – Turin 1582). Droit à Padoue. Achète Cusy (1560) et le fief (1563) avec Louis. Écrit Sindon evangelica (1581), l’arbor gentilitia des Savoie, Hic vita mea. Porte la généalogie officielle (Aix 1225, Henry, Bermond) que Guichenon recopie (27-23) et que l’arrêt de 1779 et Malte croient encore. Forme italienne Pingone = même maison (Treccani, Blasonario). Gloire intellectuelle et politique de la lignée — à défendre comme mémoire de maison, en parallèle des preuves Malte La Motte 1548–49.",
       "tags": [
         "Cusy",
-        "Malte"
+        "Malte",
+        "Filiberto",
+        "Pingone",
+        "Cusy 1560",
+        "vice-chancelier",
+        "Sindon",
+        "tradition Aix",
+        "padoue",
+        "Turin"
       ],
       "parents": [
         "louis-ii",
@@ -1469,8 +1496,12 @@
       "parents": [
         "berard"
       ],
-      "spouses": [],
-      "children": []
+      "spouses": [
+        "suzanne-montmayeur"
+      ],
+      "children": [
+        "jacques-sylvestre-cusy"
+      ]
     },
     {
       "id": "aime-vincent",
@@ -2351,6 +2382,492 @@
       "sources": [
         "Geneanet dubreuil"
       ]
+    },
+    {
+      "id": "henry-aix-1225",
+      "given": "Henry",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "après 1239",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Chevalier, citoyen d’Aix (1225) — tête de la généalogie officielle",
+      "summary": "Premier ancêtre de la généalogie officielle Guichenon H 97 pièce 27-23 : Henry, chevalier, citoyen d’Aix en 1225, marié à Catherine d’Oraison en 1239. C’est la tête d’arbre que Filiberto et la maison défendent ; l’arrêt de 1779 et les chevaliers de Malte la croient encore au XVIIIe. Lecture privilégiée pour la maison.",
+      "tags": [
+        "tradition 27-23",
+        "Aix",
+        "1225",
+        "Filiberto",
+        "Guichenon"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-23",
+        "Monographie maison"
+      ],
+      "spouses": [
+        "catherine-oraison"
+      ],
+      "children": [
+        "nicolas-aix"
+      ],
+      "parents": []
+    },
+    {
+      "id": "catherine-oraison",
+      "given": "Catherine",
+      "family": "Oraison",
+      "particle": "d’",
+      "birth": "",
+      "death": "",
+      "place": "Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse d’Henry de Pingon (1239)",
+      "summary": "Épouse d’Henry dans la généalogie officielle 27-23 (mariage 1239).",
+      "tags": [
+        "tradition 27-23",
+        "1239"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-23"
+      ],
+      "spouses": [
+        "henry-aix-1225"
+      ],
+      "children": [
+        "nicolas-aix"
+      ],
+      "parents": []
+    },
+    {
+      "id": "nicolas-aix",
+      "given": "Nicolas",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Descendant d’Henry — généalogie officielle",
+      "summary": "Nommé dans la chaîne aixoise de la pièce 27-23 entre Henry et Bermond. Tradition de maison.",
+      "tags": [
+        "tradition 27-23",
+        "Aix"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-23"
+      ],
+      "parents": [
+        "henry-aix-1225",
+        "catherine-oraison"
+      ],
+      "spouses": [],
+      "children": [
+        "bermond-aix-1332"
+      ]
+    },
+    {
+      "id": "bermond-aix-1332",
+      "given": "Bermond",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "après 1337",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Chevalier d’Aix (lettres 23 VII 1332) ; consul d’Aix (tradition)",
+      "summary": "L’arrêt de Turin 1779 et l’arbre inventorié dans la preuve de Malte (1560) citent Bermond d’Aix (23 juillet 1332), puis Louis et Peyret, fils de Bermond (9 janvier 1337). Guichenon 27-23 en fait un consul d’Aix. Souche que l’arrêt place au-dessus de Pierre Ier, père de Jean et de François d’Aranc. Tradition forte de la maison.",
+      "tags": [
+        "tradition 27-23",
+        "arrêt 1779",
+        "1332",
+        "Aix",
+        "levier"
+      ],
+      "sources": [
+        "Arrêt Turin 19 I 1779",
+        "Guichenon H 97",
+        "Preuve Malte 1560 (inventaire)"
+      ],
+      "parents": [
+        "nicolas-aix"
+      ],
+      "spouses": [],
+      "children": [
+        "pierre-damoiseau",
+        "louis-fils-bermond",
+        "peyret-fils-bermond",
+        "honorat-provence"
+      ]
+    },
+    {
+      "id": "louis-fils-bermond",
+      "given": "Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "après 1337",
+      "place": "Aix / Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Fils de Bermond (titre 9 I 1337)",
+      "summary": "Cité avec Peyret comme fils de Bermond dans l’arbre inventorié de la preuve de Malte (rôle 6 IX 1560), repris par l’arrêt.",
+      "tags": [
+        "tradition",
+        "1337",
+        "Malte 1560"
+      ],
+      "sources": [
+        "Arrêt 1779 / preuve Malte 1560"
+      ],
+      "parents": [
+        "bermond-aix-1332"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "peyret-fils-bermond",
+      "given": "Peyret",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "après 1337",
+      "place": "Aix / Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Fils de Bermond (titre 9 I 1337)",
+      "summary": "Cité avec Louis comme fils de Bermond (9 janvier 1337) dans l’arbre de la preuve de Malte inventorié par l’arrêt.",
+      "tags": [
+        "tradition",
+        "1337",
+        "Malte 1560"
+      ],
+      "sources": [
+        "Arrêt 1779 / preuve Malte 1560"
+      ],
+      "parents": [
+        "bermond-aix-1332"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "honorat-provence",
+      "given": "Honorat",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Branche aînée de Provence (éteinte) — tradition 27-23",
+      "summary": "Dans 27-23, branche aînée restée en Provence jusqu’à Honorat, mort sans enfants ; les Savoyards se font associer aux héritages provençaux au contrat d’Aix de 1566 et reprennent les armes pleines. L’arrêt de 1779 enregistre encore ces armes pour Prangin.",
+      "tags": [
+        "tradition 27-23",
+        "Provence",
+        "1566",
+        "armes pleines"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-23",
+        "Arrêt 1779"
+      ],
+      "parents": [
+        "bermond-aix-1332"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "jean-1295",
+      "given": "Jean",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "après 1295",
+      "place": "Provence / Savoie (tradition)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Titulaire de lettres de 1295 (arbre Malte 1560)",
+      "summary": "Premier titre imprimé de l’arbre inventorié dans la preuve de Malte (rôle 6 IX 1560) : Jean, lettres de 1295, avant Bermond 1332. Ancrage chronologique favorable à l’ancienneté de la maison.",
+      "tags": [
+        "tradition",
+        "1295",
+        "Malte 1560"
+      ],
+      "sources": [
+        "Arrêt 1779 OCR / preuve Malte 1560"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "guillaume-pingon",
+      "given": "Guillaume",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Aix → Orange / Naples (tradition)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Grand chancelier du roi de Bohême ; archidiacre d’Orange ; chancelier de Robert à Naples (tradition)",
+      "summary": "Figure majeure de la généalogie officielle 27-23 : originaire d’Aix, grand chancelier du roi de Bohême, archidiacre d’Orange, chancelier de Robert à Naples. Renvois à Nostradamus et aux archives de Cusy et de Nice. Guichenon demande la preuve littérale ; la maison répond par la carte en parchemin et l’inventaire de Cusy. Tradition prestigieuse à colliger, pas à effacer.",
+      "tags": [
+        "tradition 27-23",
+        "Naples",
+        "Nostradamus",
+        "prestige"
+      ],
+      "sources": [
+        "Guichenon H 97 pièces 27-21 et 27-23"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "amad-rhodes-1463",
+      "given": "Amad",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "1463",
+      "place": "Rhodes",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Chevalier de Rhodes (tradition)",
+      "summary": "Tradition familiale : Amad, mort à Rhodes en 1463. Souvent porté par la carte généalogique en parchemin. Indice de vocation hospitalière avant Antoine 1549.",
+      "tags": [
+        "tradition",
+        "Rhodes",
+        "1463",
+        "Malte"
+      ],
+      "sources": [
+        "Monographie maison / carte parchemin"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "nicol-malte-tradition",
+      "given": "Nicol",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Rhodes / Malte (tradition)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Chevalier de Rhodes / Malte (tradition)",
+      "summary": "Cité avec Amad dans la tradition des chevaliers de Rhodes portée par la carte en parchemin de la maison.",
+      "tags": [
+        "tradition",
+        "Rhodes",
+        "Malte"
+      ],
+      "sources": [
+        "Monographie maison"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "pierre-ayeul-malte",
+      "given": "Pierre",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "La Motte / Chambéry",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Conseiller ou chambellan (témoignages Malte 1549) ; ayeul d’Antoine",
+      "summary": "Ayeul nommé dans les preuves de Malte 1548–49 : Pierre, époux de Girarde du Rovenor, conseiller ou chambellan. Chaîne locale La Motte / Chambéry. Lecture favorable : même office de service ducal que Pierre le secrétaire d’Aranc — continuité de maison.",
+      "tags": [
+        "Malte 1549",
+        "La Motte",
+        "ayeul"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-18bis"
+      ],
+      "spouses": [
+        "girarde-rovenor"
+      ],
+      "children": [
+        "louis-ier"
+      ],
+      "parents": []
+    },
+    {
+      "id": "girarde-rovenor",
+      "given": "Girarde",
+      "family": "Rovenor",
+      "particle": "du",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Pierre, ayeul (Malte 1549)",
+      "summary": "Nommée dans les preuves de Malte 1548–49 comme épouse de l’ayeul Pierre.",
+      "tags": [
+        "Malte 1549"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-18bis"
+      ],
+      "spouses": [
+        "pierre-ayeul-malte"
+      ],
+      "children": [
+        "louis-ier"
+      ],
+      "parents": []
+    },
+    {
+      "id": "louis-ier",
+      "given": "Louis Ier",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "La Motte / Chambéry",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Grand-père d’Antoine (Malte 1549) ; époux de Bona de Gruet",
+      "summary": "Grand-père d’Antoine dans les preuves de Malte : Louys, époux de Bona de Gruet. Père de Louis II. La maison lit ici la continuité depuis le service ducal (Pierre secrétaire → … → Louis).",
+      "tags": [
+        "Malte 1549",
+        "La Motte"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-18bis",
+        "Arrêt 1779 (testament Louis II 1534)"
+      ],
+      "parents": [
+        "pierre-ayeul-malte",
+        "girarde-rovenor"
+      ],
+      "spouses": [
+        "bona-gruet"
+      ],
+      "children": [
+        "louis-ii"
+      ]
+    },
+    {
+      "id": "bona-gruet",
+      "given": "Bona",
+      "family": "Gruet",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Louis Ier (Malte 1549)",
+      "summary": "Nommée dans les preuves de Malte 1548–49.",
+      "tags": [
+        "Malte 1549"
+      ],
+      "sources": [
+        "Guichenon H 97 pièce 27-18bis"
+      ],
+      "spouses": [
+        "louis-ier"
+      ],
+      "children": [
+        "louis-ii"
+      ],
+      "parents": []
+    },
+    {
+      "id": "suzanne-montmayeur",
+      "given": "Suzanne",
+      "family": "Montmayeur",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Cusy",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse d’Aymé, baron de Cusy",
+      "summary": "Épouse d’Aymé de Pingon (†1649), inhumé à Cusy, chapelle Saint-Georges.",
+      "tags": [
+        "Cusy",
+        "Montmayeur"
+      ],
+      "sources": [
+        "Monographie maison / Foras"
+      ],
+      "spouses": [
+        "ayme"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "jacques-sylvestre-cusy",
+      "given": "Jacques Sylvestre",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "après 1689",
+      "place": "Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Baron de Cusy (armes 1689)",
+      "summary": "Baron de Cusy ; blason écartelé Pingon ancien / Pingon de Cusy attesté en 1689 (Blasonario / SDF). Continuité des barons après Aymé.",
+      "tags": [
+        "Cusy",
+        "1689",
+        "armes"
+      ],
+      "sources": [
+        "Blasonario transalpino",
+        "Foras"
+      ],
+      "parents": [
+        "ayme"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "antoine-francois-annecy",
+      "given": "Antoine François",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "1662",
+      "place": "Annecy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Capitaine, sergent-major ; enterré Saint-Dominique d’Annecy",
+      "summary": "Branche d’Annecy : capitaine et sergent-major, mort en 1662, enterré à Saint-Dominique d’Annecy. Nombreux enfants, dont des religieuses. Déploiement de la maison hors Cusy.",
+      "tags": [
+        "Annecy",
+        "1662",
+        "capitaine"
+      ],
+      "sources": [
+        "Monographie maison"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": []
     }
   ],
   "focusLine": [
@@ -2819,6 +3336,88 @@
           "date": "1709",
           "source": "dubreuil (notice)"
         }
+      ],
+      "henry-aix-1225": [
+        {
+          "label": "citoyen d’Aix",
+          "date": "1225",
+          "place": "Aix",
+          "source": "Guichenon 27-23"
+        },
+        {
+          "label": "mariage Oraison",
+          "date": "1239",
+          "source": "Guichenon 27-23"
+        }
+      ],
+      "bermond-aix-1332": [
+        {
+          "label": "lettres",
+          "date": "23 VII 1332",
+          "place": "Aix",
+          "source": "arrêt / Malte 1560"
+        },
+        {
+          "label": "fils Louis & Peyret",
+          "date": "9 I 1337",
+          "source": "arrêt / Malte 1560"
+        }
+      ],
+      "jean-1295": [
+        {
+          "label": "lettres",
+          "date": "1295",
+          "source": "arbre Malte 1560"
+        }
+      ],
+      "emmanuel-philibert": [
+        {
+          "label": "naissance",
+          "date": "1525",
+          "place": "Chambéry",
+          "source": "Perrillat / Treccani"
+        },
+        {
+          "label": "achat Cusy",
+          "date": "10 III 1560",
+          "place": "Cusy",
+          "source": "IA74002481"
+        },
+        {
+          "label": "fief Cusy",
+          "date": "12 III 1563",
+          "place": "Cusy",
+          "source": "IA74002481"
+        },
+        {
+          "label": "Sindon evangelica",
+          "date": "1581",
+          "place": "Turin",
+          "source": "édition"
+        },
+        {
+          "label": "décès",
+          "date": "1582",
+          "place": "Turin",
+          "source": "Treccani"
+        }
+      ],
+      "louis-ii": [
+        {
+          "label": "particule De Pingon",
+          "date": "~1522",
+          "source": "monographie"
+        },
+        {
+          "label": "testament",
+          "date": "20 III 1534",
+          "source": "arrêt 1779"
+        },
+        {
+          "label": "décès",
+          "date": "1539",
+          "source": "monographie"
+        }
       ]
     },
     "claimedGroups": [
@@ -2832,6 +3431,35 @@
           "gaspard-chanoine-lyon",
           "hiacynthe-sallenoves",
           "marie-hyacinthe-malte"
+        ]
+      },
+      {
+        "id": "tradition-aix-27-23",
+        "branch": "savoy-tradition",
+        "title": "Généalogie officielle (Guichenon 27-23 / Filiberto)",
+        "note": "Henry d’Aix 1225 → Nicolas → Bermond 1332 et collatéraux (Louis, Peyret, Honorat). Lecture de maison reprise par l’arrêt 1779.",
+        "source": "Guichenon H 97 pièce 27-23 ; arrêt Turin 1779",
+        "memberIds": [
+          "henry-aix-1225",
+          "catherine-oraison",
+          "nicolas-aix",
+          "bermond-aix-1332",
+          "louis-fils-bermond",
+          "peyret-fils-bermond",
+          "honorat-provence",
+          "jean-1295",
+          "guillaume-pingon"
+        ]
+      },
+      {
+        "id": "chevaliers-rhodes",
+        "branch": "savoy-tradition",
+        "title": "Chevaliers de Rhodes (tradition)",
+        "note": "Amad †1463 et Nicol — carte en parchemin de la maison.",
+        "source": "Monographie / tradition Cusy",
+        "memberIds": [
+          "amad-rhodes-1463",
+          "nicol-malte-tradition"
         ]
       }
     ],
