@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'docs/**'
+      - 'maison-de-pingon/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -26,27 +26,23 @@ jobs:
       - uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
-      - name: Stage Pages tree (keep /docs/… URLs)
+      - name: Stage Pages tree (site at repo Pages root)
         run: |
+          # Public site lives immediately at Pages root (not under /docs/…)
+          mkdir -p _site
+          cp -a maison-de-pingon/. _site/
+          # Keep old /docs/maison-de-pingon/… bookmarks working
           mkdir -p _site/docs
-          cp -a docs/. _site/docs/
-          # Root landing → monography (also covers bare github.io/ai-assistant/)
-          cat > _site/index.html <<'HTML'
-          <!DOCTYPE html>
-          <meta charset="utf-8" />
-          <title>Maison de Pingon</title>
-          <meta http-equiv="refresh" content="0; url=docs/maison-de-pingon/" />
-          <link rel="canonical" href="docs/maison-de-pingon/" />
-          <p><a href="docs/maison-de-pingon/">Maison de Pingon</a></p>
-          HTML
-          # Alias without /docs/ prefix (current broken bookmarks recovery)
+          cp -a maison-de-pingon _site/docs/maison-de-pingon
+          # Alias without nesting
           mkdir -p _site/maison-de-pingon
           cat > _site/maison-de-pingon/index.html <<'HTML'
           <!DOCTYPE html>
           <meta charset="utf-8" />
-          <meta http-equiv="refresh" content="0; url=../docs/maison-de-pingon/" />
-          <link rel="canonical" href="../docs/maison-de-pingon/" />
-          <p><a href="../docs/maison-de-pingon/">Maison de Pingon</a></p>
+          <meta http-equiv="refresh" content="0; url=../" />
+          <link rel="canonical" href="../" />
+          <title>Maison de Pingon</title>
+          <p><a href="../">Maison de Pingon</a></p>
           HTML
           touch _site/.nojekyll
       - name: Upload docs artifact

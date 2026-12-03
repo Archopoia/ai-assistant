@@ -21,7 +21,7 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 
 ## Live
 
-- https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/
+- https://archopoia.github.io/ai-assistant/ (site at Pages root; source folder `maison-de-pingon/`)
 - Récit · Chapitres · Arbre · Personnes · Branches · Archive
 
 ## Verdict (meilleur cas, 2026-12-03)

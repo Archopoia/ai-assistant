@@ -2,7 +2,7 @@
 
 This folder is the **pro–de Pingon** family website. Future agents must treat it as an **information maximizer** for the house, not a minimizer or skeptic’s brief.
 
-Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (for example `monographie.html#aranc`). Static files, no Jekyll (`.nojekyll`). French. `noindex`. Private family site: do not add a public call to share it. The rest of the repository is a wellness app — leave it alone unless asked.
+Published at <https://archopoia.github.io/ai-assistant/> (for example `monographie.html#aranc`). Site folder is **`maison-de-pingon/` at the repo root** (not under `docs/`). Static files, no Jekyll (`.nojekyll`). French. `noindex`. **Public** GitHub Pages. The rest of the repository is a wellness app — leave it alone unless asked.
 
 ## Standing rules (do not weaken)
 
@@ -20,7 +20,7 @@ Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (
 
 ## Before cutting anything
 
-If a commit would remove text, people, or images from this site, **stop**. Archive into `pieces/sources/` or restore from git history (`git log -p -- docs/maison-de-pingon/`) instead.
+If a commit would remove text, people, or images from this site, **stop**. Archive into `pieces/sources/` or restore from git history (`git log -p -- maison-de-pingon/`) instead.
 
 ## Intent & voice (récit)
 
@@ -79,4 +79,4 @@ Stripped or thinned in past commits and **restored or flagged**:
 - Esthétique dig (#35) closed unmerged → restored `pieces/aesthetics/` + `esthetique-heraldique-2026-12-03.md` + Archive `#esthetique` + Preuves Armoiries gallery
 - Récit rewrite (#41) → prose/anchors folded **without** taking its thinned `family.json` (86) or Archive rewrite
 
-Linked but never committed: `Maison-de-Pingon-texte-integral.md` / Folia full transcriptions — use Folia + `README-store.md` until re-imported. **Before any future thin/fold:** `git log -p -- docs/maison-de-pingon/` and restore first.
+Linked but never committed: `Maison-de-Pingon-texte-integral.md` / Folia full transcriptions — use Folia + `README-store.md` until re-imported. **Before any future thin/fold:** `git log -p -- maison-de-pingon/` and restore first.
