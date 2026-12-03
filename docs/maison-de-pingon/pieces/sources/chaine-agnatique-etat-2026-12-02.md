@@ -125,3 +125,7 @@ Les vues 12 à 21 et 25–26 ont été lues de moins près. Une seconde passe pe
 ### Addendum 3 déc. 2026 ~14h — Salagnye = Salagnat
 
 Le pré « de Salagnye » de la vente à Benoît fils de Claude (1E2328) est le hameau **Salagnat** (Aranc ; Siliniaco 1492, Saligniaco 1538). Note : [`dig-salagnat-benoit-2026-12-03.md`](dig-salagnat-benoit-2026-12-03.md). Continuité territoriale Aranc ; année de l’acte toujours en salle.
+
+### Addendum 3 déc. 2026 ~15h — toponyme Pingon (La Motte) vivant
+
+Le « château de Pingon, paroisse de La Motte » des preuves Malte 1548–49 correspond encore à un **quartier OSM nommé Pingon** à La Motte-Servolex, avec **Chemin Louis de Pingon** ; maison-forte ~1480 attribuée à Louis Ier. Renforce Aranc/Poncin → La Motte → Cusy. **Ne ferme pas** Pigoz 1644. Note : [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md). Baratonière toujours non localisée en ligne.
