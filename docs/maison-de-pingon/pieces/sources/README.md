@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~15 h (Europe/Paris) — dig toponyme Pingon (La Motte).
+Mise à jour : 3 déc. 2026, ~16h40 (Europe/Paris) — Pinget + AD13/AD73/Gros.
 
 ## Colligés (notes dans ce dossier)
 
@@ -46,6 +46,9 @@ Mise à jour : 3 déc. 2026, ~15 h (Europe/Paris) — dig toponyme Pingon (La Mo
 | Contre-dossier Pignone | Malte / Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
 | Salagnye = Salagnat + Apingon 1798 | WP / aranc.info + 1E2328 | [`dig-salagnat-benoit-2026-12-03.md`](dig-salagnat-benoit-2026-12-03.md) |
 | Toponyme Pingon (La Motte-Servolex) + sceau Gaspard 1768 | OSM / WP / Sigilla 10 G 672 | [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md) |
+| Étymologie Pingon / Pigono + burgonde → FP | Geneanet *pinjon* ; Haubrichs ; Hartmann 2022 ; dossier maison | [`etymologie-pingon-burgonde-2026-12-03.md`](etymologie-pingon-burgonde-2026-12-03.md) |
+| Toponyme Pingon · Pigonnet · Mollard · Arpingon · Begnins | Suter ; OSM ; CIQ Aix ; Montluel ; Pionneins | [`dig-toponyme-pingon-parallele-2026-12-03.md`](dig-toponyme-pingon-parallele-2026-12-03.md) · récit [`chapitres.html#toponymie`](../../chapitres.html#toponymie) · Archive [`?view=pieces#toponymie`](../../recherche.html?view=pieces#toponymie) |
+| Pinget savoyard · AD13 Pigonnet · AD73 &lt;1480 · Gros | Geneanet ; Fenouillet ; suisse-romande ; WP Mollard | [`dig-pinget-ad13-ad73-gros-2026-12-03.md`](dig-pinget-ad13-ad73-gros-2026-12-03.md) · `#pinget` · `#archives-lieu` |
 | Memorie Pingon 1792 | IA TO0E047504 | [`dig-memorie-pingon-1792-2026-12-03.md`](dig-memorie-pingon-1792-2026-12-03.md) · OCR [`extraits/memorie-pingon-1792-antiquite-ocr.txt`](extraits/memorie-pingon-1792-antiquite-ocr.txt) |
 | Dig 1566 + Nostredame | Arrêt OCR + Google Books | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md) · crops [`nostredame-1614/`](nostredame-1614/) · OCR [`extraits/`](extraits/) |
 | Esthétique / héraldique 3 déc. 2026 | Armorial, Lochieu, Dupra, médaille, Pignone, Mécalac | [`esthetique-heraldique-2026-12-03.md`](esthetique-heraldique-2026-12-03.md) · `../aesthetics/` |
