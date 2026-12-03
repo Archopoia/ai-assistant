@@ -2,6 +2,8 @@
 
 Site de la maison : le récit, l’arbre, les personnes, les pièces et le journal de recherche. Tout est en français, et chaque fait du récit renvoie à une pièce.
 
+Avant d’écrire ici, un agent lit [`AGENTS.md`](AGENTS.md) : l’intention (honorer la maison, sans inventer), le ton, les sources, et les ancres à ne pas casser.
+
 ## Pages
 
 | Page | Rôle |
