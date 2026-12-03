@@ -90,7 +90,7 @@ Ce qui a créé la confusion tient surtout à quatre choses.
 3. Des armes de base qui se ressemblent, azur et fasce d’or.
 4. Des noms qui se ressemblent, *Pingon*, *Pigono*, *Pignone*.
 
-Rien de tout cela ne prouve une parenté mâle à mâle entre les deux maisons.
+Rien de tout cela ne prouve une parenté mâle à mâle entre les deux maisons. Dossier détaillé (méthodes croisées, Pignone del Carretto inclus) : [`pieces/sources/pignone-del-carretto-vs-pingon-2026-12-03.md`](./pieces/sources/pignone-del-carretto-vs-pingon-2026-12-03.md).
 
 ---
 
