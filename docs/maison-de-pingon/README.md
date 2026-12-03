@@ -11,7 +11,7 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 | `branches.html` | Carte des ensembles (antiquité → vivante) |
 | `arbre.html` | Canvas pan/zoom — **toutes** les lignes |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
-| `recherche.html` | Journal des digs |
+| `recherche.html` | **Archive** searchable (règle `REGLE-ARCHIVES.md`) |
 | `preuves.html` | Galerie des pièces |
 | `data/family.json` | Source de vérité personnes |
 | `AGENTS.md` | **Maximize + pro-maison** (agents) |

@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap inner">
     <a class="brand" href="monographie.html">Maison de Pingon<small>Monographie familiale</small></a>
@@ -30,7 +31,7 @@
     <p class="lede">Toutes les images, PDF libres et aperçus Folia colligés pour le dossier. Cliquez une vignette pour ouvrir le fichier.</p>
   </div>
 </section>
-<main class="wrap">
+<main id="contenu" class="wrap">
   <nav class="proof-tabs chip-group" aria-label="Sections preuves" role="tablist">
     <button type="button" class="chip" role="tab" aria-selected="true" aria-controls="tab-mariage" id="tabbtn-mariage" data-tab="mariage">Mariage 1789</button>
     <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-requete" id="tabbtn-requete" data-tab="requete">Requête 1906</button>
@@ -266,5 +267,6 @@
   show(hash);
 })();
 </script>
+<script src="assets/site-ux.js" defer></script>
 </body>
 </html>
