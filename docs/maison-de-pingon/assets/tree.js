@@ -948,13 +948,16 @@
     viewport.addEventListener("pointerdown", (ev) => {
       if (ev.button !== 0) return;
       if (ev.target.closest("button, a, input, .person-card, .twig, .time-axis")) return;
+      ev.preventDefault();
       dragging = true;
       dragOrigin = { x: ev.clientX - view.x, y: ev.clientY - view.y };
       viewport.classList.add("is-panning");
+      window.getSelection()?.removeAllRanges();
       viewport.setPointerCapture(ev.pointerId);
     });
     viewport.addEventListener("pointermove", (ev) => {
       if (!dragging || !dragOrigin) return;
+      ev.preventDefault();
       view.x = ev.clientX - dragOrigin.x;
       view.y = ev.clientY - dragOrigin.y;
       applyView();
@@ -964,10 +967,15 @@
       dragging = false;
       dragOrigin = null;
       viewport.classList.remove("is-panning");
+      window.getSelection()?.removeAllRanges();
       try {
         viewport.releasePointerCapture(ev.pointerId);
       } catch (_) {}
     };
+    viewport.addEventListener("selectstart", (ev) => {
+      if (dragging || ev.target.closest(".tree-stage")) ev.preventDefault();
+    });
+    viewport.addEventListener("dragstart", (ev) => ev.preventDefault());
     viewport.addEventListener("pointerup", endPan);
     viewport.addEventListener("pointercancel", endPan);
   }
