@@ -13,8 +13,9 @@
    - Extrait OCR / transcription → `pieces/sources/extraits/` (toujours avec l’en-tête de citation)
    - Note de dig → `pieces/sources/*.md` + ligne dans `pieces/sources/README.md`
 4. **Si image / PDF / Folia** : remplir aussi le mode **Pièces** (`?view=pieces`, onglets Mariage / PDF / Guichenon / …).  
-5. **Si le texte est manuscrit ou OCR douteux** : garder **image + transcription** (les deux).  
-6. **Ne jamais résumer à la place d’archiver** : le plaidoyer / monographie peuvent synthétiser ; l’Archive doit garder le détail et le lien vers le fichier.
+5. **Figcaption = source trouvable.** Toute image en galerie Pièces (et figures Journal similaires) porte dans la légende un lien **Source :** vers l’URL d’origine (Commons, Blasonario / planche JPG, badigit, AD ark, Gallica, Google Books, Geneanet tree, FranceArchives, Mirador…). Pas seulement le fichier local.  
+6. **Si le texte est manuscrit ou OCR douteux** : garder **image + transcription** (les deux).  
+7. **Ne jamais résumer à la place d’archiver** : le plaidoyer / monographie peuvent synthétiser ; l’Archive doit garder le détail et le lien vers le fichier.
 
 ## Ce qui ne doit jamais se perdre
 
