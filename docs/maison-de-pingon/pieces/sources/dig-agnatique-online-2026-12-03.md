@@ -1,6 +1,6 @@
 # Dig agnatique en ligne — 3 déc. 2026 (Europe/Paris)
 
-Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Aranc (1424) → Jean-Antoine Pigoz (1644). **Aucun email sortant.** Automatisation : timer horaire `pingon-agnatic-dig` + one-shot Firecrawl resume.
+Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Aranc (1424) → Jean-Antoine Pigoz (1644). **Aucun email sortant.** Automatisation : timer **horaire** `pingon-agnatic-dig` (3600 s ; ramené de 15 min le 3 déc. ~16h Europe/Paris).
 
 ## Verdict de ce cycle
 
@@ -74,5 +74,9 @@ Fermer 1424→1644. Les minutes Rivat `3 E 1774/1775`, la généalogie Dôle du 
 ## Suite automatisée
 
 1. Au refresh Firecrawl : scrape Geneanet + Foras + viewer AD Ain.
-2. Timer horaire : retester sources libres, colliger, commit.
+2. Timer **horaire** (3600 s) : retester sources libres, colliger, commit, merge main.
 3. Jamais d’email sortant (drafts AD Ain du 1er déc. laissés intacts).
+
+### Cycle bilan page (~16h Europe/Paris)
+
+Bilan « consulté / trouvé / salle » ajouté en tête de `recherche.html`. Timer 15 min → horaire.
