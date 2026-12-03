@@ -36,7 +36,7 @@ Avant **1667** (ordonnance de Saint-Germain), le double registre paroissial n’
    Aranc relevait de Lyon. Les guides diocésains (Cattin) signalent registres de provisions de chapelles et visites pastorales. La visite Bugey **1654–1656** (Camille de Neuville) est publiée (Amis des archives de l’Ain, 2001). C’est la source probable de la phrase « possession de la famille PINGON d’Aranc » pour Saint-Michel. Une provision de 1661 pourrait nommer le titulaire et le patron — sans établir à elle seule le père de Jean-Antoine.
 
 3. **Comptes de châtellenie savoyards — AD Côte-d’Or**  
-   Les comptes du Bugey sont hors Ain. Pour la zone d’Aranc, les AD Ain renvoient notamment à **Lompnès** (`B 803`, `B 8207–8239`) et Corlier (`B 631`). Présence d’un Pingon = ancrage local, pas filiation.
+   Les comptes du Bugey sont hors Ain. **Correction de carte (3 déc. 2026)** : Aranc n’est pas sous Lompnès. L’inventaire Garnier/Rossignol (IA) place **Arant / Rougemont / Corlier / Izenave** dans la seigneurie de La Vallée acquise par Savoie, comptes de **Saint-Germain** (`B 9627`, 1409–13) et mentions dans les comptes de **Saint-Rambert** (`B 9811`, `B 9816`, `B 9833–9834`, XVe). Lompnès (`B 8207–8239`) a des rôles de feux (1435–1451) utiles en Bugey, mais **pas** comme châtellenie d’Aranc. Poncin `B 8968–8972` (1457) nomme Humbert Pingon, secrétaire — déjà écarté comme sire / autre contexte. Présence d’un Pingon = ancrage local, pas filiation.
 
 4. **Reconnaissances de fief / terriers (Fonds de Savoie, AD Côte-d’Or ; terriers AD Ain)**  
    Les reconnaissances savoyardes (XIVe–XVIe) identifient souvent la provenance du bien. Un terrier peut énumérer les détenteurs successifs. Enchaîner des tenements Pingon à Aranc / Rougemont / Salagnat reste une piste de **continuité**, à croiser avec des actes « fils de ».
@@ -58,8 +58,9 @@ Avant **1667** (ordonnance de Saint-Germain), le double registre paroissial n’
 1. Figer la génération 1644 sur **actes** : contrat Rivat + testament 1648 + BMS Aranc/Boyeux (pas lucile1950).  
 2. Remonter génération par génération avec notaires et partages, **sans sauter** au XVe.  
 3. En parallèle, lire la **chapellenie** (visite 1655 imprimée + provisions Lyon) et la **généalogie Dôle** du carton — pour savoir si les Pigoz sont même candidats, ou si Dôle occupe déjà la cadette.  
-4. Puis seulement : Lompnès / reconnaissances / terriers pour des Pingon mâles datés entre Antoine (1437) et 1644.  
-5. Tout raccord roture ↔ noblesse reste une **hypothèse argumentée** jusqu’à un acte « fils de » ou un faisceau explicite.
+4. Puis seulement : comptes **Saint-Germain / Saint-Rambert / Rougemont** (AD Côte-d’Or), reconnaissances / terriers, pour des Pingon mâles datés entre Antoine (1437) et 1644.  
+5. Visite Neuville 1654–1656 : volume imprimé aux Amis des archives de l’Ain (Sofa Ain, cote `24.1 CAT`) — pas de PDF libre.  
+6. Tout raccord roture ↔ noblesse reste une **hypothèse argumentée** jusqu’à un acte « fils de » ou un faisceau explicite.
 
 ## Références ouvertes
 
