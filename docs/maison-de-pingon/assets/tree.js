@@ -430,7 +430,7 @@
     const block = document.createElement("section");
     block.className = "branch-block";
     block.dataset.branch = branchId;
-    block.style.setProperty("--branch", meta.color || "#2f5d50");
+    block.style.setProperty("--branch", meta.color || "#2f5a96");
 
     const head = document.createElement("header");
     head.className = "branch-head";

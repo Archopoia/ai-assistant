@@ -35,31 +35,31 @@
     {
       "id": "aranc-medieval",
       "label": "Nobles d’Aranc (XVe)",
-      "color": "#8a5a2b",
+      "color": "#1e3d6e",
       "note": "Pierre, François (testament de 1424), Pierre le secrétaire ducal, Benoît et d’autres sont documentés aux Archives du Rhône, cote 1E2328. C’est la souche revendiquée de Prangin."
     },
     {
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
-      "color": "#2f5d50",
+      "color": "#2f5a96",
       "note": "Chez lucile1950, Joseph vient de Claude, né en 1668, et d’Anne (Galeroz) Jasseron. Claude vient d’Étienne, mort en 1705, qui vient de Jean-Antoine, marié en 1644. Faust3 omet les parents de Joseph. La particule est dans le registre de 1789. Belley rectifie le nom en 1906. Aucun pont agnatique vers Cusy n’est prouvé."
     },
     {
       "id": "savoy",
       "label": "Maison savoyarde Cusy–Prangin",
-      "color": "#6b3f24",
+      "color": "#8f7328",
       "note": "Cusy, Prangin, Sallenôves. L’inventaire des Archives du Rhône dit la maison « originaire d’Aranc ». Elle est hors des listes modernes de noblesse subsistante."
     },
     {
       "id": "collateral",
       "label": "Collatéraux d’Aranc",
-      "color": "#4a5d73",
+      "color": "#5c6d86",
       "note": "Alexis est vice-châtelain. Agathe est l’épouse de 1789. Il y a le chanoine de Lagnieu, Antoine né en 1680 et vicaire en 1736, et les praticiens du XVIIe siècle, Jean et Nalliod. C’est le même monde arancien."
     },
     {
       "id": "dole",
       "label": "Cadette Franche-Comté (Dôle / Étrepigney)",
-      "color": "#5c4a3a",
+      "color": "#7a4558",
       "note": "L’arrêt de 1779 dit que la postérité de François d’Aranc « subsiste encore à Dôle ». La cote 1E2328 a le baptême de Claude-Antoine, né en 1698 à Étrepigney (Jura, arrondissement de Dole). Ce n’est pas la ligne Pigoz vivante."
     }
   ],
