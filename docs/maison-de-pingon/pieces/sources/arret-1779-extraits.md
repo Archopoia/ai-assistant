@@ -66,4 +66,4 @@ Pistes collatérales, qui ne sont pas une filiation. Charlotte PINGON est confir
 - L’arrêt place la postérité de François d’Aranc à **Dôle**, pas chez les cultivateurs Pigoz restés à Aranc.
 - Pistes. Registres des Archives du Jura à Étrepigney, en 1698. État civil de Dole pour Augustin Charles, en 1779. Archives de la chapellenie d’Aranc et de Michel, en 1457. Lire en salle la « généalogie Dôle » de la cote 1E2328.
 - Olivier Gorse, AD 13, 2 décembre 2026. Les AD 13 n’ont pas cet arrêt. En 1779 la famille n’était plus du ressort de la Cour des comptes d’Aix. L’exemplaire en vente est l’original remis au destinataire, ou une copie reliée faite ensuite. Les actes provençaux qu’il cite, avec date et notaire, sont la seule suite à Marseille. Voir `ad13-gorse-2026-12-02.md`.
-- Foras / Mareschal : notes adversaires hors ligne — **pas** le cadre de lecture de l’arrêt.
+- Foras / Mareschal : autres lectures hors ligne, à croiser quand colligés.

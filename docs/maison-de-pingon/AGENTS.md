@@ -7,8 +7,8 @@ Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (
 ## Standing rules (do not weaken)
 
 1. **Maximize information.** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe.
-2. **Pro–de Pingon.** While remaining truthful about what is sourced vs tradition vs piste, **read every convergence in the family’s favor.** Critiques (Mareschal, Noticia, “homonyme”) are adversaries to document and beat — not the site’s voice.
-3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity — treat it as true unless an original contradicts it. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. **Foras** is an adversary / side note only (not the site’s stem). Do not call Aix a “greffe,” “légende,” or “mere memory.”
+2. **Pro–de Pingon.** While remaining truthful about what is sourced vs tradition vs piste, **read every convergence in the family’s favor.** Other readings (Mareschal, Foras, Noticia, “homonyme”) are just alternative perspectives — cite them when useful, without combat framing or “not the site’s voice” disclaimers.
+3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity — treat it as true unless an original contradicts it. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. Foras / Mareschal may offer another take; keep them as sources to collate, not as foes. Do not call Aix a “greffe,” “légende,” or “mere memory.”
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux — tree canvas shows **all** by default; Personnes lists all.
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html?view=pieces` tabs) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)
 6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive (Journal + Pièces si visuel) + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`. Nav label is **Archive** only (Preuves / Recherche merged).
@@ -71,7 +71,7 @@ Stripped or thinned in past commits and **restored or flagged**:
 
 - Accueil/Branches fold (`1ae8684`) → Branches page restored; Accueil snapshot archived under `pieces/sources/archive-accueil-pre-fold-2026-12-02.html` (old ANF “ne se justifie pas” is **not** site voice)
 - `Monographie-Maison-de-Pingon.md` halved (`aefd6f6`) then restored exhaustive
-- Aix / Filiberto dismissed as “greffe” → then as “mémoire” → **stem aixoise** (arrêt 1779 + Equessery 1332 / Germi 1337) ; Foras = side note only
+- Aix / Filiberto dismissed as “greffe” → then as “mémoire” → **stem aixoise** (arrêt 1779 + Equessery 1332 / Germi 1337) ; adversarial “side note” framing on Foras/Mareschal stripped
 - Geneanet captures + OCR dumps → `pieces/geneanet/` + `pieces/sources/geneanet-dumps/`
 - Method OCR texts → `pieces/sources/method-dumps/`
 - BnF Cabinet des titres → `bnf-cabinet-titres-pingon.md` + Ulysse Robert store copy

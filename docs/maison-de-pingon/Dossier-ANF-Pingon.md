@@ -46,7 +46,7 @@ Ce n’est **pas** encore un acte de père à fils entre 1424 et 1644. Ce sont p
 
 **Plafond de la ligne vivante.** Jean Pigoz, sur dubreuil, en génération oc=2. Ses parents sont inconnus. Des souches Pigoz parallèles figurent sur le même arbre, sans fusion. L’une va de Grand Claude à Charles, né en 1657. L’autre va de Pierre, époux d’une David, à Jean, qui épouse Maygre en 1662 à Saint-Rambert. En 1696, Charles épouse Benoite Pingon Mathieu. Les parents de Benoite manquent.
 
-Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison titrée de Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste : une branche au service ducal (Pierre → Cusy / Prangin), une autre restée au village (Pigoz). Le maillon père→fils 1424–1644 / collation Joseph 1725 est la **prochaine pièce** (Rivat, Barbier, mairie de Vieu) — pas une réfutation. Noticia range encore Jean-Louis et Jean-Julien dans une « famille homonyme non noble » : c’est le **contre-argument officiel** que le faisceau du site travaille à battre.
+Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison titrée de Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste : une branche au service ducal (Pierre → Cusy / Prangin), une autre restée au village (Pigoz). Le maillon père→fils 1424–1644 / collation Joseph 1725 est la **prochaine pièce** (Rivat, Barbier, mairie de Vieu) — pas une réfutation. Noticia range encore Jean-Louis et Jean-Julien dans une « famille homonyme non noble » — autre lecture ; le faisceau du site va dans le sens d’une seule souche.
 
 ---
 
@@ -130,7 +130,7 @@ La question n’est pas « avaient-ils un *de* ? » (oui, 1789) ni « étaient-i
 
 **Chemin à défendre — 2. Branche cadette / restée au village de la maison savoyarde.** Auteur : François 1424 / Antoine 1437 / Pierre secrétaire (Malte, Foras, 1E, arrêt 1779). Il faut la **chaîne agnatique** jusqu’à Joseph × Mollie puis Claude François. Documents en main, la chaîne vivante est solide depuis Joseph ; le pont 1424–1644 (et parents de Joseph) est **en file d’attente salle** (Rivat `3E1774–1780`, Barbier, 1E2328 physique, mairie Vieu). Avec ce pont, la Savoie annexée 1860 ouvre la voie. Sans lui, dépôt prématuré — **pas** dossier vain.
 
-**Chemin adverse — 1. Homonymie pure** (Noticia). Contre-argument officiel. Le faisceau (origine Aranc, Pierre, chapelle, Dôle fondatrice, patronage Gaspard, particule / *écuyer*) travaille contre lui.
+**Autre lecture — 1. Homonymie pure** (Noticia). Le faisceau (origine Aranc, Pierre, chapelle, Dôle fondatrice, patronage Gaspard, particule / *écuyer*) plaide plutôt pour une seule maison.
 
 **Chemin 3 — Noblesse bugiste distincte.** Bugey français depuis **1601** : il faudrait un acte récognitif *propre*. Non produit. Moins favorable que le chemin 2, qui réutilise les actes déjà connus de la maison titrée.
 

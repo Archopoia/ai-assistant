@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-**Statut site : side note / adversaire.** Le récit suit l’arrêt de Turin 1779 (souche aixoise Equessery 1332 / Germi 1337), pas le nobiliaire de Foras. On garde la cote pour collation éventuelle ; on ne s’en sert pas comme voix du site.
+Cote bibliographique à colliger. L’arrêt de Turin 1779 (Equessery 1332 / Germi 1337) reste la lecture retenue pour la souche ; Foras IV offre une autre perspective (Poncin, extinction), à croiser quand le fascicule est sous les yeux.
 
 ## Cible bibliographique
 
@@ -25,5 +25,5 @@ Source de la pagination : notices de libraires (Le Beau Livre, fascicules IV/26�
 
 ## Suite (basse priorité)
 
-1. Colliger l’article **de Pingon** de Foras, tome IV, p. 393+, uniquement pour noter ce qu’il affirme (extinction, Poncin) face à l’arrêt.
-2. Priorité salle réelle : Equessery 1332 / Germi 1337 — voir `ad13-equessery-1332-germi-1337-map.md`.
+1. Colliger l’article **de Pingon** de Foras, tome IV, p. 393+ (extinction, Poncin, etc.).
+2. Priorité salle parallèle : Equessery 1332 / Germi 1337 — voir `ad13-equessery-1332-germi-1337-map.md`.
