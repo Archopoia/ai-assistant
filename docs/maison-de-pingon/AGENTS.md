@@ -2,6 +2,8 @@
 
 This folder is the **pro–de Pingon** family website. Future agents must treat it as an **information maximizer** for the house, not a minimizer or skeptic’s brief.
 
+Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (for example `monographie.html#aranc`). Static files, no Jekyll (`.nojekyll`). French. `noindex`. Private family site: do not add a public call to share it. The rest of the repository is a wellness app — leave it alone unless asked.
+
 ## Standing rules (do not weaken)
 
 1. **Maximize information.** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe.
@@ -12,36 +14,64 @@ This folder is the **pro–de Pingon** family website. Future agents must treat 
 6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`.
 7. **No outgoing email** unless the human explicitly asks.
 8. **Geneanet = pistes**, never sole proof — but keep and display every useful tree capture.
-9. **Git:** feature branch `cursor/<name>-e4c8`, commit, push, PR → merge `main` so GitHub Pages updates.
+9. **Git:** feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push, PR → merge `main` so GitHub Pages updates.
+10. **Do not restyle** the heraldic azure / or / argent `assets/site.css` unless asked. Do not rename pages, break links, or remove an `id`.
 
 ## Before cutting anything
 
 If a commit would remove text, people, or images from this site, **stop**. Archive into `pieces/sources/` or restore from git history (`git log -p -- docs/maison-de-pingon/`) instead.
 
+## Intent & voice (récit)
+
+This site honors and promotes the Maison de Pingon and its members, including the living ones who already appear. It is a family récit, not a brief against the family and not a place to manufacture a noble descent.
+
+Site-facing prose is French, as a skilled person would write it: intelligent, factual, warm, pleasant. A récit (monograph, narrative sections of the journal, ANF dossier story, person summaries) is flowing prose with an arc — not a stack of bullets where a paragraph can carry the same facts. Tie people, places, events, titles, alliances, and periods together, and cross-link them.
+
+After each fact, cite it inline: URL, archive cote, portrait or image, charter, or book with page when known. Keep existing `figure.cite` blocks. Do not drop a source that is already on the site.
+
+Cross-links, wherever the structure allows:
+
+- `personnes.html#<id>` and `arbre.html#<id>` for a person
+- `monographie.html#<anchor>` for a section of the récit
+- `preuves.html#<tab>` for a gallery tab
+
+Do not claim a biological link the act does not state. Soft claims stay soft; unverified claims are named in the PR, not hardened into facts.
+
+## What stays a list / apparatus
+
+- `recherche.html`: inventory, numbered method, reading-room queue, dated log — keep scannable. Stories may be prose; cotes stay findable. **Never collapse Archive UX** (search, chips, `data-cat`, TOC).
+- `pieces/sources/*.md`: working extracts. Keep quotations and cotes.
+- `data/family.json` → `dateAudit.*`: record conflicts; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Current corpus is **112+** people (not 86).
+- Notes list in `preuves.html` and the source table in `pieces/sources/README.md`.
+
 ## Key entry points
 
 | Path | Role |
 |------|------|
-| `monographie.html` | Récit (tabs Savoie / Aranc) |
+| `monographie.html` | Récit (tabs Savoie / Aranc). Anchors: `#antiquite`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#anf`, … |
 | `arbre.html` | Canvas pan/zoom, all lines |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
-| `preuves.html` | Gallery of pièces |
-| `recherche.html` | **Archive** searchable (dig journal + Pignone + OCR) |
+| `preuves.html` | Gallery — `panels` must include every tab (`geneanet`, `methode`, `armoiries`, …) |
+| `recherche.html` | **Archive** searchable (dig journal + Pignone + esthétique + OCR) |
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
 | `branches.html` | Branch map (all ensembles) |
 | `data/family.json` | Source of truth for people |
 | `Dossier-ANF-Pingon.md` | ANF chemin (best case = branche restée à Aranc) |
 | `Monographie-Maison-de-Pingon.md` | Long-form synthesis (keep exhaustive) |
+| `pieces/aesthetics/` | Heraldic / aesthetic captures |
 
 ## Audit note (2026-12-03)
 
 Stripped or thinned in past commits and **restored or flagged**:
+
 - Accueil/Branches fold (`1ae8684`) → Branches page restored; Accueil snapshot archived under `pieces/sources/archive-accueil-pre-fold-2026-12-02.html` (old ANF “ne se justifie pas” is **not** site voice)
 - `Monographie-Maison-de-Pingon.md` halved (`aefd6f6`) then restored exhaustive
-- Aix / Filiberto dismissed as “greffe” → reframed as **mémoire d’antiquité conservée** (Dossier, thèse connective, Guichenon note, Recherche)
+- Aix / Filiberto dismissed as “greffe” → reframed as **mémoire d’antiquité conservée**
 - Geneanet captures + OCR dumps → `pieces/geneanet/` + `pieces/sources/geneanet-dumps/`
-- Method OCR texts → `pieces/sources/method-dumps/` (37)
+- Method OCR texts → `pieces/sources/method-dumps/`
 - BnF Cabinet des titres → `bnf-cabinet-titres-pingon.md` + Ulysse Robert store copy
 - Standing preuves rule → `pieces/sources/pingon-preuves-always-fill.md`
+- Esthétique dig (#35) closed unmerged → restored `pieces/aesthetics/` + `esthetique-heraldique-2026-12-03.md` + Archive `#esthetique` + Preuves Armoiries gallery
+- Récit rewrite (#41) → prose/anchors folded **without** taking its thinned `family.json` (86) or Archive rewrite
 
 Linked but never committed: `Maison-de-Pingon-texte-integral.md` / Folia full transcriptions — use Folia + `README-store.md` until re-imported. **Before any future thin/fold:** `git log -p -- docs/maison-de-pingon/` and restore first.

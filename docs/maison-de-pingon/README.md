@@ -12,7 +12,8 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 | `arbre.html` | Canvas pan/zoom — **toutes** les lignes |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
 | `recherche.html` | **Archive** searchable (règle `REGLE-ARCHIVES.md`) |
-| `preuves.html` | Galerie des pièces |
+| `preuves.html` | Galerie des pièces (dont Armoiries / esthétique) |
+| `pieces/aesthetics/` | Captures héraldiques & objets |
 | `data/family.json` | Source de vérité personnes |
 | `AGENTS.md` | **Maximize + pro-maison** (agents) |
 
