@@ -1,26 +1,26 @@
 # Maison de Pingon — monographie familiale (GitHub Pages)
 
-Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les preuves et le journal restent à part.
+Site statique **pro–de Pingon** : maximiser toute information utile sur la maison (toutes branches), faits sourcés + traditions défendues. Voir **[`AGENTS.md`](./AGENTS.md)** — règles obligatoires pour les agents futurs.
 
 ## Pages
 
 | Page | Rôle |
 |------|------|
 | `index.html` | Renvoie au récit |
-| `monographie.html` | Récit. Sous-onglets : lignée savoyarde, lignée d’Aranc |
-| `branches.html` | Ancienne carte des branches. Renvoie au récit |
-| `arbre.html` | Arbre (fiches, recherche) |
-| `personnes.html` | Annuaire : charges, faits, notices — lié à `arbre.html#id` |
-| `recherche.html` | Journal vivant des sources |
-| `preuves.html` | Galerie : images 1789/1906, PDF, aperçus Guichenon |
-| `data/family.json` | Données |
+| `monographie.html` | Récit (onglets Savoie / Aranc) |
+| `branches.html` | Carte des ensembles (antiquité → vivante) |
+| `arbre.html` | Canvas pan/zoom — **toutes** les lignes |
+| `personnes.html` | Annuaire ↔ `arbre.html#id` |
+| `recherche.html` | Journal des digs |
+| `preuves.html` | Galerie des pièces |
+| `data/family.json` | Source de vérité personnes |
+| `AGENTS.md` | **Maximize + pro-maison** (agents) |
 
 ## Live
 
 - https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/
-- Récit : `…/monographie.html`
-- Recherche : `…/recherche.html`
+- Récit · Arbre · Personnes · Branches · Preuves · Recherche
 
-## Verdict recherche (2026-12-03)
+## Verdict (meilleur cas, 2026-12-03)
 
-La maison titrée est **originaire d’Aranc** (AD Rhône). Nobles d’Aranc dès **1424**. Lignée vivante documentée depuis **1725** (actes à colliger). Le maillon père→fils 1424–1644 est la **prochaine pièce** en salle (Rivat, 1E2328, Foras IV).
+Maison titrée **originaire d’Aranc** (AD Rhône) + mémoire d’antiquité Filiberto/Guichenon **conservée**. Lignée vivante documentée depuis 1725 (actes à colliger). Maillon père→fils 1424–1644 = priorité salle (Rivat, 1E2328, Foras IV).

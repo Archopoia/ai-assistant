@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maison de Pingon — monographie familiale</title>
+<meta name="robots" content="noindex,nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap inner">
+    <a class="brand" href="index.html">Maison de Pingon<small>Monographie familiale</small></a>
+        <nav class="nav" aria-label="Principal">
+      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="arbre.html">Arbre</a>
+      <a href="branches.html">Branches</a>
+      <a href="monographie.html">Récit</a>
+      <a href="preuves.html">Preuves</a>
+      <a href="recherche.html">Recherche</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker">Bugey, Savoie, état civil</span>
+    <h1>Maison de Pingon</h1>
+    <p class="lede">La maison titrée se dit <em>originaire d’Aranc</em>, d’après les Archives du Rhône. La lignée vivante y habite encore. Entre les deux, il y a un village et une chapelle. Aucun pont agnatique n’est prouvé, pour l’instant.</p>
+    <div class="btn-row">
+      <a class="btn" href="arbre.html">Explorer l’arbre</a>
+      <a class="btn btn-ghost" href="branches.html">Distinguer les branches</a>
+      <a class="btn btn-ghost" href="recherche.html">Journal de recherche</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="grid-2">
+    <article class="card">
+      <h2>Ligne vivante, par dates</h2>
+      <p>1725 est un mariage, pas une naissance. Joseph n’a pas de millésime de naissance dans les fiches.</p>
+      <ol class="ligne-datee" id="ligne-datee">
+        <li>Chargement des dates…</li>
+      </ol>
+      <div class="btn-row">
+        <a class="btn btn-ghost" href="arbre.html">Ouvrir l’arbre daté</a>
+      </div>
+    </article>
+    <article class="card">
+      <h2>Verdict ANF (court)</h2>
+      <p>Une origine géographique commune n’est pas une filiation. La particule de 1789, et celle de 1906, ne font pas un acte récognitif. Sans chaîne agnatique de 1424 à 1725, ou vers Cusy, un dépôt à l’ANF pour la branche vivante ne se justifie pas.</p>
+      <div class="btn-row">
+        <a class="btn btn-ghost" href="branches.html">Voir le tableau des liens</a>
+      </div>
+    </article>
+  </div>
+
+  <h2 style="font-family:var(--font-display);margin-top:2.2rem">Parcours</h2>
+  <div class="grid-2" style="margin-top:1rem">
+    <a class="card" href="arbre.html" style="text-decoration:none;color:inherit">
+      <h2>1 · Arbre</h2>
+      <p>Fiches, recherche, filtres de branche et liens profonds, sur le modèle de Geneanet et de webtrees.</p>
+    </a>
+    <a class="card" href="monographie.html" style="text-decoration:none;color:inherit">
+      <h2>2 · Récit</h2>
+      <p>On y lit les origines savoyardes, la greffe onomastique bugiste, et la chronologie.</p>
+    </a>
+    <a class="card" href="preuves.html" style="text-decoration:none;color:inherit">
+      <h2>3 · Preuves</h2>
+      <p>Les captures du lot LOT2520, pour le 22 juin 1789, et la requête de Belley du 9 mai 1906.</p>
+    </a>
+    <a class="card" href="Dossier-ANF-Pingon.md" style="text-decoration:none;color:inherit">
+      <h2>4 · Source MD</h2>
+      <p>Le dossier d’instruction brut, mis à jour avec la collation de 1789.</p>
+    </a>
+  </div>
+
+  <article class="prose" id="dossier" style="margin-top:2rem"></article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Site statique GitHub Pages. Mis à jour le 1er décembre 2026 (Europe/Zurich). Interface : skills.sh, frontend-design et web-design-guidelines.</div>
+</footer>
+
+<script src="assets/dates.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+fetch('data/family.json')
+  .then(r => r.json())
+  .then(data => {
+    const by = Object.fromEntries(data.people.map(p => [p.id, p]));
+    const unions = data.dateAudit?.unions || [];
+    const line = document.getElementById('ligne-datee');
+    if (!line || !window.PingonDates) return;
+    const fmt = window.PingonDates.formatDate;
+    line.innerHTML = (data.focusLine || []).map(id => {
+      const p = by[id];
+      if (!p) return '';
+      const name = `${p.given} ${p.particle ? p.particle + ' ' : ''}${p.family}`.replace(/\s+/g, ' ').trim();
+      const birth = fmt(p.birth) || 'naissance absente';
+      const death = fmt(p.death) || 'décès absent';
+      const union = unions.find(u => u.partners.includes(id) && u.date);
+      const wed = union ? ` × ${union.date}${union.place ? ' · ' + union.place : ''}` : '';
+      return `<li><a href="arbre.html#${id}">${name}</a> — ° ${birth}${wed} · † ${death}</li>`;
+    }).join('');
+  })
+  .catch(() => {});
+
+fetch('Dossier-ANF-Pingon.md')
+  .then(r => r.text())
+  .then(md => { document.getElementById('dossier').innerHTML = marked.parse(md); })
+  .catch(() => {
+    document.getElementById('dossier').innerHTML = '<p><a href="Dossier-ANF-Pingon.md">Ouvrir le dossier Markdown</a></p>';
+  });
+</script>
+</body>
+</html>

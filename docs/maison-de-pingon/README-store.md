@@ -21,15 +21,16 @@ Mirador, Preuves : https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=
 
 Images JPEG, 100 dpi, en gris : `small/{preuves,m21,m22,gene}/`.
 
-## Verdict rapide (Pingon ↔ Pignone)
+## Verdict rapide (pro-maison)
 
-1. **Preuves de Malte, 1548–49.** La lignée est **savoyarde et locale**. Château ou lieu de **Pingon**, paroisse de **La Motte**, mandement de **Chambéry**. Le père est Louys, « le Maistre ». Aucune mention d’Aix, de Naples, ni de Pignone.
-2. **Généalogie 27-23.** Elle revendique une **origine en Provence, à Aix**, dès Henry en 1225. La branche aînée reste à Aix jusqu’à Honorat, mort. Association en **1566** de Philibert et de Louys. **Guillaume**, chancelier de Bohême, et **Naples (Robert)**, via Nostradame. **Aucune graphie Pignone ni Campagnola.**
-3. **Mémoires.** Guichenon **exige une preuve littérale** du chancelierat savoyard de Guillaume. La réponse avoue n’avoir qu’une carte sur parchemin, un inventaire de Cusy, et Nostradamus.
-4. **Cadre critique, hors manuscrit.** Mareschal et Muratore. Filiberto se greffe sur une famille provençale **« De Pigono »**, qui n’est pas Pignone. « De Pingon » vers 1522. Poncin. Voir les citations dans `../pingon-pignone-investigation.md`, section *Thèse « De Pigono »*, et dans `transcriptions/pertinent-extracts.md`.
+1. **Preuves de Malte, 1548–49.** Socle de terrain : **Pingon**, paroisse de **La Motte**, mandement de **Chambéry** ; Louys « le Maistre ».
+2. **Généalogie 27-23.** Mémoire d’ancienneté : **Aix**, Henry **1225**, Honorat, association **1566**, **Guillaume** (Bohême / Naples / Nostradame). **Conservée** sur le site (`savoy-tradition`). Aucune graphie Pignone dans 27-23.
+3. **Mémoires.** Guichenon demande la preuve littérale du chancelierat de Guillaume ; réponse = carte parchemin + inventaire Cusy + Nostradamus → **à colliger**, pas à effacer.
+4. **Pingone ≠ Pignone.** BnF : Pingon/Pingone **DB 525** ; Pignone **DB 524**. Voir [`pieces/sources/bnf-cabinet-titres-pingon.md`](./pieces/sources/bnf-cabinet-titres-pingon.md).
 
-## Texte intégral / monographie / ANF
+## Texte / monographie / ANF
 
-- [`Maison-de-Pingon-texte-integral.md`](./Maison-de-Pingon-texte-integral.md). Toutes les pièces, et la critique Pigono.
-- [`Monographie-Maison-de-Pingon.md`](./Monographie-Maison-de-Pingon.md). Synthèse lisible.
-- [`Dossier-ANF-Pingon.md`](./Dossier-ANF-Pingon.md). Instruction ANF. Absente des listes de familles subsistantes. Inventaire des actes. Lacunes.
+- Transcriptions Folia : référencées ci-dessus (`transcriptions/` dans le store Folia d’origine — à réimporter si absentes du dépôt). Aperçus JPEG dans `pieces/guichenon/`.
+- [`Monographie-Maison-de-Pingon.md`](./Monographie-Maison-de-Pingon.md). Synthèse **exhaustive** (restaurée).
+- [`Dossier-ANF-Pingon.md`](./Dossier-ANF-Pingon.md). Chemin ANF — meilleur cas branche restée à Aranc.
+- [`AGENTS.md`](./AGENTS.md). Règle maximize + pro–de Pingon.
