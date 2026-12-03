@@ -3208,18 +3208,22 @@
       "particle": "de",
       "birth": "",
       "death": "",
-      "place": "La Motte / Chambéry",
+      "place": "La Motte-Servolex (hameau Pingon) / Chambéry",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Grand-père d’Antoine (Malte 1549) ; époux de Bona de Gruet",
-      "summary": "Grand-père d’Antoine dans les preuves de Malte : Louys, époux de Bona de Gruet. Père de Louis II. La maison lit ici la continuité depuis le service ducal (Pierre secrétaire → … → Louis).",
+      "occupation": "Secrétaire ducal ; bâtisseur de la maison-forte de Pingon (~1480) ; époux de Bona de Gruet",
+      "summary": "Grand-père d’Antoine dans les preuves de Malte : Louys, époux de Bona de Gruet. Père de Louis II. Construit vers 1480 la maison-forte au lieu encore nommé Pingon (La Motte-Servolex ; Chemin Louis de Pingon). Continuité Pierre secrétaire → Louis Ier → Louis II → Filiberto / Antoine Malte.",
       "tags": [
         "Malte 1549",
-        "La Motte"
+        "La Motte",
+        "maison-forte ~1480",
+        "toponyme Pingon"
       ],
       "sources": [
         "Guichenon H 97 pièce 27-18bis",
-        "Arrêt 1779 (testament Louis II 1534)"
+        "Arrêt 1779 (testament Louis II 1534)",
+        "WP Emmanuel-Philibert / La Motte-Servolex",
+        "dig-motte-pingon-toponyme-2026-12-03.md"
       ],
       "parents": [
         "pierre-ayeul-malte",
