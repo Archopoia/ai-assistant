@@ -1,10 +1,12 @@
-name: Deploy Pingon dossier Pages
+name: Deploy Pingon redirect Pages
 
 on:
   push:
     branches: [main]
     paths:
       - 'maison-de-pingon/**'
+      - 'docs/**'
+      - 'index.html'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -14,8 +16,6 @@ permissions:
   id-token: write
 
 concurrency:
-  # Serialize this workflow only. cancel-in-progress false avoids dropping
-  # the github-pages artifact mid-upload when dig merges land close together.
   group: pages-pingon-docs
   cancel-in-progress: false
 
@@ -24,32 +24,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Stage Pages tree (site at repo Pages root)
+      - uses: actions/configure-pages@v5
+      - name: Stage redirect site
         run: |
-          # Public site lives immediately at Pages root (not under /docs/…)
-          mkdir -p _site
-          cp -a maison-de-pingon/. _site/
-          # Keep old /docs/maison-de-pingon/… bookmarks working
-          mkdir -p _site/docs
-          cp -a maison-de-pingon _site/docs/maison-de-pingon
-          # Alias without nesting
-          mkdir -p _site/maison-de-pingon
-          cat > _site/maison-de-pingon/index.html <<'HTML'
+          NEW='https://archopoia.github.io/Maison-de-Pingon/'
+          mkdir -p _site/docs/maison-de-pingon _site/maison-de-pingon
+          for dest in _site/index.html _site/docs/index.html _site/docs/maison-de-pingon/index.html _site/maison-de-pingon/index.html; do
+            cat > "$dest" <<HTML
           <!DOCTYPE html>
           <meta charset="utf-8" />
-          <meta http-equiv="refresh" content="0; url=../" />
-          <link rel="canonical" href="../" />
+          <meta http-equiv="refresh" content="0; url=${NEW}" />
+          <link rel="canonical" href="${NEW}" />
           <title>Maison de Pingon</title>
-          <p><a href="../">Maison de Pingon</a></p>
+          <p><a href="${NEW}">Maison de Pingon</a></p>
           HTML
+          done
           touch _site/.nojekyll
-      - name: Upload docs artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-
   deploy:
     needs: build
     environment:
@@ -57,6 +50,5 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4

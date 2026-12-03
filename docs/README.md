@@ -1,3 +1,3 @@
 # Docs
 
-- [Maison de Pingon](../maison-de-pingon/) — récit familial statique (GitHub Pages, **public**, à la racine du dépôt). Les agents lisent [AGENTS.md](../maison-de-pingon/AGENTS.md) avant d’y toucher.
+- [Maison de Pingon](https://github.com/Archopoia/Maison-de-Pingon) — public monography (own repo + Pages). Local stub redirects live under [`../maison-de-pingon/`](../maison-de-pingon/).
