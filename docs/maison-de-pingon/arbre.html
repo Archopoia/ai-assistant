@@ -5,15 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Arbre familial — Maison de Pingon</title>
 <meta name="robots" content="noindex,nofollow" />
+<meta name="theme-color" content="#eef1f7" />
+<meta name="color-scheme" content="light" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header class="site-header">
   <div class="wrap-wide inner">
-    <a class="brand" href="monographie.html">Maison de Pingon<small>Monographie familiale</small></a>
+    <a class="brand" href="monographie.html"><img class="brand-mark" src="pieces/blason-pingon.png" width="960" height="1056" alt="" decoding="async" /><span class="brand-text">Maison de Pingon<small>Monographie familiale</small></span></a>
     <nav class="nav" aria-label="Principal">
       <a href="arbre.html" aria-current="page">Arbre</a>
       <a href="monographie.html">Récit</a>
@@ -38,7 +41,7 @@
   </div>
 </section>
 
-<main class="wrap-wide">
+<main id="contenu" class="wrap-wide" tabindex="-1">
   <div class="tree-toolbar" role="toolbar" aria-label="Contrôles de l’arbre">
     <label for="tree-search">Rechercher</label>
     <input id="tree-search" type="search" placeholder="Augustin, 1906, Cusy…" autocomplete="off" />
@@ -75,5 +78,6 @@
 </footer>
 <script src="assets/dates.js" defer></script>
 <script src="assets/tree.js" defer></script>
+<script src="assets/site-ux.js" defer></script>
 </body>
 </html>
