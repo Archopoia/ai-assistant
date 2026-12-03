@@ -4,7 +4,7 @@ Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Ar
 
 ## Verdict de ce cycle
 
-**Pont non prouvé.** Aucun acte de père à fils nouveau entre 1424 et 1644. Les sources en ligne confirment l’état du 2 décembre. Les leviers qui pourraient encore fermer le trou sont **hors ligne** (salle AD Ain / AD Rhône / AD Jura / Turin / Foras papier / Peter Lang paywall).
+**Pont non prouvé.** Aucun acte de père à fils nouveau entre 1424 et 1644. Les sources en ligne confirment l’état du 2 décembre. Les leviers qui pourraient encore fermer le trou sont **hors ligne** (salle AD Ain / AD Rhône / AD Jura / Turin / Foras papier).
 
 ### Cycle méthode (~13h30 Europe/Paris)
 
@@ -45,15 +45,6 @@ Confirme : Antoine fils de François × Lyobard 1437 ; Michel chapelain 1457 non
 ### Inventaire PDF 1E2328 (re-extrait pypdf)
 
 Identique à la note déjà colligée. La « généalogie … Dôle … fondatrice de la chapelle d’Aranc » reste une **pièce physique** dans le carton.
-
-### Peter Lang DOI 10.3726/b22895 — table des matières (HTML public)
-
-Chapitre d’ouverture de **Pierre de Pingon** :
-
-- *Emmanuel-Philibert de Pingon : Généalogie familiale et carrière professionnelle*
-- sous-sections : **Fin de vie et descendance** → **Descendance directe : ses enfants** → **Descendance postérieure**
-
-C’est la cible littéraire n°1 pour un claim de ligne après Emmanuel-Philibert. **Texte derrière paywall.** Le PDF colloque `Pingon - Colloque.pdf` (117 Ko) est en pièce jointe Gmail Sent 31 VIII 2022 ; **pas d’API download** ici ; absent de Drive sous ce nom.
 
 ### REGAIN liste globale (confirmée)
 

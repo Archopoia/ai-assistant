@@ -1518,13 +1518,11 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Chercheur indépendant (généalogie / histoire familiale)",
-      "summary": "Il est le fils de Pierre-Joseph, et l’oncle de Hugues. Il remplace Hugues au colloque de Trinity College Dublin, le 16 septembre 2022, en Zoom, sur « généalogie familiale et carrière professionnelle ». Il a le chapitre Peter Lang de 2026, « Descendance postérieure ». Le PDF est derrière un paywall. Pingon-Colloque.pdf, dans Gmail Sent, n’est pas encore colligé ici.",
+      "summary": "Fils de Pierre-Joseph ; oncle de Hugues.",
       "tags": [
         "vivante",
         "auteur",
-        "généalogie familiale",
-        "TCD 2022",
-        "Peter Lang 2026"
+        "généalogie familiale"
       ],
       "parents": [
         "pierre-joseph"
@@ -1532,33 +1530,9 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "TCD French Dept Research Newsletter 2022–23",
-        "Peter Lang DOI 10.3726/b22895 (paywall)",
-        "Gmail Corey thread 29–31 VIII 2022 ; attachment Pingon - Colloque.pdf (Sent)",
-        "pieces/sources/README.md",
-        {
-          "label": "TCD French Dept Newsletter 2022–23",
-          "url": "https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf",
-          "kind": "pdf"
-        },
-        {
-          "label": "Peter Lang — DOI 10.3726/b22895 (paywall)",
-          "url": "https://www.peterlang.com/document/1561425",
-          "kind": "book"
-        }
+        "pieces/sources/README.md"
       ],
-      "links": [
-        {
-          "label": "TCD newsletter PDF",
-          "url": "https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf",
-          "kind": "pdf"
-        },
-        {
-          "label": "Peter Lang 2026 (paywall)",
-          "url": "https://www.peterlang.com/document/1561425",
-          "kind": "book"
-        }
-      ]
+      "links": []
     },
     {
       "id": "jean-1952",
