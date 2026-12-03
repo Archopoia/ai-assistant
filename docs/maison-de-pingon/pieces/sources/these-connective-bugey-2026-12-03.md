@@ -11,10 +11,10 @@ Site **pro-maison**, faits sourcés. Lecture privilégiée : une seule maison bu
 | Foras IV p. 403 (via Wikipédia *Emmanuel-Philibert de Pingon*) | Pierre de Pingon (*Pingonis*), **notaire de Poncin en Bugey**, appelé secrétaire du duc Louis Ier en **1448** — fondateur de la maison noble |
 | Arrêt 1779 + inventaire 1E2328 | **Pierre, secrétaire ducal**, est **neveu de François d’Aranc** (legs 1424) et **fils de Jean** (donation 1457) ; la chaîne de Louis II remonte à ce Pierre |
 | Guichenon H 97, 27-18bis | Malte Anthoine 1548–49 : château de Pingon, **La Motte / Chambéry** — pas Aix |
-| Guichenon 27-23 + Filiberto | Origine **Pigon / Aix** (Henry 1225) — lecture que Mareschal / Muratore / Foras traitent comme antiquité fabriquée |
+| Guichenon 27-23 + Filiberto + arrêt 1779 | Origine **Pigon / Aix** (Henry 1225) — **mémoire d’antiquité** que la maison porte ; Mareschal / Muratore la contestent, le site la **conserve** |
 | Treccani (*Pingone, Filiberto*) | Forme italienne **Pingone** ; petite noblesse savoyarde au service ducal — pas Naples |
 
-**Lecture connective.** Le Pierre secrétaire lié à Aranc (carton + arrêt) et le Pierre notaire de Poncin fondateur de Cusy (Foras) sont le **même nœud** ou le même réseau bugiste. Cusy fleurit depuis le Bugey ; Aix / Pignone est la greffe littéraire de Filiberto. Aranc n’est pas un accident d’homonymie : c’est le lieu que le fonds Prangin revendique comme origine.
+**Lecture connective.** Le Pierre secrétaire lié à Aranc (carton + arrêt) et le Pierre notaire de Poncin fondateur de Cusy (Foras) sont le **même nœud** ou le même réseau bugiste. Cusy fleurit depuis le Bugey. Aix / Henry est la **deuxième écriture** (Filiberto, 27-23, arrêt 1779) — pas à effacer. Aranc n’est pas un accident d’homonymie : c’est le lieu que le fonds Prangin revendique comme origine.
 
 ## 2. Faisceau Aranc ↔ maison titrée (après 1424)
 
@@ -38,7 +38,7 @@ Ce que la lecture **ne remplace pas** : un contrat / testament / BMS qui dise «
 ## 4. Pignone — où le placer
 
 - **Pingone** = italianisation savoyarde / piémontaise de Pingon (Filiberto à Turin ; Treccani ; « Monsù Pingon »).
-- **Pigon d’Aix** = greffe de Filiberto (Pithou), reprise dans 27-23 et l’arrêt 1779 (titre « originaire d’Aix »), contestée.
+- **Pigon d’Aix** = mémoire d’antiquité de Filiberto (Pithou), reprise dans 27-23 et l’arrêt 1779 (titre « originaire d’Aix ») — **conservée** ; critiques adverses documentées, pas la voix du site.
 - **Pignone de Naples / Ligurie** : pas de pièce dans ce dossier qui les rattache. À garder comme piste onomastique ouverte, pas comme preuve.
 
 ## Références

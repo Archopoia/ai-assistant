@@ -72,7 +72,7 @@ La maison titrée, elle, s’éteint du côté de Cusy en **1819**, selon Foras,
 
 **Collation en salle, pour la maison titrée.** Devos, *Revue savoisienne*, 1994 et 1995. Mareschal, 1890, Archives départementales de la Savoie (AD 73), PER747-40. Archives du Rhône, fonds **48H** des Feuillets (1864–1903), pour François-Marie-Hyacinthe et la « Malte 1737 ».
 
-**Guichenon H 97, sur Folia, est déjà colligé** (`pieces/sources/guichenon-h97-folia-note.md`). Les preuves de Malte d’**Anthoine**, en 1548–1549, sont ancrées à **La Motte** et à **Chambéry**, pas à Aix. La généalogie 27-23 est une greffe aixoise savante. La « Malte 1737 » de Noticia est **François-Marie-Hyacinthe**, commandeur des Feuillets en 1762 et en 1767. Ce n’est pas le dossier Anthoine.
+**Guichenon H 97, sur Folia, est déjà colligé** (`pieces/sources/guichenon-h97-folia-note.md`). Les preuves de Malte d’**Anthoine**, en 1548–1549, sont ancrées à **La Motte** et à **Chambéry** (terrain). La généalogie **27-23** porte en parallèle la **mémoire d’antiquité** aixoise (Henry 1225) que Filiberto et l’arrêt de **1779** enregistrent encore — **conservée** sur ce site, à côté du socle La Motte / Aranc. La « Malte 1737 » de Noticia est **François-Marie-Hyacinthe**, commandeur des Feuillets en 1762 et en 1767. Ce n’est pas le dossier Anthoine.
 
 ---
 

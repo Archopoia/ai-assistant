@@ -34,7 +34,11 @@ Mise à jour : 3 déc. 2026, ~17 h (Europe/Paris).
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 | Abbé Pingon testament 1767 | AD 21 `B 12140` | [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md). Legs école à Arrens-en-Bugey (= Aranc) |
-| Thèse connective Bugey | Foras + arrêt + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Cusy ← Pierre ← Aranc ; Pingone/Aix = greffe |
+| Thèse connective Bugey | Foras + arrêt + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Cusy ← Pierre ← Aranc ; Aix = mémoire 27-23 conservée |
+| BnF Ulysse Robert (store) | manuscrits@bnf.fr | [`bnf-cabinet-titres-pingon-ulysse-robert.md`](bnf-cabinet-titres-pingon-ulysse-robert.md) |
+| Preuves always-fill | règle agent | [`pingon-preuves-always-fill.md`](pingon-preuves-always-fill.md) |
+| Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) — 37 textes |
+| Accueil pré-fold (archive) | 2 déc. 2026 | [`archive-accueil-pre-fold-2026-12-02.html`](archive-accueil-pre-fold-2026-12-02.html) — snapshot, pas la voix du site |
 | Dig pro-maison 3 déc. 2026 | Blasonario + Saint-Cyr + EWIRANDA | [`dig-pro-maison-2026-12-03.md`](dig-pro-maison-2026-12-03.md). Pingone = Cusy/Prangin ; mansionnaire 1753–1790 |
 | Antiquité Filiberto restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes — branche `savoy-tradition` dans `family.json` |
 | BnF Cabinet des titres | manuscrits@bnf.fr 23 XI 2026 | [`bnf-cabinet-titres-pingon.md`](bnf-cabinet-titres-pingon.md). PO 2284 · DB 525 Pingon/Pingone · DB 524 Pignone |

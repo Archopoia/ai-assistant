@@ -33,4 +33,13 @@ If a commit would remove text, people, or images from this site, **stop**. Archi
 
 ## Audit note (2026-12-03)
 
-Stripped or thinned in past commits and **restored or flagged**: Accueil/Branches fold; Monographie.md halved then restored; Aix tradition dismissed then restored; Geneanet captures left in agent store → copied into `pieces/geneanet/`; BnF Cabinet des titres → `pieces/sources/bnf-cabinet-titres-pingon.md`. Linked but never committed: `Maison-de-Pingon-texte-integral.md` / Folia transcriptions — use Folia + `README-store.md` until re-imported.
+Stripped or thinned in past commits and **restored or flagged**:
+- Accueil/Branches fold (`1ae8684`) → Branches page restored; Accueil snapshot archived under `pieces/sources/archive-accueil-pre-fold-2026-12-02.html` (old ANF “ne se justifie pas” is **not** site voice)
+- `Monographie-Maison-de-Pingon.md` halved (`aefd6f6`) then restored exhaustive
+- Aix / Filiberto dismissed as “greffe” → reframed as **mémoire d’antiquité conservée** (Dossier, thèse connective, Guichenon note, Recherche)
+- Geneanet captures + OCR dumps → `pieces/geneanet/` + `pieces/sources/geneanet-dumps/`
+- Method OCR texts → `pieces/sources/method-dumps/` (37)
+- BnF Cabinet des titres → `bnf-cabinet-titres-pingon.md` + Ulysse Robert store copy
+- Standing preuves rule → `pieces/sources/pingon-preuves-always-fill.md`
+
+Linked but never committed: `Maison-de-Pingon-texte-integral.md` / Folia full transcriptions — use Folia + `README-store.md` until re-imported. **Before any future thin/fold:** `git log -p -- docs/maison-de-pingon/` and restore first.

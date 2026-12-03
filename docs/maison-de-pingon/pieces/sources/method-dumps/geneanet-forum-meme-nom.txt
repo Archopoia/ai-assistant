@@ -1,0 +1,284 @@
+https://www.geneanet.org/forum/viewtopic.php?t=950147
+
+Geneanet
+Ma généalogie
+Commencer mon arbre
+Importer mon arbre (Gedcom)
+Rechercher
+Toutes les données
+Archives et documents
+Cimetières et monuments
+Bibliothèque Généalogique
+Photos anciennes Nouveau
+Catalogue des collections
+Trouver des indices
+Projets
+Sauvons nos tombes
+Monuments aux morts
+Registres
+Geneastar
+Tous les projets
+Indexation collaborative
+Ressources
+Blog
+Guide généalogique
+Origine des noms de famille
+Origine des prénoms
+Cartes postales
+Histoire des métiers
+Archives insolites
+Héraldique
+Boutique
+Communauté
+Trouver des cousins
+Forums
+Entraide photos de tombes
+Rencontres Geneanet
+Aide
+Me connecter
+Me connecter
+Geneanet
+Accueil du forum
+Forums français
+Discussions généalogiques
+Méthodologie généalogique - questions générales
+Méthodologie généalogique - questions générales
+Rechercher
+
+Recherche avancée
+
+Sujets sans réponse
+Sujets actifs
+Rechercher
+ Répondre
+9 messages | Page 1 sur 1
+Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+remi1959
+Messages : 114
+Saisie : Standard
+Navigation : Arbre
+Voir son arbre
+Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par remi1959 » 17 janvier 2026, 17:13
+
+Bonjour à toutes et tous, Et puisqu'il est encore temps, bonne et heureuse année à vous, et bonne découvertes généalogiques !
+Je me permets une question pour laquelle je galère quand je tente de trouver une réponse : il m'arrive régulièrement de trouver dans un arbre plusieurs personnes qui portent le même nom, mais qui à priori ne sont pas forcément de la même famille. Pour tenter de trouver un lien, je fais des exports dans Excel avec des résultats trouvés dans plusieurs arbres, puis j'essaie de faire des croisements savants, mais quelle galère.
+Quelqu'un saurait-il comment je devrais m'y prendre ?
+Je joins un fichier et en l'occurrence, il s'agirait de trouver un lien proche entre les deux familles Le Bigot dans cet exemple ...
+
+Bien cordialement et généalogiquement !
+Rémy
+PIÈCES JOINTES
+Dernière modification par zanzigirl le 17 janvier 2026, 17:29, modifié 1 fois.
+Raison : complément de titre
+nicochap
+Messages : 3603
+Saisie : Standard
+Navigation : Fiche
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien
+Citer
+
+Message
+ par nicochap » 17 janvier 2026, 17:25
+
+Bonjour,
+
+Il n'y a pas de méthode miracle. Il faut remonter les deux lignées le plus haut possible et voir si on trouve un ancêtre commun.
+
+Après, ce n'est pas parce que l'on porte le même nom qu'on est de la même lignée. Deux noms identiques peuvent apparaître à deux endroits différents. Il est évident que tous les MARTIN de France ne descendent pas du même ancêtre.
+
+Il faut savoir aussi que les noms de famille datent pour la plupart du Moyen-Âge, bien avant les registres. Il peut donc exister un ancêtre commun, mais qu'on ne pourra jamais trouver car il ne reste plus de traces écrites de lui.
+colombane
+Messages : 1169
+Saisie : Standard
+Navigation : Arbre
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par colombane » 17 janvier 2026, 17:44
+
+Je saisis directement sur Geneanet.
+Quand j'ai des soupçons de lien, (mêmes noms, même village..) je rentre quand même la personne (créer une famille). Un beau jour, il y aura peut-être un lien, Geneanet proposera quelqu'un dans la liste, et on réfléchit dix fois avant de répondre qu'il s'agit de la même personne. Sinon, on crée un nouvel individu.
+Bon, il m'arrive souvent d'être paresseuse et de me dire, on verra plus tard !
+
+C'est tout l'intérêt de noter toutes les fratries, les conjoints, et leur descendance si on y arrive.
+remi1959
+Messages : 114
+Saisie : Standard
+Navigation : Arbre
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par remi1959 » 17 janvier 2026, 18:13
+
+Merci à vous deux pour vos réponses et vos conseils.
+
+Je vais plus loin dans l'explication avec mon fichier Excel avec un exemple joint pour le nom Louatron : j'essaie de trouver donc plusieurs arbres contenant un grand nombre du nom de famille que je recherche. Je tape ensuite, dans l'arbre trouvé, le nom qui m'intéresse dans "nom ou n° de sosa". La liste que j'obtiens dans Généanet est triée soit par branche soit par ordre alphabétique. Je choisis cette deuxième option et je retrouve toutes les personnes qui portent ce son triées par le prénom. Je "copie / colle" tout ça dans une 2ème colonne d'un fichier excel. La première colonne contient le nom du propriétaire de l'arbre. Je remplis donc mon excel avec plusieurs arbres différents et je trie le résultat ensuite sir la colonne Prénom. Quand j'ai de la chance, je trouve le même prénom dans plusieurs arbres, et ensuite j'examine les arbres en question et souvent je trouve une piste ... (mais pas toujours).
+A suivre !!
+PIÈCES JOINTES
+louatrons.xlsx
+(15.66 Kio) Téléchargé 5 fois
+psaliou
+Messages : 34095
+Saisie : Standard
+Navigation : Fiche
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par psaliou » 18 janvier 2026, 06:37
+
+remi1959 a écrit : 
+17 janvier 2026, 17:13
+
+Je me permets une question pour laquelle je galère quand je tente de trouver une réponse : il m'arrive régulièrement de trouver dans un arbre plusieurs personnes qui portent le même nom, mais qui a priori ne sont pas forcément de la même famille.
+
+Bonjour,
+
+C'est une situation très courante pour tous les généalogistes. Cette fréquence laisse supposer que des méthodes de recherche ont été mises au point.
+
+Avez-vous essayé les outils à votre disposition sur Geneanet?
+
+Communauté >>> "trouver des cousins":
+
+https://www.geneanet.org/compare/cousinages
+
+Peut-être que vous pourriez préciser de quelles recherches/résultats vous parlez: Indices, pistes étendues, toutes les données....?
+Kenavo,
+Pierre
+lylybeth
+Messages : 12082
+Saisie : Standard
+Navigation : Arbre
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par lylybeth » 18 janvier 2026, 07:29
+
+Bonjour
+
+Vous parlez de "familles" pourtant le même patronyme. Je parlerais plutôt d'individus.
+
+Le même patronyme ne veut pas dire grand chose. Il y a certains patronymes qu'on va retrouver sur toute la France.
+Par contre, effectivement, si ces personnes sont d'un même village, ou d'un village voisin, il y a de fortes chances qu'elles aient un lien de parenté, mais peut-être pas mal de générations avant.
+
+Si vous enregistrez toutes les personnes que vous trouvez dans les arbres pourtant ce patronyme, je ne pense pas que ce soit la bonne méthode, vous risquez de vous embrouiller, surtout que les patronymes évoluent.
+
+Allez plutôt voir les actes, essayez de recomposer familles par famille, mais pour moi, inutile d'encombrer votre arbre avec des personnes dont vous n'avez pas encore de lien.
+
+Enfin, c'est mon avis...
+
+Bonne journée
+jerome4
+Messages : 11044
+Saisie : Geneweb
+Navigation : Fiche
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par jerome4 » 18 janvier 2026, 09:19
+
+remi1959 a écrit : 
+17 janvier 2026, 18:13
+Merci à vous deux pour vos réponses et vos conseils.
+
+Je vais plus loin dans l'explication avec mon fichier Excel avec un exemple joint pour le nom Louatron : j'essaie de trouver donc plusieurs arbres contenant un grand nombre du nom de famille que je recherche. Je tape ensuite, dans l'arbre trouvé, le nom qui m'intéresse dans "nom ou n° de sosa". La liste que j'obtiens dans Généanet est triée soit par branche soit par ordre alphabétique. Je choisis cette deuxième option et je retrouve toutes les personnes qui portent ce son triées par le prénom. Je "copie / colle" tout ça dans une 2ème colonne d'un fichier excel. La première colonne contient le nom du propriétaire de l'arbre. Je remplis donc mon excel avec plusieurs arbres différents et je trie le résultat ensuite sir la colonne Prénom. Quand j'ai de la chance, je trouve le même prénom dans plusieurs arbres, et ensuite j'examine les arbres en question et souvent je trouve une piste ... (mais pas toujours).
+A suivre !!
+Vous devriez utiliser la fonction "doublons éventuels". C'est dans menu, outils de tavail.
+Utilisez les filtres en haut de la page pour éviter d'avoir trop de page a traiter.
+colombane
+Messages : 1169
+Saisie : Standard
+Navigation : Arbre
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par colombane » 18 janvier 2026, 09:35
+
+lylybeth a écrit : 
+18 janvier 2026, 07:29
+....
+effectivement, si ces personnes sont d'un même village, ou d'un village voisin, il y a de fortes chances qu'elles aient un lien de parenté, mais peut-être pas mal de générations avant.
+
+Si vous enregistrez toutes les personnes que vous trouvez dans les arbres pourtant ce patronyme, je ne pense pas que ce soit la bonne méthode, vous risquez de vous embrouiller, surtout que les patronymes évoluent.
+
+Allez plutôt voir les actes, essayez de recomposer familles par famille, mais pour moi, inutile d'encombrer votre arbre avec des personnes dont vous n'avez pas encore de lien.
+
+Enfin, c'est mon avis...
+
+Bonne journée
+En ce qui me concerne, c'est quand j'épluche un registre et que je commence à voir toujours les mêmes personnes portant le même nom (que ce soit du père ou de la mère) que je commence à rentrer les personnes. Car je finis souvent, pas toujours, à trouver qu'il s'agit de frères, de soeurs, d'oncles, etc.. cela fait gagner du temps. Il me semble être vigilante et n'avoir pratiquement pas de doublons. Mes saisies peuvent aider d'autres personnes, comme une indexation. (J'en fait aussi un peu par ailleurs)
+
+Avec les actes, on "quadrille' les personnes, on y retrouve les parents, les enfants, le conjoint, les lieux, les témoins. C'est très précieux, surtout au 19ème siècle, siècle le plus "facile", il me semble. (le 20ème, trop contemporain pour avoir les informations, et avant, souvent peu de renseignements).
+
+Le système du tableur me semble, et cela ne regarde que moi, assez chronophage, surtout quand on constate le nombre d'aïeux à partir d'une certaine époque.
+remi1959
+Messages : 114
+Saisie : Standard
+Navigation : Arbre
+Voir son arbre
+Re: Lien entre deux familles qui portent le même nom mais à priori sans lien - Le Bigot
+Citer
+
+Message
+ par remi1959 » 18 janvier 2026, 10:04
+
+Merci à chacune et chacun pour vos remarques ! Bon dimanche
+ Répondre
+9 messages | Page 1 sur 1
+
+Revenir à « Méthodologie généalogique - questions générales »
+
+Aller 
+
+Développé par phpBB® Forum Software © phpBB Limited
+
+Traduction française officielle © Qiaeru
+
+Boutique
+Geneastar
+Geneawiki
+Mémoire des lieux
+Plateforme de référence en généalogie, Geneanet rassemble plus de 5 millions de membres. Créez gratuitement votre arbre généalogique et retrouvez facilement vos ancêtres !
+LANGUES
+Deutsch
+English
+Español
+Suomi
+Français
+Italiano
+Nederlands
+Norsk
+Português
+Svenska
+SUIVEZ-NOUS
+NOS APPLICATIONS
+Sauvons nos tombes
+Hier et Aujourd'hui
+Retrouver mes ancêtres
+À PROPOS DE NOUS
+Qui sommes-nous ?
+Contactez-nous
+Geneanet Premium
+Geneanet recrute
+Espace presse
+CGU / CGV
+Gestion des cookies
+Politique de confidentialité
+Ce site utilise des cookies et vous donne le contrôle sur ceux que vous souhaitez activer
+Tout accepter Tout refuser Personnaliser Politique de cookies
