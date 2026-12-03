@@ -85,9 +85,11 @@ Phonétique : *pinjon* ≈ /pĩʒɔ̃/ (comme fr. *pigeon* < lat. *pipio*). Or F
 
 | Proto-forme imaginaire | Adaptation romance possible | Commentaire |
 |------------------------|----------------------------|-------------|
-| Hypocoristique *Bing- / *Ping-* + *-o(n)* | *Bingo, *Pingo, Pingon* | Parallèle typologique avec *Bignon* < *Bini* + *-on* ; **pas** trouvé dans le dossier Pingon |
-| Composition *-ingōn* / toponyme *-ingôs* | *-ens / -inges / -on* | Muret / Aebischer : suffixe **-ing** en Suisse romande & Savoie ; le **lieu** Pingon pourrait en théoriquement dériver — **à prouver sur le terrain toponymique de La Motte**, pas sur Filiberto |
+| Hypocoristique *Bing- / *Ping-* + *-o(n)* | *Bingo, *Pingo, Pingon* | Calibre Begnins / *Binningi* ; B/P = variante **germanique** (*Boto/*Poto*, *Bruno/*Pruno*) plutôt que loi FP — dig [`dig-binningi-b-to-p-2026-12-03.md`](dig-binningi-b-to-p-2026-12-03.md) |
+| Composition *-ingōn* / toponyme *-ingôs* | *-ens / -inges / -on* | Muret / Aebischer : suffixe **-ing** en Suisse romande & Savoie ; *\*Binningos* → **Begnins** (*-ens*), **pas** Pingon (*-on*) ; La Motte hors îlot dense |
 | Nom à 1er élément *bin- / pin-* | *Bin-/Pin-* + romanisation | Corpus Gamillscheg *Romania Germanica* III à fouiller ; aucun match *Pingon* cité dans les digs actuels |
+
+**Addendum 3 déc. ~16h30.** Hypothèse « tribu Bingingi → Bingon → Pingon par B→P » : **nom faux** (*Binningi*, clan de *Bino* à Begnins), **loi phonétique non sourcée**, **mauvais suffixe** (*-ens* vs *-on*). Version gardée : *Bingo/*Pingo* + *-on* comme **parallèle** de calibre, sans filiation ethnique. Nobles de Begnins = vassaux des **Prangins** (DHS) — adjacency avec titres Pingon de Prangin, pas preuve étymologique.
 
 **« Noblesse savoyarde venue des Burgondes »** au XIIIe–XVe = filiation politique / territoriale du **regnum Burgundiae** (déjà romanophone), **pas** transmission d’un phonème est-germanique dans le patronyme.
 

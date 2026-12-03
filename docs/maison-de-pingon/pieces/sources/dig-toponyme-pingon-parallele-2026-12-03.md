@@ -69,6 +69,8 @@ DHS / WP : famille noble de Begnins dès 1145 ; châteaux Martheray, etc.
 2. Suffixe clanique **-ingōs**
 3. Romance : *Bingins* → *Begnins* ; ou réduction + **-on** → *Pingon*
 
+**Attention (dig 16h30).** Les *Binningi* = **clan villaire** de *Bino*, pas une « tribu Bingingi ». *\*Binningos* aboutit à **Begnins** (*-ens*), pas à *Pingon*. B→P n’est pas une loi burgonde→FP ; mieux : variante germ. *Bingo/*Pingo* + *-on*. Voir [`dig-binningi-b-to-p-2026-12-03.md`](dig-binningi-b-to-p-2026-12-03.md). Nobles de Begnins vassaux des **Prangins** (DHS) — adjacency titres Pingon, pas étymon.
+
 ### Binges (Côte-d’Or)
 
 Commune **Binges** (21270), *Benges* 1283 — Jaques / DENLF : NP germ. *Bado* **ou** dérivé de *ban* « prairie fauchable ». Homophonie partielle avec *Bingo* ; **pas** le même dossier que Begnins, mais dans l’aire *-anges / *-ingôs* bourguignonne.
