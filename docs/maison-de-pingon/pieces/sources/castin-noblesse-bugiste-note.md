@@ -14,7 +14,7 @@ Séries voisines du même auteur dans *Le Bugey* 71–75 (1984–1987) ; fasc. 7
 
 ## Intérêt
 
-Article de synthèse sur la **noblesse savoyarde en Bugey**. Seule entrée indexée « Pingon » dans le catalogue AD73 Sabaudia hors Devos / Mareschal. Priorité **salle AD73** pour colliger ce que Castin dit d’Aranc / Prangin / Cusy face à Foras IV et à l’arrêt 1779.
+Article de synthèse sur la **noblesse savoisienne en Bugey**. Seule entrée indexée « Pingon » dans le catalogue AD73 Sabaudia hors Devos / Mareschal. Priorité **salle AD73** pour colliger ce que Castin dit d’Aranc / Prangin / Cusy face à Foras IV et à l’arrêt 1779.
 
 ## Non colligé
 

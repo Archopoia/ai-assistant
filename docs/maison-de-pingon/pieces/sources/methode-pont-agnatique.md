@@ -35,11 +35,11 @@ Avant **1667** (ordonnance de Saint-Germain), le double registre paroissial n’
 2. **Diocèse de Lyon — provisions et visites (AD Rhône, série G)**  
    Aranc relevait de Lyon. Les guides diocésains (Cattin) signalent registres de provisions de chapelles et visites pastorales. La visite Bugey **1654–1656** (Camille de Neuville) est publiée (Amis des archives de l’Ain, 2001). C’est la source probable de la phrase « possession de la famille PINGON d’Aranc » pour Saint-Michel. Une provision de 1661 pourrait nommer le titulaire et le patron — sans établir à elle seule le père de Jean-Antoine.
 
-3. **Comptes de châtellenie savoyards — AD Côte-d’Or**  
+3. **Comptes de châtellenie savoisiens — AD Côte-d’Or**  
    Les comptes du Bugey sont hors Ain. **Correction de carte (3 déc. 2026)** : Aranc n’est pas sous Lompnès. L’inventaire Garnier/Rossignol (IA) place **Arant / Rougemont / Corlier / Izenave** dans la seigneurie de La Vallée acquise par Savoie, comptes de **Saint-Germain** (`B 9627`, 1409–13) et mentions dans les comptes de **Saint-Rambert** (`B 9811`, `B 9816`, `B 9833–9834`, XVe). Lompnès (`B 8207–8239`) a des rôles de feux (1435–1451) utiles en Bugey, mais **pas** comme châtellenie d’Aranc. Poncin `B 8968–8972` (1457) nomme Humbert Pingon, secrétaire — déjà écarté comme sire / autre contexte. Présence d’un Pingon = ancrage local, pas filiation.
 
 4. **Reconnaissances de fief / terriers (Fonds de Savoie, AD Côte-d’Or ; terriers AD Ain)**  
-   Les reconnaissances savoyardes (XIVe–XVIe) identifient souvent la provenance du bien. Un terrier peut énumérer les détenteurs successifs. Enchaîner des tenements Pingon à Aranc / Rougemont / Salagnat reste une piste de **continuité**, à croiser avec des actes « fils de ».
+   Les reconnaissances savoisiensnes (XIVe–XVIe) identifient souvent la provenance du bien. Un terrier peut énumérer les détenteurs successifs. Enchaîner des tenements Pingon à Aranc / Rougemont / Salagnat reste une piste de **continuité**, à croiser avec des actes « fils de ».
 
 5. **Carton AD Rhône 1E2328**  
    Testament 1424, vente Benoît fils de Claude (sans année dans l’inventaire), généalogie Dôle « fondatrice de la chapelle ». Lecture **physique** de la généalogie Dôle et datation de la vente Benoît : seuls moyens en ligne déjà épuisés sur l’analyse d’inventaire.

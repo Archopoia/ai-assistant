@@ -20,7 +20,7 @@ Moréri 1759 reste seul pour le **jour** (11 juin 1566). Minutes Delfin encore �
 
 Delphin Hupais (anciennesfamillesdeprovence) : bapt. 1546 ; mère **Louise Arbaud** ; grand-père maternel Jean Arbaud, **maître rational** à la Chambre des comptes de Provence. Réseau Aix / Arbaud / Chambre — même milieu que les Pigono/Pingon XVe.
 
-Filiberto (*Vita* jointe à l’arrêt) : titres de la veuve de **Claude** ; **Honorat** mort ; deux sœurs ; clause d’**agnation** savoyarde.
+Filiberto (*Vita* jointe à l’arrêt) : titres de la veuve de **Claude** ; **Honorat** mort ; deux sœurs ; clause d’**agnation** savoisienne.
 
 ---
 
@@ -86,7 +86,7 @@ Artefeuil `bub_gb_qaJYAAAAMAAJ` :
 - « Mémoires généalogiques de la maison de Pingon »
 - « Gen. de la maison de Pingon » (plusieurs cotes)
 
-Piste salle : fonds Guichenon / Méjanes Aix / archives savoyardes — peut contenir le **texte** du traité 1566 ou des pancartes consulaires.
+Piste salle : fonds Guichenon / Méjanes Aix / archives savoisiensnes — peut contenir le **texte** du traité 1566 ou des pancartes consulaires.
 
 ---
 

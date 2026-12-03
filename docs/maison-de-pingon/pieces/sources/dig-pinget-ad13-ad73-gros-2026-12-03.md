@@ -1,12 +1,12 @@
-# Dig — Pinget savoyard ; AD 13 Pigonnet/Roi René ; AD 73 Pingon &lt;1480 ; Gros / Mollard Pingon
+# Dig — Pinget savoisien ; AD 13 Pigonnet/Roi René ; AD 73 Pingon &lt;1480 ; Gros / Mollard Pingon
 
 *3 décembre 2026 ~16h40 (Europe/Paris). Suite de [`dig-toponyme-pingon-parallele-2026-12-03.md`](dig-toponyme-pingon-parallele-2026-12-03.md). **Sans Foras.** Pas d’email sortant.*
 
-## 1. Pinget savoyard — trois lectures, un même geste *-et*
+## 1. Pinget savoisien — trois lectures, un même geste *-et*
 
 | Source | Glose Pinget | Glose Pingon (comparée) |
 |--------|--------------|-------------------------|
-| **Geneanet** (notice PINGET / PINGON) | FP *pinjon* = **pigeon** ; « Il semble que le nom savoyard **Pinget** ait le même sens » ; variantes Pingon, Pinjon | Même notice : Pingon = variante de Pingeon / *pinjon* |
+| **Geneanet** (notice PINGET / PINGON) | FP *pinjon* = **pigeon** ; « Il semble que le nom savoisien **Pinget** ait le même sens » ; variantes Pingon, Pinjon | Même notice : Pingon = variante de Pingeon / *pinjon* |
 | **suisse-romande.ch** (6.10.96) | *pindzon* « pigeon » (&lt; lat. *pipionem*), avec Pingeon, Pigeon, Pijoan | **Séparé** : Pingon, Pingoud, Pinguet, Pingat ← lat. *pinguis*, vf. *pingue* « **gras** » |
 | **Fenouillet** (*Noms de famille en Savoie*, index Garcin) | **Pinus, Pinnius** (cat. 1.2, p. 51) — gentilice / pin | **« Château près de Chambéry »** (cat. 2.3, p. 74) — **toponyme** |
 | Terrain 74 | Famille Pinget à **Villard-sur-Boëge** (AD 74, 58 J Langlet : Étienne Pinget 1776–78 ; abbé Joseph Pinget °1855) | Maison titrée = La Motte / Cusy — **pas** le même dossier agnatique |
@@ -18,7 +18,7 @@
 3. **Toponyme** (Fenouillet pour **Pingon**) — le château de La Motte *est* le référent du patronyme titré.  
 4. **Pinus / Pinnius** (Fenouillet pour Pinget) — parallèle « pin » / gentilice, utile pour le bras provençal *pinha / Pigono*.
 
-**Pour la maison :** Pinget savoyard est un **collatéral onomastique** (même famille de formes), **pas** une preuve de même sang. Geneanet le range avec Pingon sous *pinjon* ; Fenouillet le sépare (Pinget = Pinus ; Pingon = château). On garde les deux écritures.
+**Pour la maison :** Pinget savoisien est un **collatéral onomastique** (même famille de formes), **pas** une preuve de même sang. Geneanet le range avec Pingon sous *pinjon* ; Fenouillet le sépare (Pinget = Pinus ; Pingon = château). On garde les deux écritures.
 
 ---
 
@@ -82,7 +82,7 @@ Fenouillet range *Pingon* sous « château près de Chambéry » (2.3) — il li
 
 | Levier | Force actuelle | Prochaine pièce |
 |--------|----------------|-----------------|
-| Pinget savoyard | **Forte** comme parallèle morphologique (*-et*) ; étymon **discuté** (pigeon vs Pinus vs *pinguis* pour Pingon) | Gabion *Dictionnaire des noms de famille de Savoie* s.v. Pinget / Pingon (gabelle 1561) |
+| Pinget savoisien | **Forte** comme parallèle morphologique (*-et*) ; étymon **discuté** (pigeon vs Pinus vs *pinguis* pour Pingon) | Gabion *Dictionnaire des noms de famille de Savoie* s.v. Pinget / Pingon (gabelle 1561) |
 | AD 13 Pigonnet / René | Tradition + cadastre 1828 ; **terrier XVe absent en ligne** | Tables notaires P + série E / AM Aix |
 | AD 73 Pingon &lt;1480 | *Pingonis* **1448** (personne) ; lieu charte **non trouvé** | Terriers La Motte-Montfort ; ASTo |
 | Gros Mollard Pingon | *Mollard* = Gros p. 223 ; **Pingon** non lu | Gallica Gros (navigateur) ou salle |
