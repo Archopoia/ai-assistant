@@ -26,9 +26,9 @@
 | Autres lectures locales | provençal *picoun* « petit pic / colline » (Mémorial d’Aix 1906) ; ou **pigeonniers** | aixendecouvertes ; monaix.fr ; Barnes |
 | Cadastre | Plan Pigonnet–Beauvalle **1828** (AD 13) cité dans le même PDF CIQ | AD BdR |
 
-**Lecture pro-maison.** Trois étymons circulent pour le quartier. La tradition de voisinage qui lie **Pigonnet** à une **famille de Pigon** dès René (r. Provence 1434–1480) est **exactement** le genre de mémoire que Filiberto et l’arrêt 1779 enregistrent sous *Pigono / Pingon d’Aix*. Elle ne prouve pas l’agnation savoyarde, mais elle **ancre un toponyme aixois** sur le même radical *Pigon-* que les nobiliaires (*Pigono ou Pingon*). À colliger : terriers / notaires Aix XVe sous *Pigon / Pigono / Pigonnet* ; croiser avec Antoinette / Catherine de Pigono (XVe).
+**Lecture pro-maison.** Trois étymons circulent pour le quartier. La tradition de voisinage qui lie **Pigonnet** à une **famille de Pigon** dès René (r. Provence 1434–1480) est **exactement** le genre de mémoire que Filiberto et l’arrêt 1779 enregistrent sous *Pigono / Pingon d’Aix*. Elle ne prouve pas l’agnation savoisienne, mais elle **ancre un toponyme aixois** sur le même radical *Pigon-* que les nobiliaires (*Pigono ou Pingon*). À colliger : terriers / notaires Aix XVe sous *Pigon / Pigono / Pigonnet* ; croiser avec Antoinette / Catherine de Pigono (XVe).
 
-**Phonétique.** *Pigonnet* = *Pigon* + diminutif *-et* (provençal / français) — parallèle exact de *Pingon* + *-et* → *Pinget* (patronyme savoyard, Geneanet).
+**Phonétique.** *Pigonnet* = *Pigon* + diminutif *-et* (provençal / français) — parallèle exact de *Pingon* + *-et* → *Pinget* (patronyme savoisien, Geneanet).
 
 ---
 
@@ -36,9 +36,9 @@
 
 **Arpingon**, alpage / Croix / Ruisseau / **Col d’Arpingon** (2276 m), Saint-Rémy-de-Maurienne (et Col côté Arvillard) — OSM + Henry Suter.
 
-Suter (d’après **Gros**) : dérivé de **Arp** (« pâturage de montagne », forme savoyarde) + suffixe **-ing** (← *-incum* / germanique) + diminutif **-on**.
+Suter (d’après **Gros**) : dérivé de **Arp** (« pâturage de montagne », forme savoisienne) + suffixe **-ing** (← *-incum* / germanique) + diminutif **-on**.
 
-**Intérêt pour Pingon :** montre que **-ingon** est une **morphologie toponymique savoyarde productive** (germanique *-ing-* × roman *-on*). N’implique pas qu’Arpingon et Pingon partagent la racine *ping-* : ici c’est *arp-* + *-ingon*.
+**Intérêt pour Pingon :** montre que **-ingon** est une **morphologie toponymique savoisienne productive** (germanique *-ing-* × roman *-on*). N’implique pas qu’Arpingon et Pingon partagent la racine *ping-* : ici c’est *arp-* + *-ingon*.
 
 ---
 
@@ -48,7 +48,7 @@ Suter (d’après **Gros**) : dérivé de **Arp** (« pâturage de montagne », 
 |--|--|
 | Lieu | **Mollard Pingon**, sommet ~1451 m, forêt de l’Œillette, **Villarembert** (Sybelles / Le Corbier), Savoie |
 | OSM | `natural=peak` 45.2308 N, 6.2778 E |
-| *Mollard* | en savoyard / FP : petite élévation, tertre |
+| *Mollard* | en savoisien / FP : petite élévation, tertre |
 
 **Intérêt.** Même département que Arpingon ; **même radical *Pingon*** (pas *arp-*). Deux lectures : (1) oronyme indépendant (mollard + anthroponyme / sobriquet Pingon) ; (2) même stock toponymique *Pingon* que La Motte, dispersé en Maurienne. À colliger dans Gros / cartes Cassini / terriers Villarembert. **Piste forte** pour dire que *Pingon* n’est pas un hapax de La Motte.
 
@@ -98,7 +98,7 @@ Bas allemand / néerlandais *pingeln* = « klingeln, läuten » (Adelung : itér
 | Lieu | Où | Lien possible |
 |------|-----|----------------|
 | **Pingon** | La Motte-Servolex (73) | Fief de maison — **ancrage** |
-| **Mollard Pingon** | Villarembert (73), Maurienne | Second *Pingon* savoyard (oronyme) — **nouveau** |
+| **Mollard Pingon** | Villarembert (73), Maurienne | Second *Pingon* savoisien (oronyme) — **nouveau** |
 | **Arpingon** / Col | Maurienne (73) | Morphologie *-ingon*, radical *arp-* |
 | **Pigonnet** | Aix-en-Provence (13) | Tradition **famille de Pigon** dès Roi René — **mémoire aixoise** |
 | **Apingon** | Inscription Maison Givaudan, Aranc, **1798** | Onomastique villageoise (`dig-salagnat`) |
@@ -120,13 +120,13 @@ Bas allemand / néerlandais *pingeln* = « klingeln, läuten » (Adelung : itér
 2. **\*Pinningos / *Pingingos** (burgonde *-ingōs*) réduit en *Pingon* — **spéculatif**, calqué sur Begnins/*Binningos* ; La Motte est hors îlot dense *-ens/-eins* — demander formes anciennes (chartes La Motte / Montfort avant 1480).  
 3. **\*Pinguis / pingue** (« gras ») → toponyme / sobriquet (suisse-romande.ch pour patronymes Pingon, Pingoud, Pingat) — **piste**.  
 4. **Pin / pignon / pinha** — pinède ou pomme de pin ; **fort à Aix** (*Pigono*, *Pigonnet*, Pignone) ; à La Motte, attestation de peuplement encore manquante.  
-5. **FP *pinjon*** (pigeon) — excellent pour *Pinjon/Pingeon/Pigoz* ainais ; pour le **quartier** savoyard, exigerait une graphie *j* ancienne.  
+5. **FP *pinjon*** (pigeon) — excellent pour *Pinjon/Pingeon/Pigoz* ainais ; pour le **quartier** savoisien, exigerait une graphie *j* ancienne.  
 6. **Arpingon-type** : radical obscur + *-ingon* — si les formes anciennes montraient *Pingingon* / *Pingens*, on basculerait vers (2).  
-7. **Même stock que Mollard Pingon** — oronymie / anthroponymie savoyarde indépendante du château 1480.
+7. **Même stock que Mollard Pingon** — oronymie / anthroponymie savoisienne indépendante du château 1480.
 
 **Pistes les plus intéressantes (rangées) :**
 - **A.** Pigonnet d’Aix ↔ famille Pigon / Pigono (tradition Roi René) — pont **onomastique** avec la mémoire aixoise.  
-- **B.** Mollard Pingon (Maurienne) — *Pingon* n’est pas hapax savoyard.  
+- **B.** Mollard Pingon (Maurienne) — *Pingon* n’est pas hapax savoisien.  
 - **C.** Begnins / *Binningos* — meilleur **calibre** pour une lecture burgonde.  
 - **D.** Montluel *Le Pingon* + Aranc *Apingon* — couche **ainaise** du radical.
 

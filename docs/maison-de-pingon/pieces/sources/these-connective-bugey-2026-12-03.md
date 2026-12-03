@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Site **pro-maison**, faits sourcés. Lecture privilégiée : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 retiennent — branche `savoy-tradition` — **plus** un bras bugiste–savoyard (Aranc → Pierre → Cusy / Prangin / Dôle / Pigoz). Foras IV (Poncin) et Mareschal sont d’autres lectures, à colliger ; pas besoin de les qualifier. On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
+Site **pro-maison**, faits sourcés. Lecture privilégiée : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 retiennent — branche `savoy-tradition` — **plus** un bras bugiste–savoisien (Aranc → Pierre → Cusy / Prangin / Dôle / Pigoz). Foras IV (Poncin) et Mareschal sont d’autres lectures, à colliger ; pas besoin de les qualifier. On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
 
 ## 1. Souche Aix + bras Bugey
 
@@ -12,7 +12,7 @@ Site **pro-maison**, faits sourcés. Lecture privilégiée : **souche aixoise** 
 | Guichenon 27-23 + Filiberto | Origine **Pigon / Aix** (Henry 1225) — même souche |
 | Arrêt 1779 + inventaire 1E2328 | **Pierre, secrétaire ducal**, **neveu de François d’Aranc** (legs 1424) et **fils de Jean** (1457) ; Louis II remonte à ce Pierre — bras |
 | Guichenon H 97, 27-18bis | Malte Anthoine 1548–49 : château de Pingon, **La Motte / Chambéry** — ancre du bras |
-| Treccani (*Pingone, Filiberto*) | Forme italienne **Pingone** ; petite noblesse savoyarde — pas Naples |
+| Treccani (*Pingone, Filiberto*) | Forme italienne **Pingone** ; petite noblesse savoisienne — pas Naples |
 | Foras IV p. 403 (via Wikipédia) | Pierre notaire de Poncin 1448, « fondateur » — autre lecture, hors ligne |
 
 **Lecture connective.** Aix est la souche. Le Pierre secrétaire lié à Aranc (carton + arrêt) est le nœud du bras bugiste vers Cusy. La notice Foras (Poncin) peut croiser le même homme. Aranc est le lieu que le fonds Prangin revendique comme origine **locale** du bras — pas un accident d’homonymie.
@@ -42,7 +42,7 @@ Ce que la lecture **ne remplace pas** : un contrat / testament / BMS qui dise «
 
 ## 4. Pignone — où le placer
 
-- **Pingone** = italianisation savoyarde / piémontaise de Pingon (Filiberto à Turin ; Treccani ; « Monsù Pingon »).
+- **Pingone** = italianisation savoisienne / piémontaise de Pingon (Filiberto à Turin ; Treccani ; « Monsù Pingon »).
 - **Pigon d’Aix** = **souche** (27-23 + arrêt 1779 + Equessery/Germi). Mareschal / Foras proposent d’autres lectures.
 - **Pignone de Naples / Ligurie** : pas de pièce dans ce dossier qui les rattache. Piste onomastique ouverte, pas preuve.
 

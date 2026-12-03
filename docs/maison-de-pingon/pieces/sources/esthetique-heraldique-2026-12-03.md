@@ -99,7 +99,7 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 
 ## Productions modernes (lignée Annecy — *à rattacher avec prudence*)
 
-Libraires et notices lient à la maison savoyarde (sans acte dans ce dig) :
+Libraires et notices lient à la maison savoisienne (sans acte dans ce dig) :
 
 | Personne | Production | Source |
 |----------|------------|--------|

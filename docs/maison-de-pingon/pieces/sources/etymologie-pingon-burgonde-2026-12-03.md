@@ -6,10 +6,10 @@
 
 1. **Ce que la famille a revendiqué** = origine **géographique / lignagère** (Aix, Provence ; puis La Motte / Cusy), **pas** une glose sémantique (« pomme de pin », « pigeon », etc.).
 2. **Étymons les plus solides** (différents niveaux, pas exclusifs) :
-   - **Toponyme** *Pingon* (château / lieu, paroisse de La Motte, Chambéry) → nom de maison savoyarde (Malte 1548–49).
+   - **Toponyme** *Pingon* (château / lieu, paroisse de La Motte, Chambéry) → nom de maison savoisienne (Malte 1548–49).
    - **Romance méridionale** *pinha / pinhon / pignon / Pigono / Pignone* (« pomme de pin ») — sémantique parlante côté Aix / Naples.
-   - **Francoprovençal** *pinjon* (= pigeon) — étymologie Geneanet pour *Pingeon / Pingon / Pinjon* de l’Ain ; collatéraux villageois (*Pigoz*, *Pinjon*) ; **ne colle pas bien** à la latinisation savoyarde *Pingonius / Pingone* (g dur).
-3. **Burgonde est-germanique → Pingon** : **spéculatif, non sourcé**. La langue burgonde est morte vers la fin du VIe s. ; la noblesse savoyarde « issue des Burgondes » au sens médiéval = aristocratie du **royaume de Bourgogne** déjà **romane**, pas des locuteurs est-germaniques du XIIIe s.
+   - **Francoprovençal** *pinjon* (= pigeon) — étymologie Geneanet pour *Pingeon / Pingon / Pinjon* de l’Ain ; collatéraux villageois (*Pigoz*, *Pinjon*) ; **ne colle pas bien** à la latinisation savoisienne *Pingonius / Pingone* (g dur).
+3. **Burgonde est-germanique → Pingon** : **spéculatif, non sourcé**. La langue burgonde est morte vers la fin du VIe s. ; la noblesse savoisienne « issue des Burgondes » au sens médiéval = aristocratie du **royaume de Bourgogne** déjà **romane**, pas des locuteurs est-germaniques du XIIIe s.
 
 ---
 
@@ -19,7 +19,7 @@
 |--------|-------------|---------------------|
 | Preuves Malte 1548–49 | Né au **lieu et château de Pingon**, La Motte | **Toponymique** (le nom colle au fief) |
 | Filiberto / Guichenon 27-23 / Memorie 1792 | Origine **Aix** ; Henry 1225 ; Pietro Pingone recteur ~1255 | Origine **provençale**, pas glose |
-| Moréri 1759 (*Mém. remis par la famille*) | Cadette savoyarde de Pingon d’Aix ; traité 1566 | Idem — **pas** de « veut dire … » |
+| Moréri 1759 (*Mém. remis par la famille*) | Cadette savoisienne de Pingon d’Aix ; traité 1566 | Idem — **pas** de « veut dire … » |
 | Pignone (Naples, dossier parallèle) | Sobriquet *Pignone* + **cinq pigne** d’or | **Parlant** : pomme de pin (provençal *pinha*) |
 
 **Lecture :** la maison titrée se définit par **lieu** (La Motte) et **antiquité aixoise**, jamais par un mot-à-mot. La seule étymologie « parlante » explicite est celle des **Pignone** napolitains (armes), réutilisable en advocacy pour *Pigono / Pingon* provençal.
@@ -53,9 +53,9 @@ Orthographes prévisibles en latin / oc / FP avant / autour du milieu du XIIIe :
 
 ## Hypothèses étymologiques (classées)
 
-### A. Toponyme savoyard (socle Malte) — **forte pour la maison titrée**
+### A. Toponyme savoisien (socle Malte) — **forte pour la maison titrée**
 
-Le cognomen suit le **château / lieu de Pingon** (La Motte). Étymon du **lieu-dit** lui-même : ouvert (roman *pignon* / anthroponyme / autre). Le nom de famille savoyard **ne nécessite pas** un sens germanique contemporain.
+Le cognomen suit le **château / lieu de Pingon** (La Motte). Étymon du **lieu-dit** lui-même : ouvert (roman *pignon* / anthroponyme / autre). Le nom de famille savoisien **ne nécessite pas** un sens germanique contemporain.
 
 ### B. *Pinha / pinhon / pignon* (« pomme de pin ») — **forte pour Pigono / Pignone ; plausible pour Pingon aixois**
 
@@ -65,7 +65,7 @@ Le cognomen suit le **château / lieu de Pingon** (La Motte). Étymon du **lieu-
 
 ### C. FP *pinjon* (= pigeon) — **forte pour patronymes ainais roturiers ; faible pour Pingonius**
 
-Geneanet (notice *PINGON / PINJON / Pingeon*) : francoprovençal *pinjon* = pigeon ; surnom d’éleveur ou métaphore ; variantes Pingon, Pinjon ; *Pinget* savoyard même sens.
+Geneanet (notice *PINGON / PINJON / Pingeon*) : francoprovençal *pinjon* = pigeon ; surnom d’éleveur ou métaphore ; variantes Pingon, Pinjon ; *Pinget* savoisien même sens.
 
 Phonétique : *pinjon* ≈ /pĩʒɔ̃/ (comme fr. *pigeon* < lat. *pipio*). Or Filiberto / Treccani / Blasonario écrivent **Pingone** avec **g** italien dur. Donc : bonne piste pour **Pigoz / Pinjon / Pingeon** locaux ; **mauvaise** pour expliquer à elle seule la forme noble latinisée.
 
@@ -91,7 +91,7 @@ Phonétique : *pinjon* ≈ /pĩʒɔ̃/ (comme fr. *pigeon* < lat. *pipio*). Or F
 
 **Addendum 3 déc. ~16h30.** Hypothèse « tribu Bingingi → Bingon → Pingon par B→P » : **nom faux** (*Binningi*, clan de *Bino* à Begnins), **loi phonétique non sourcée**, **mauvais suffixe** (*-ens* vs *-on*). Version gardée : *Bingo/*Pingo* + *-on* comme **parallèle** de calibre, sans filiation ethnique. Nobles de Begnins = vassaux des **Prangins** (DHS) — adjacency avec titres Pingon de Prangin, pas preuve étymologique.
 
-**« Noblesse savoyarde venue des Burgondes »** au XIIIe–XVe = filiation politique / territoriale du **regnum Burgundiae** (déjà romanophone), **pas** transmission d’un phonème est-germanique dans le patronyme.
+**« Noblesse savoisienne venue des Burgondes »** au XIIIe–XVe = filiation politique / territoriale du **regnum Burgundiae** (déjà romanophone), **pas** transmission d’un phonème est-germanique dans le patronyme.
 
 ---
 
@@ -109,7 +109,7 @@ Phonétique : *pinjon* ≈ /pĩʒɔ̃/ (comme fr. *pigeon* < lat. *pipio*). Or F
 
 ## Ce qu’il reste à colliger
 
-1. **Étymologie du lieu-dit / château Pingon** (La Motte, Chambéry) — Bossard–Chavan, Perrenot *Toponymie burgonde*, DTS / toponymie savoyarde.
+1. **Étymologie du lieu-dit / château Pingon** (La Motte, Chambéry) — Bossard–Chavan, Perrenot *Toponymie burgonde*, DTS / toponymie savoisienne.
 2. Gamillscheg *Romania Germanica* III index : *Ping-*, *Bing-*, *Pin-*.
 3. Foras t. IV art. de Pingon (pas encore lu ici) — glose éventuelle.
 4. Minutes AD 13 *Pigono* XVe : graphies exactes dans les actes, pas seulement les nobiliaires.
