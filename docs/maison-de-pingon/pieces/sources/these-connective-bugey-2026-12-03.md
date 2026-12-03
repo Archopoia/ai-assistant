@@ -1,8 +1,8 @@
-# Thèse connective — une maison bugiste, Aranc à la racine
+# Une maison bugiste, Aranc à la racine
 
-Mise à jour : 3 déc. 2026 (Europe/Paris).
+Mise à jour : 3 décembre 2026.
 
-Site **pro-maison**, faits sourcés. Lecture privilégiée : une seule maison bugiste, Aranc à la racine. On assemble **tous** les indices positifs, y compris contre Noticia « homonyme non noble ». Le maillon père→fils 1424–1644 est la prochaine pièce en salle ; le faisceau ci-dessous est déjà l’argument le plus fort disponible.
+Cette note rassemble ce qui, dans les pièces, relie Aranc, le secrétaire Pierre, Cusy, la chapelle et la lignée restée au village. La notice Noticia, qui parle d’une « famille homonyme non noble », est le texte adverse. L’acte de père en fils entre 1424 et 1644 est la prochaine lecture en salle. Ce qui suit est déjà l’argument le plus solide que les sources ouvertes permettent d’écrire. Le récit qui en est tiré est dans [`monographie.html`](../../monographie.html).
 
 ## 1. Origine de Cusy = Bugey, pas Aix / Pignone
 

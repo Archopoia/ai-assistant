@@ -4,13 +4,13 @@
 
 ---
 
-## Conclusion — meilleur cas pour la maison
+## Conclusion
 
-Il a existé une maison noble **de Pingon** en Savoie. Elle sort d’**Aranc** (fonds Prangin), passe par La Motte, Cusy, Prangin et Sallenôves. Les pièces la documentent solidement, du XVe siècle jusqu’à la fin de l’Ancien Régime.
+Il a existé une maison noble **de Pingon**. Elle sort d’**Aranc**, selon le fonds Pingon de Prangin aux Archives du Rhône (1E2328–1E2397), passe par La Motte, puis par Cusy, Prangin et Sallenôves. Les pièces la suivent du XVe siècle à la fin de l’Ancien Régime : testament de 1424, preuves de Malte de 1548–1549, arrêt de Turin du 19 janvier 1779 ([Internet Archive, VEAE082423](https://archive.org/details/VEAE082423)).
 
-Les porteurs vivants du nom — Jean, Pierre et Hugues « de Pingon », descendants de Pierre-Joseph (1922–1988) — sont la lignée d’**Aranc**, au Bugey. Meilleure lecture : **branche restée au village d’origine**, pas une invention moderne. Aux XVIIIe et XIXe siècles : cultivateurs, artisans, notables locaux (*Depingon écuyer* 1790). Puis mécanicien, ingénieur, Mécalac. La particule figure déjà dans le registre paroissial d’Aranc le **22 juin 1789** (*de pingon*). Elle disparaît de l’état civil après la Révolution. Une **rectification** à Belley en **1906** (abbé Jean Julien Pingon, grand-oncle de Pierre-Joseph) la réintroduit. Au XXe siècle, usage continu (tombes, presse, civil). Une ordonnance de 1975 est parfois invoquée pour « DE PINGON » — **pièce à retrouver**.
+Les porteurs vivants du nom — Jean, Pierre et Hugues de Pingon, descendants de Pierre-Joseph (1922–1988) — sont la lignée d’**Aranc**. La lecture que les pièces encouragent est celle d’une branche restée au village d’origine. Au XVIIIe siècle, on y trouve un marchand, un cultivateur que le greffe appelle écuyer en 1790, un vice-châtelain, un chanoine. Au XXe, un ingénieur, les grues Pingon, Mécalac, et Pierre, historien de la famille. La particule est déjà dans le registre paroissial d’Aranc le **22 juin 1789** (*de pingon*, lot LOT2520). Elle disparaît de l’état civil après la Révolution. L’abbé Jean Julien, grand-oncle de Pierre-Joseph, la fait rétablir à Belley en **1906**. L’usage continue sur les tombes, dans la presse, à l’état civil. Une ordonnance de 1975 est parfois invoquée pour la forme « DE PINGON » : la pièce n’est pas au dossier.
 
-**Pour l’ANF aujourd’hui.** Le faisceau (origine Aranc du fonds, Pierre secrétaire → Cusy, chapelle Saint-Michel, Dôle fondatrice, B 12140, particule 1789) est **favorable**. Il manque encore le maillon père→fils 1424–1644 (et la collation Joseph 1725) exigé par l’article 3. Un dépôt est **prématuré** tant que Rivat / Barbier / 1E2328 physique n’ont pas été lus — pas parce que le dossier serait vain, mais parce que la pièce décisive est encore en salle. Objectif : fermer ce maillon.
+Pour l’ANF, l’article 3 des statuts demande une filiation mâle jusqu’à un auteur muni d’un acte récognitif. L’origine arançaise du fonds, Pierre le secrétaire, la chapelle Saint-Michel, Dôle « fondatrice » de cette chapelle, le legs scolaire de 1767 (AD Côte-d’Or, B 12140) et la particule de 1789 vont dans le même sens. Il manque l’acte de père en fils entre 1424 et 1644, et la collation du mariage de Joseph en 1725. Un dépôt serait prématuré, tant que les minutes de Rivat, le registre de Barbier et le carton 1E2328 n’ont pas été lus en salle. L’histoire familiale, elle, se raconte déjà. Le récit est dans [`monographie.html`](monographie.html).
 
 ---
 
@@ -26,13 +26,7 @@ En 1773, Aimé-Vincent-Gaspard de Pingon, comte de Sallenôves, se marie encore 
 
 ## Le nœud Aranc (XVe → XVIIIe)
 
-L’inventaire en ligne des Archives du Rhône, pour le fonds **Pingon de Prangin** (1E2328–2397), tranche un point longtemps flou. Il dit : *« La famille est originaire d’Aranc, en Bugey, comme l’attestent les documents conservés dans le fonds. »* Dans le carton des titres de famille (1E2328) figurent notamment les pièces suivantes.
-
-- Une reconnaissance de terres par **François** ou **Pierre** de Pingon, « du lieu d’Aranc », aussi au nom du neveu **Pierre**, secrétaire ducal de Savoie.
-- Le **testament de 1424** de *noble* François de Pingon, d’Aranc, fils de Pierre damoiseau. Il lègue au neveu Pierre, secrétaire ducal, et au frère Jean. L’héritier est Antoine.
-- Une vente à *noble* **Benoît** de Pingon, fils de feu *noble* Claude, d’un curtil et de prés à Aranc, aux lieux de Salagnye et de la Baratonière.
-- L’extrait mortuaire de *messire* **Augustin de Pingon**, chanoine de Lagnieu.
-- Une « généalogie de la maison de Pingon établie à Dôle… **fondatrice de la chapelle d’Aranc** ».
+L’inventaire en ligne des Archives du Rhône, pour le fonds **Pingon de Prangin** (1E2328–2397), tranche un point longtemps flou. Il dit : *« La famille est originaire d’Aranc, en Bugey, comme l’attestent les documents conservés dans le fonds. »* Dans le carton des titres de famille (1E2328), une reconnaissance de terres est faite par **François** ou **Pierre** de Pingon, « du lieu d’Aranc », aussi au nom du neveu **Pierre**, secrétaire ducal de Savoie. Le **testament de 1424** de *noble* François de Pingon, d’Aranc, fils de Pierre damoiseau, lègue au neveu Pierre, secrétaire ducal, et au frère Jean ; l’héritier est Antoine. Une vente passe à *noble* **Benoît** de Pingon, fils de feu *noble* Claude, d’un curtil et de prés à Aranc, aux lieux de Salagnye et de la Baratonière. Le même carton garde l’extrait mortuaire de *messire* **Augustin de Pingon**, chanoine de Lagnieu, et une « généalogie de la maison de Pingon établie à Dôle… **fondatrice de la chapelle d’Aranc** ».
 
 La visite pastorale d’août **1655**, reprise par Ain Bugey Histoire, confirme la chose sur place. La deuxième chapelle de l’église d’Aranc, sous le vocable de **saint Michel**, est possession de la « famille PINGON d’Aranc ». En 1736, un **Antoine Pingon**, vicaire de Corlier, assiste aux obsèques de Véronique de Grenaud dans l’église.
 
@@ -46,7 +40,7 @@ Ce n’est **pas** encore un acte de père à fils entre 1424 et 1644. Ce sont p
 
 **Plafond de la ligne vivante.** Jean Pigoz, sur dubreuil, en génération oc=2. Ses parents sont inconnus. Des souches Pigoz parallèles figurent sur le même arbre, sans fusion. L’une va de Grand Claude à Charles, né en 1657. L’autre va de Pierre, époux d’une David, à Jean, qui épouse Maygre en 1662 à Saint-Rambert. En 1696, Charles épouse Benoite Pingon Mathieu. Les parents de Benoite manquent.
 
-Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison titrée de Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste : une branche au service ducal (Pierre → Cusy / Prangin), une autre restée au village (Pigoz). Le maillon père→fils 1424–1644 / collation Joseph 1725 est la **prochaine pièce** (Rivat, Barbier, mairie de Vieu) — pas une réfutation. Noticia range encore Jean-Louis et Jean-Julien dans une « famille homonyme non noble » : c’est le **contre-argument officiel** que le faisceau du site travaille à battre.
+Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison titrée de Prangin revendique cette origine, et les pièces encouragent l’idée d’une seule souche bugiste : une branche au service ducal (Pierre, puis Cusy et Prangin), une autre restée au village (les Pigoz). Le maillon de père en fils entre 1424 et 1644, et la collation du mariage de Joseph en 1725, sont la **prochaine pièce** (Rivat, Barbier, mairie de Vieu). Noticia range encore Jean-Louis et Jean-Julien dans une « famille homonyme non noble » : c’est la lecture à tenir en face des actes, et le faisceau du site plaide l’autre.
 
 ---
 
@@ -116,11 +110,11 @@ L’aïeul sûr est Augustin, cultivateur, né en 1761 à Aranc, mort en 1844, m
 
 ---
 
-## Lecture d’ensemble — meilleur cas : héritage villageois à fermer
+## Lecture d’ensemble
 
-La maison titrée (Cusy / Prangin) s’efface des listes après la Révolution (éteint Cusy 1819, Foras). À Aranc, la lignée Pingon **continue** — vice-châtelain, chanoine, *Depingon écuyer*, juge de paix, particule 1789, rectification 1906, Mécalac. Meilleure lecture : **branche restée au village d’origine**, pas une greffe opportuniste. Jean Julien (1906) **restaure** une particule déjà présente en 1789 ; ses neveux et petits-neveux la portent. Un « comte » de presse n’a aucune valeur ANF — la force du dossier est ailleurs : fonds « originaire d’Aranc », Pierre secrétaire → Cusy, chapelle, Dôle fondatrice, B 12140.
+La branche Pingon-Cusy s’éteint en 1819, selon l’armorial de Savoie qui cite Foras ([Wikipédia](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie)). À Aranc, la lignée continue : un vice-châtelain, un chanoine, un Depingon écuyer, un juge de paix, la particule de 1789, la rectification de 1906, puis Mécalac. La lecture qui honore ces pièces est celle d’une branche restée au village. Jean Julien, en 1906, rend à l’état civil un *de* que le curé écrivait déjà. Ses neveux et petits-neveux le portent. Un « comte » lu dans la presse n’a pas de poids pour l’ANF. La force du dossier est ailleurs : le fonds qui se dit originaire d’Aranc, Pierre le secrétaire en route vers Cusy, la chapelle, Dôle qui s’en dit fondatrice, le legs de 1767.
 
-1906 = restauration d’état civil, **pas** création ex nihilo. La qualité noble pour l’ANF se gagne par le **chemin 2** ci-dessous, une fois le maillon père→fils produit.
+1906 restaure un nom à l’état civil. La qualité que l’ANF reconnaît se gagnerait par le chemin décrit ci-dessous, le jour où l’acte de père en fils sera produit.
 
 ---
 

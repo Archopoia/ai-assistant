@@ -569,7 +569,7 @@
     const intro = document.createElement("p");
     intro.className = "tree-lead";
     intro.textContent =
-      "Générations de haut en bas, aînés à gauche quand la naissance est connue. « s.d. » = sans date. Les fratries sans naissance ne sont pas intercalées. Les enfants ne sont dessinés qu’une fois, sous le parent de la lignée.";
+      "Les générations descendent, les aînés sont à gauche quand la naissance est connue. « s.d. » veut dire sans date : ces fratries ne sont pas intercalées. Un enfant n’est dessiné qu’une fois, sous le parent de la lignée.";
     stage.appendChild(intro);
 
     BRANCH_ORDER.forEach((branchId) => {

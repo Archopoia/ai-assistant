@@ -25,9 +25,9 @@
 </header>
 <section class="hero">
   <div class="wrap">
-    <span class="kicker">Galerie vivante · mis à jour 2 déc. 2026 ~13h15 (Europe/Paris)</span>
-    <h1>Preuves &amp; pièces</h1>
-    <p class="lede">Toutes les images, PDF libres et aperçus Folia colligés pour le dossier. Cliquez une vignette pour ouvrir le fichier.</p>
+    <span class="kicker">Galerie · décembre 2026</span>
+    <h1>Preuves et pièces</h1>
+    <p class="lede">Les images, les PDF libres et les aperçus Folia sur lesquels le <a href="monographie.html">récit</a> s’appuie. Une vignette ouvre le fichier. Le mariage de 1789, la requête de 1906 et les preuves de Malte sont les pièces que l’on relit le plus souvent.</p>
   </div>
 </section>
 <main class="wrap">
@@ -44,7 +44,7 @@
 
   <section id="tab-mariage" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-mariage">
     <h2 id="mariage-1789">Mariage Aranc, 22 juin 1789</h2>
-    <p class="note">LOT2520, AD Ain. Corps de l’acte : <em>de pingon</em> (Augustin, Claude François, Agathe). Signatures des époux : <em>pingon</em> sans particule. Père : <em>De Pingon père</em>.</p>
+    <p class="note">Archives de l’Ain, LOT2520, vue 108/118. Le curé écrit <em>de pingon</em> pour Augustin, Claude François et Agathe. Les époux signent <em>pingon</em>. Le père signe <em>De Pingon père</em>. Récit : <a href="monographie.html#mariage-1789">22 juin 1789</a>.</p>
     <div class="gallery">
       <figure class="proof"><a href="pieces/mariage-aranc-1789-eaf50.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-eaf50.png" alt="Vue d’ensemble image 108/118" loading="lazy" /></a><figcaption>Vue d’ensemble — LOT2520 vue 108/118</figcaption></figure>
       <figure class="proof"><a href="pieces/mariage-aranc-1789-ouverture-a.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-ouverture-a.png" alt="Ouverture Sr Augustin de pingon" loading="lazy" /></a><figcaption>Ouverture — « Sr Augustin de pingon »</figcaption></figure>
@@ -64,7 +64,7 @@
 
   <section id="tab-requete" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-requete" hidden>
     <h2 id="requete-1906">Requête Belley, 9 mai 1906</h2>
-    <p class="note">Jean Julien Pingon / Me Zina — rectification en « de Pingon » (art. 99 et 101 C. civ.).</p>
+    <p class="note">Jean Julien, par Me Zina, demande que son acte porte « de Pingon » (articles 99 et 101 du Code civil). Récit : <a href="monographie.html#belley-1906">9 mai 1906</a>.</p>
     <div class="gallery">
       <figure class="proof"><a href="pieces/requete-belley-1906-p1.png" target="_blank" rel="noopener"><img src="pieces/requete-belley-1906-p1.png" alt="Requête p.1" loading="lazy" /></a><figcaption>Requête Belley 9 V 1906 — p.1</figcaption></figure>
       <figure class="proof"><a href="pieces/requete-belley-1906-p2.png" target="_blank" rel="noopener"><img src="pieces/requete-belley-1906-p2.png" alt="Requête p.2" loading="lazy" /></a><figcaption>Requête Belley 9 V 1906 — p.2</figcaption></figure>
@@ -230,6 +230,8 @@
     pdfs: document.getElementById("tab-pdfs"),
     guichenon: document.getElementById("tab-guichenon"),
     armoiries: document.getElementById("tab-armoiries"),
+    geneanet: document.getElementById("tab-geneanet"),
+    methode: document.getElementById("tab-methode"),
     notes: document.getElementById("tab-notes")
   };
   function show(name) {

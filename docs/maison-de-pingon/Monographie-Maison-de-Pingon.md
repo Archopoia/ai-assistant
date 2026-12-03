@@ -1,39 +1,32 @@
-# La maison de Pingon — ce qu’on peut en dire clairement
+# La maison de Pingon
 
-*Monographie de synthèse, décembre 2026. D’après les pièces Guichenon H 97 (Montpellier), la critique de Mareschal / Muratore, et le dossier Pingon–Pignone.*
+*Monographie savoyarde, décembre 2026. D’après Guichenon H 97 (Folia, Montpellier), l’arrêt de Turin de 1779, Perrillat (2018), Foras cité par Wikipédia, et la critique de Mareschal reprise par Muratore.*
 
 ---
 
 ## En une phrase
 
-Les Pingon de Savoie sont une vraie famille de service, autour de Chambéry et du Genevois. Au XVIe siècle, leur membre le plus célèbre, Filiberto, leur invente une origine à Aix-en-Provence. Ce récit trompe Guichenon. Il vit longtemps. Il n’a rien à voir avec les Pignone de Naples.
+Les Pingon de Savoie sont une maison de service, née du Bugey, installée autour de Chambéry puis de Turin. Son membre le plus célèbre, Filiberto, leur compose au XVIe siècle une origine à Aix-en-Provence. Guichenon la recopie. Elle dure. Les Pignone de Naples sont une autre famille.
 
 ---
 
-## D’où ils viennent vraiment
+## D’où ils viennent
 
-Avant de s’appeler « de Pingon », les aïeux sont des gens de papier et d’administration. Ce sont des secrétaires-notaires de la maison de Savoie, du côté de Poncin, au XVe siècle. On connaît déjà Giovanni, Antonio, Pietro. Ce ne sont pas des seigneurs d’Aix au XIIIe siècle.
+Avant le nom « de Pingon », les aïeux sont des gens de papier : secrétaires et notaires de la maison de Savoie, du côté de Poncin, au XVe siècle. On connaît déjà Giovanni, Antonio, Pietro. Foras, cité par la notice d’[Emmanuel-Philibert de Pingon](https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon), fait de Pierre, notaire de Poncin, le secrétaire appelé à Chambéry en 1448. L’arrêt de 1779 et l’inventaire du Rhône rattachent un Pierre secrétaire, neveu de François d’Aranc, à la même charge ([extraits](pieces/sources/arret-1779-extraits.md)).
 
-Vers **1522**, le père de Filiberto se met à s’appeler « De Pingon », et seigneur de ce lieu. Le lieu existe. C’est un château, ou une maison, de Pingon, dans la paroisse de **La Motte**, près de **Chambéry**. Le nom colle au territoire. Il ne colle pas à une vieille lignée provençale.
+Vers 1522, le père de Filiberto prend le nom « De Pingon » et la seigneurie du lieu. Le lieu existe : un château, ou une maison, dans la paroisse de **La Motte**, près de **Chambéry**. Les preuves de Malte le diront sous serment.
 
-Louis II de Pingon meurt en 1539. Il est secrétaire ducal, bourgeois de Chambéry, marié en secondes noces à Françoise de Chabeu. De ce couple naît à Chambéry, en **1525**, Emmanuel-Philibert. C’est Filiberto, « Monsù Pingon ».
+Louis II meurt en 1539. Secrétaire ducal, bourgeois de Chambéry, il a épousé en secondes noces Françoise de Chabeu. De ce couple naît à Chambéry, en **1525**, Emmanuel-Philibert : Filiberto, « Monsù Pingon » ([Treccani, Merlotti](https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/) ; [Perrillat, 2018](https://hal.science/hal-04916109/document)).
 
 ---
 
 ## Ce que disent les preuves de Malte (1548–1549)
 
-Quand le frère d’Antoine (ou plutôt Antoine lui-même, jeune écuyer) veut entrer chez les chevaliers de Saint-Jean, on ouvre une enquête classique. Le chapitre se tient à Lyon le 1er juin 1548. L’enquête se tient à Rumilly le 8 mai 1549. Des gentilshommes savoyards témoignent sous serment.
+Antoine, jeune écuyer, frère de Filiberto, veut entrer chez les chevaliers de Saint-Jean. On ouvre l’enquête d’usage. Le chapitre se tient à Lyon le 1er juin 1548. L’enquête se tient à Rumilly le 8 mai 1549. Des gentilshommes savoyards témoignent sous serment (Guichenon H 97, pièce 27-18bis, [Mirador](https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124)).
 
-Ils disent tous à peu près la même chose.
+Ils disent à peu près la même chose. Antoine est né au lieu et château de Pingon, paroisse de La Motte, mandement de Chambéry, et il y a été baptisé. Son père, Louys, est « Monsieur le Maistre » au service du duc Charles. Le grand-père s’appelle aussi Louys. L’arrière-grand-père, Pierre, aurait été conseiller ou chambellan. Du côté de la mère, on a Françoise Chabaud, ou Chabeu, famille de Bresse. Aix, la Provence, Naples et les Pignone n’entrent pas dans ces dépositions.
 
-- Antoine est né au **lieu et château de Pingon**, paroisse de **La Motte**, mandement de **Chambéry**.
-- Il a été baptisé à La Motte.
-- Son père, Louys, est « Monsieur le Maistre » au service du duc Charles de Savoie.
-- Le grand-père s’appelle aussi Louys. L’arrière-grand-père, Pierre, aurait été conseiller, ou chambellan.
-- Côté mère, on a Françoise Chabaud, ou Chabeu, famille de Bresse.
-- Personne ne parle d’Aix, de Provence, de Naples, ni de Pignone.
-
-C’est le Pingon du terrain. Une maison locale, connue des voisins, présente aux États et aux banquets de gentilshommes. Plus tard, on recopiera ce dossier, en 1560, puis dans des collations vers 1660–1663, pour les barons de Cusy.
+C’est le Pingon du terrain : une maison locale, connue des voisins, présente aux États et aux banquets de gentilshommes. On recopiera ce dossier en 1560, puis dans des collations vers 1660–1663, pour les barons de Cusy.
 
 ---
 
@@ -41,11 +34,11 @@ C’est le Pingon du terrain. Une maison locale, connue des voisins, présente a
 
 Filiberto devient l’homme fort de la famille. Il fait son droit à Padoue. Il est président du conseil de Genevois, puis conseiller d’État, référendaire, vice-chancelier de Savoie, baron de Cusy. Il écrit l’histoire de Turin et des Savoie. Il aime l’antique. Il aime aussi paraître.
 
-Selon le comte de **Mareschal de Luciane**, rapporté par **Muratore**, Filiberto se met à dire qu’il descend des nobles **De Pingon d’Aix**. Or, pendant un voyage en Provence, il aurait rencontré une famille noble appelée **« De Pigono »**. Le nom sonne presque pareil. Il aurait voulu s’y raccrocher. À Aix, dit encore Mareschal, on s’appelait bien *Pigono*, pas Pingon.
+Selon le comte de Mareschal de Luciane, rapporté par Muratore, Filiberto se met à dire qu’il descend des nobles De Pingon d’Aix. Au cours d’un voyage en Provence, il aurait rencontré une famille appelée « De Pigono ». Le nom sonne presque pareil. Il aurait voulu s’y rattacher. À Aix, dit encore Mareschal, on s’écrivait *Pigono*.
 
-Le résultat est une généalogie inventée, « trop intéressée ». Guichenon la reprend. Des chevaliers de Malte la croient encore en **1779**. La réalité, c’est Poncin, puis Pingon de La Motte. Ce n’est pas Aix en 1225.
+Il en sort une généalogie que Mareschal juge trop intéressée. Guichenon la reprend. Des chevaliers de Malte la croient encore en 1779, dans l’arrêt imprimé à Turin. Les preuves de 1548–1549, elles, restent à Poncin puis à Pingon de La Motte. Henry, citoyen d’Aix en 1225, appartient au cahier de généalogie, pas à l’enquête de Rumilly.
 
-Attention. **Pigono d’Aix n’est pas Pignone de Naples**. Ce sont deux histoires différentes. Le calembour phonétique a fait des dégâts.
+Pigono d’Aix et Pignone de Naples sont deux maisons. Le rapprochement des noms a fait le reste.
 
 ---
 
@@ -65,13 +58,9 @@ Tout ça lit comme une belle histoire de maison. Le problème est ailleurs. La p
 
 ## Les branches qu’on suit réellement (XVIe–XVIIe)
 
-Une fois Filiberto installé à Cusy, la famille se déploie.
+Une fois Filiberto installé à Cusy, la famille s’étend dans l’orbite savoyarde. Les barons de Cusy se suivent : Philibert, puis Bérard, mort en 1624, dont le tombeau est à la Quaille, puis Aymé, mort en 1649, inhumé à Cusy dans la chapelle Saint-Georges, marié à Suzanne de Montmayeur, puis Jacques et les suivants. À Annecy, Antoine François, capitaine et sergent-major, meurt en 1662 et repose à Saint-Dominique ; il laisse beaucoup d’enfants, dont des religieuses. D’autres rameaux tiennent la Tarentaise et Moustier, le château de Pingon et La Motte, Prangin. Ces notices viennent du cahier Guichenon, pièce 27-23, et de la tradition reprise dans le dossier de travail.
 
-- **Barons de Cusy.** Philibert, puis Bérard (mort en 1624, tombeau à la Quaille), puis Aymé (mort en 1649, inhumé à Cusy, chapelle Saint-Georges, marié à Suzanne de Montmayeur), puis Jacques et les suivants.
-- **Annecy.** Antoine François, capitaine, sergent-major, mort en 1662, enterré à Saint-Dominique d’Annecy. Il a beaucoup d’enfants, dont des religieuses.
-- **Tarentaise et Moustier**, **château de Pingon et La Motte**, **Prangin**. D’autres rameaux, toujours dans l’orbite savoyarde et piémontaise.
-
-On a aussi des chevaliers de Rhodes, ou de Malte, dans la tradition familiale. Antoine, au milieu du XVIe siècle. Amad, mort à Rhodes en 1463, et Nicol. Ceux-là ne tiennent souvent que sur la fameuse carte en parchemin.
+La maison compte aussi des chevaliers de Rhodes, ou de Malte. Antoine, au milieu du XVIe siècle, est celui des preuves de 1548–1549, tué en 1551 selon le martyrologe de Goussancourt (1643). Amad, mort à Rhodes en 1463, et Nicol ne tiennent souvent que sur la carte généalogique en parchemin.
 
 ---
 
@@ -83,27 +72,13 @@ Les Pignone napolitains descendent, selon les nobiliaires, d’un Giacomo di **C
 
 À la BnF, les dossiers du Cabinet des titres sont même séparés. **Pignone** d’un côté. **Pingon**, ou **Pingone**, de l’autre.
 
-Ce qui a créé la confusion tient surtout à quatre choses.
-
-1. Le récit aixois inventé par Filiberto, et recopié par Guichenon.
-2. Le personnage légendaire de Guillaume, « chancelier de Naples ».
-3. Des armes de base qui se ressemblent, azur et fasce d’or.
-4. Des noms qui se ressemblent, *Pingon*, *Pigono*, *Pignone*.
-
-Rien de tout cela ne prouve une parenté mâle à mâle entre les deux maisons.
+La confusion vient de plusieurs côtés à la fois. Filiberto compose le récit aixois, et Guichenon le recopie. Guillaume, « chancelier de Naples », reste un personnage dont la preuve littérale manque, comme Guichenon le demande lui-même au baron de Cusy (pièce 27-21). Les armes de base se ressemblent, azur et fasce d’or. Les noms aussi : *Pingon*, *Pigono*, *Pignone*. Aucune de ces ressemblances n’écrit une parenté de mâle en mâle.
 
 ---
 
 ## Comment lire les sources sans se perdre
 
-Il y a en gros **deux écritures** de la même famille.
-
-| Écriture | Ce qu’elle dit | Fiabilité |
-|----------|----------------|-----------|
-| Preuves de Malte, témoignages, carrière documentée | La Motte, Chambéry, le Genevois, Cusy, le service des ducs | Solide |
-| Généalogie Guichenon, récit de Filiberto, arrêt de 1779 | Aix en 1225, la Provence, Naples, Nostradamus | Tradition intéressée, pas une preuve |
-
-Quand les deux se contredisent, on garde le dossier d’enquête. On met l’arbre aixois entre guillemets.
+Deux écritures courent sur la même famille. Les preuves de Malte, les témoignages et la carrière documentée posent La Motte, Chambéry, le Genevois, Cusy, le service des ducs. La généalogie Guichenon, le récit de Filiberto et le préambule de l’arrêt de 1779 ouvrent sur Aix en 1225, la Provence, Naples et Nostradamus. Quand les deux divergent, on garde le dossier d’enquête, et l’arbre aixois reste entre guillemets.
 
 ---
 
@@ -120,9 +95,9 @@ Mais pour l’essentiel, le portrait est déjà net.
 
 ---
 
-## Portrait final
+## Portrait
 
-Les **de Pingon** sont une famille savoyarde de notaires, devenus seigneurs de Pingon, à La Motte, puis barons de Cusy, très liés à la cour ducale. Leur gloire intellectuelle, c’est Filiberto. Leur faiblesse, c’est d’avoir voulu être plus anciens, et plus provençaux, qu’ils ne l’étaient. Cette vanité a produit un bel arbre. Elle a aussi produit un beau malentendu avec les Pignone de Naples, qui n’ont jamais été les mêmes.
+Les de Pingon sont une famille savoyarde de notaires, devenus seigneurs de Pingon, à La Motte, puis barons de Cusy, liés à la cour ducale. Leur gloire intellectuelle est Filiberto, historiographe du duc. Leur tentation a été de se vouloir plus anciens, et plus provençaux. Il en est sorti un bel arbre, et un malentendu durable avec les Pignone de Naples, qui sont une autre maison. La lignée restée à Aranc se lit à part, dans le [récit](monographie.html#aranc) et le [dossier ANF](Dossier-ANF-Pingon.md).
 
 ---
 

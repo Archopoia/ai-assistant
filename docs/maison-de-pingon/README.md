@@ -1,6 +1,6 @@
-# Maison de Pingon — monographie familiale (GitHub Pages)
+# Maison de Pingon
 
-Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les preuves et le journal restent à part.
+Site de la maison : le récit, l’arbre, les personnes, les pièces et le journal de recherche. Tout est en français, et chaque fait du récit renvoie à une pièce.
 
 ## Pages
 
@@ -21,6 +21,6 @@ Site statique. Le récit tient les deux lignées, avec citations. L’arbre, les
 - Récit : `…/monographie.html`
 - Recherche : `…/recherche.html`
 
-## Verdict recherche (2026-12-03)
+## Où en est la recherche (3 décembre 2026)
 
-La maison titrée est **originaire d’Aranc** (AD Rhône). Nobles d’Aranc dès **1424**. Lignée vivante documentée depuis **1725** (actes à colliger). Le maillon père→fils 1424–1644 est la **prochaine pièce** en salle (Rivat, 1E2328, Foras IV).
+Les Archives du Rhône font naître la maison titrée à **Aranc**. Des nobles d’Aranc y sont dès **1424**. La lignée vivante est suivie, sur les arbres et sur quelques actes, depuis le mariage de Joseph et de Thérèse Mollie, daté de **1725** par lucile1950 et encore à lire en mairie de Vieu. L’acte de père en fils entre 1424 et 1644 est la prochaine pièce de salle : minutes de Rivat, carton 1E2328, Foras tome IV. Le récit qui en tient compte est [`monographie.html`](monographie.html#aranc).
