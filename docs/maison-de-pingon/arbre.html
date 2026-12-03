@@ -26,10 +26,11 @@
 
 <section class="hero">
   <div class="wrap-wide">
-    <span class="kicker">Arbre daté, générations de haut en bas</span>
-    <h1>Lignée d’Aranc, collatéraux, maison savoyarde</h1>
-    <p class="lede">Chaque fiche porte la naissance, le décès et le mariage quand la monographie les donne. Les fratries suivent la date de naissance. Sans date, elles ne sont pas intercalées. Rien n’est estimé sans être marqué.</p>
+    <span class="kicker">Canvas de la maison · pan · zoom · toutes les lignes</span>
+    <h1>Toute la maison, d’un seul regard</h1>
+    <p class="lede">Antiquité Guichenon / Filiberto, nobles d’Aranc, Cusy–Prangin, Dôle, Pigoz vivants et collatéraux — toutes les branches actives. Grab pour pan, molette pour zoom. Fiches liées à <a href="personnes.html">Personnes</a>.</p>
     <div class="legend" aria-hidden="true">
+      <span><i style="background:#a67c2a"></i>Antiquité (Aix / Filiberto)</span>
       <span><i style="background:#1e3d6e"></i>Nobles Aranc XVe</span>
       <span><i style="background:#2f5a96"></i>Aranc vivante</span>
       <span><i style="background:#5c6d86"></i>Collatéraux</span>
@@ -42,18 +43,25 @@
 <main class="wrap-wide">
   <div class="tree-toolbar" role="toolbar" aria-label="Contrôles de l’arbre">
     <label for="tree-search">Rechercher</label>
-    <input id="tree-search" type="search" placeholder="Augustin, 1906, Cusy…" autocomplete="off" />
+    <input id="tree-search" type="search" placeholder="Filiberto, Henry, Bermond, Augustin…" autocomplete="off" />
     <div id="branch-chips" class="chip-group" aria-label="Branches"></div>
     <button type="button" class="btn btn-ghost" id="btn-focus-aranc">Focus Aranc</button>
-    <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Focus Savoie</button>
+    <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Focus Savoie + antiquité</button>
     <button type="button" class="btn btn-ghost" id="btn-all">Tout</button>
     <button type="button" class="btn btn-ghost" id="btn-line">Ligne agnatique</button>
     <button type="button" class="btn btn-ghost" id="btn-expand">Tout déplier</button>
+    <span class="zoom-controls" aria-label="Zoom">
+      <button type="button" class="btn btn-ghost" id="btn-zoom-out" title="Zoom arrière">−</button>
+      <span id="zoom-label">100 %</span>
+      <button type="button" class="btn btn-ghost" id="btn-zoom-in" title="Zoom avant">+</button>
+      <button type="button" class="btn btn-ghost" id="btn-zoom-fit">Ajuster</button>
+      <button type="button" class="btn btn-ghost" id="btn-zoom-reset">1:1</button>
+    </span>
     <span id="tree-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
   </div>
 
   <div class="tree-app" aria-label="Visualisation de l’arbre">
-    <div class="tree-stage">
+    <div class="tree-stage" id="tree-viewport" title="Glisser pour déplacer · molette pour zoomer">
       <div id="tree-canvas" class="tree-canvas"></div>
     </div>
     <aside id="tree-drawer" class="tree-drawer" tabindex="-1" aria-live="polite">
