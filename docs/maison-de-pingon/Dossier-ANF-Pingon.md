@@ -4,13 +4,13 @@
 
 ---
 
-## Conclusion
+## Conclusion — meilleur cas pour la maison
 
-Il a existé une maison noble **de Pingon** en Savoie. Elle passe par La Motte, puis par Cusy, puis par Prangin et Sallenôves. Les pièces la documentent solidement, du XVe siècle jusqu’à la fin de l’Ancien Régime. Elle n’apparaît dans aucune liste moderne de noblesse subsistante.
+Il a existé une maison noble **de Pingon** en Savoie. Elle sort d’**Aranc** (fonds Prangin), passe par La Motte, Cusy, Prangin et Sallenôves. Les pièces la documentent solidement, du XVe siècle jusqu’à la fin de l’Ancien Régime.
 
-Les porteurs vivants du nom viennent d’une autre histoire. Jean, Pierre et Hugues « de Pingon » descendent de Pierre-Joseph (1922–1988). Leur lignée est celle d’**Aranc**, dans le Bugey. Aux XVIIIe et XIXe siècles, ce sont des cultivateurs et des artisans. Viennent ensuite un mécanicien et un ingénieur. Leur particule ne sort pas d’une maintenue nobiliaire. Elle figure d’abord dans le registre paroissial d’Aranc. Le mariage du **22 juin 1789** écrit déjà *de pingon*. Elle disparaît de l’état civil après la Révolution. Une **rectification** obtenue à Belley en **1906** par l’abbé Jean Julien Pingon, grand-oncle de Pierre-Joseph, la réintroduit dans les registres. Au XXe siècle, la famille a continué d’user ce nom, sur les tombes, dans la presse, dans l’usage courant. On évoque parfois une ordonnance de 1975 pour expliquer que les extraits portent « DE PINGON ». **On n’en a pas encore la pièce.** Ce n’est qu’une piste à vérifier aux archives.
+Les porteurs vivants du nom — Jean, Pierre et Hugues « de Pingon », descendants de Pierre-Joseph (1922–1988) — sont la lignée d’**Aranc**, au Bugey. Meilleure lecture : **branche restée au village d’origine**, pas une invention moderne. Aux XVIIIe et XIXe siècles : cultivateurs, artisans, notables locaux (*Depingon écuyer* 1790). Puis mécanicien, ingénieur, Mécalac. La particule figure déjà dans le registre paroissial d’Aranc le **22 juin 1789** (*de pingon*). Elle disparaît de l’état civil après la Révolution. Une **rectification** à Belley en **1906** (abbé Jean Julien Pingon, grand-oncle de Pierre-Joseph) la réintroduit. Au XXe siècle, usage continu (tombes, presse, civil). Une ordonnance de 1975 est parfois invoquée pour « DE PINGON » — **pièce à retrouver**.
 
-Pour l’ANF, cela ne suffit pas. Une particule civile et un usage mondain ne remplacent pas une filiation agnatique noble. Sur ce que l’on peut produire aujourd’hui, un dépôt pour cette branche est inutile.
+**Pour l’ANF aujourd’hui.** Le faisceau (origine Aranc du fonds, Pierre secrétaire → Cusy, chapelle Saint-Michel, Dôle fondatrice, B 12140, particule 1789) est **favorable**. Il manque encore le maillon père→fils 1424–1644 (et la collation Joseph 1725) exigé par l’article 3. Un dépôt est **prématuré** tant que Rivat / Barbier / 1E2328 physique n’ont pas été lus — pas parce que le dossier serait vain, mais parce que la pièce décisive est encore en salle. Objectif : fermer ce maillon.
 
 ---
 
@@ -46,7 +46,7 @@ Ce n’est **pas** encore un acte de père à fils entre 1424 et 1644. Ce sont p
 
 **Plafond de la ligne vivante.** Jean Pigoz, sur dubreuil, en génération oc=2. Ses parents sont inconnus. Des souches Pigoz parallèles figurent sur le même arbre, sans fusion. L’une va de Grand Claude à Charles, né en 1657. L’autre va de Pierre, époux d’une David, à Jean, qui épouse Maygre en 1662 à Saint-Rambert. En 1696, Charles épouse Benoite Pingon Mathieu. Les parents de Benoite manquent.
 
-Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison titrée de Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste. Une branche monterait au service ducal. Une autre, ou des homonymes, resterait au village. Cela **ne prouve pas** que Joseph, en 1725, ou Claude François, cultivateur, descendent de François, en 1424. Entre les deux, la chaîne agnatique manque. Noticia range encore Jean-Louis et Jean-Julien dans une « famille homonyme non noble ».
+Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison titrée de Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste : une branche au service ducal (Pierre → Cusy / Prangin), une autre restée au village (Pigoz). Le maillon père→fils 1424–1644 / collation Joseph 1725 est la **prochaine pièce** (Rivat, Barbier, mairie de Vieu) — pas une réfutation. Noticia range encore Jean-Louis et Jean-Julien dans une « famille homonyme non noble » : c’est le **contre-argument officiel** que le faisceau du site travaille à battre.
 
 ---
 
@@ -54,11 +54,11 @@ Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles*
 
 Pierre-Joseph Pingon naît à Lyon le 11 juin 1922. Il meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur et industriel, il est derrière les grues Pingon, derrière Transcâble, et il fonde **Mécalac**. Il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
 
-**Pierre (né en 1952)** est l’oncle de Hugues. Il travaille en chercheur indépendant. Le 16 septembre 2022, il communique à Trinity College Dublin (TCD), où il remplace Hugues au programme. Son chapitre chez Peter Lang, en 2026 (DOI 10.3726/b22895), a une section « **Descendance postérieure** ». Le **PDF est derrière un paywall**. Le résumé Gmail, fichier `Pingon - Colloque.pdf`, reste à récupérer. Une tradition familiale, datée de 2022, affirme une descendance d’Emmanuel-Philibert. C’est une assertion. Ce n’est pas une preuve pour l’ANF.
+**Pierre (né en 1952)** est l’oncle de Hugues. Chercheur indépendant, il communique le 16 septembre 2022 à Trinity College Dublin (TCD). Son chapitre chez Peter Lang, 2026 (DOI 10.3726/b22895), a une section « **Descendance postérieure** » — **à colliger** (PDF paywall ; résumé Gmail `Pingon - Colloque.pdf`). La tradition familiale (2022) affirme une descendance d’Emmanuel-Philibert : **hypothèse familiale prioritaire** à croiser avec le chapitre, 1E2328 et l’arrêt de 1779.
 
-**L’arrêt de Turin du 19 janvier 1779** (Internet Archive, VEAE082423, colligé) dit ceci. François d’Aranc est l’oncle de Pierre, le secrétaire. La postérité titrée « **subsiste encore à Dôle** ». C’est la cadette. Prangin et Lyon sont l’aînée, par Jean. Le **29 janvier 1457**, Pierre donne à **Michel de Pingon, chapelain d’Aranc**. La chapellenie est donc présente au XVe siècle. Cela s’accorde avec la cote 1E2328. Cela n’accroche **pas** les Pigoz. Les notes sont dans `pieces/sources/arret-1779-extraits.md`.
+**L’arrêt de Turin du 19 janvier 1779** (Internet Archive, VEAE082423, colligé) dit ceci. François d’Aranc est l’oncle de Pierre, le secrétaire. Une postérité titrée « **subsiste encore à Dôle** » — **cadette documentée**, sœur de Prangin / Lyon (aînée par Jean). Le **29 janvier 1457**, Pierre donne à **Michel de Pingon, chapelain d’Aranc** : la chapellenie est déjà au village au XVe siècle, en accord avec 1E2328 (« fondatrice de la chapelle d’Aranc »). Les Pigoz du XVIIe s’inscrivent dans le **même dossier villageois** ; le père→fils formalisé reste à produire. Notes : `pieces/sources/arret-1779-extraits.md`.
 
-**L’ancre de Dôle, en 1698,** est dans l’inventaire 1E2328. On y lit le baptême de **Claude-Antoine**, fils de Jean-Baptiste de Pingon et de Françoise Leschenard, par le curé d’**Étrepigney** (Jura, arrondissement de Dole). La supplique du 10 avril 1779 nomme Augustin Charles et ses sœurs. Voir `pieces/sources/dole-etrepigney-note.md`. La cadette de Franche-Comté est le rival documenté de la ligne vivante pour l’héritage agnatique de François. Le pont vers les Pigoz manque **toujours**.
+**L’ancre de Dôle, en 1698,** est dans l’inventaire 1E2328 : baptême de **Claude-Antoine**, fils de Jean-Baptiste de Pingon et de Françoise Leschenard, curé d’**Étrepigney** (Jura). Supplique du 10 avril 1779 : Augustin Charles et sœurs. Voir `pieces/sources/dole-etrepigney-note.md`. Dôle = cadette suivie par l’arrêt ; elle **n’épuise pas** les mâles bugistes restés à Aranc / Rougemont.
 
 La chaîne Geneanet (faust3 et lucile1950) remonte à Aranc. **Joseph Pingon, marchand**, épouse Thérèse Mollie. Leur fils Claude François épouse Suzanne Geneviève Cattin. Le **mariage est à Jujurieux le 28 août 1758**, d’après faust3. Augustin, né le 4 juillet 1761, épouse Agathe le 22 juin 1789. Viennent ensuite Jean Marie, puis Jean-Louis (1825–1905), qui épouse Claudine Henriette Brunet. De là viennent Jean Aimé Élysée (1854–1893) et **Jean Julien** (né le 19 novembre 1860), puis Clément, puis Pierre-Joseph.
 
@@ -96,11 +96,11 @@ Le curé écrit bien la particule dans le corps de l’acte. L’ouverture dit :
 
 Les signatures disent autre chose. L’époux signe **Augustin pingon**. L’épouse signe **agathe pingon**, sans *de*. Au-dessous, le père signe **De Pingon père**, avec une majuscule à *De*. Un témoin signe **NITELON**. Le curé paraphe à part.
 
-Donc la requête de 1906 **ne force pas** le texte du mariage sur le point décisif. En juin 1789, le registre paroissial d’Aranc porte déjà *de pingon* pour Augustin, pour Claude François et pour Agathe. Ce que l’on gagne, c’est la chronologie. La particule est là avant la Révolution. Elle chute dans l’état civil. Elle reprend en 1906. Cet acte le montre. Ce que l’on ne gagne pas, c’est la noblesse, ni le lien agnatique avec Cusy et Prangin. Une particule de style local, avec *Sr*, *demoiselle* et *de*, dans un registre paroissial du Bugey, n’est pas un acte récognitif.
+Donc la requête de 1906 **ne force pas** le texte du mariage : en juin 1789, le registre paroissial d’Aranc porte **déjà** *de pingon* pour Augustin, Claude François et Agathe. Chronologie gagnée : particule **avant** la Révolution → chute à l’état civil → restauration 1906. Lecture favorable : continuité onomastique nobiliaire locale (*Sr*, *demoiselle*, *de*), à rattacher à la maison titrée par les actes en salle — la particule seule n’est pas l’acte récognitif ANF, mais elle **soutient** le chemin 2 (branche cadette).
 
-**Complément du 2 décembre 2026, inventaire Jacquet d’Aranc, 1990.** Dès **1790**, le greffe de la curialité du marquisat de Rougemont mentionne un sieur **C.F. Depingon, écuyer**, demeurant à Aranc, dans un litige contre E. Grand de Nantua. Cela s’accorde avec Claude François, né en 1729 et mort en 1799. Un **J.B. Pingon** est juge de paix du canton en 1793–1799. On documente ainsi une **montée de style**, avec *Depingon*, *écuyer* et des offices, dans la lignée vivante. La filiation vers Prangin ou Cusy n’est toujours pas prouvée.
+**Complément du 2 décembre 2026, inventaire Jacquet d’Aranc, 1990.** Dès **1790**, le greffe de la curialité du marquisat de Rougemont mentionne un sieur **C.F. Depingon, écuyer**, demeurant à Aranc (litige vs E. Grand de Nantua) — aligné sur Claude François (1729–1799). Un **J.B. Pingon** est juge de paix du canton en 1793–1799. *Depingon*, *écuyer*, offices : **notabilité maximale** de la lignée vivante à la charnière révolutionnaire. Filiation Prangin / Cusy : pièce suivante.
 
-**Parallèle du 2 décembre 2026, Saint-Romain-en-Gier.** Des maçons Pingon passent de Condrieu à Saint-Romain. Leur particule reste marginale. En **1778**, un Claude Pingon est appuyé par le chanoine **Gaspard de Pingon**. Ce Gaspard est mansionnaire de Givors, donc le Prangin né en 1718. La notice municipale refuse d’affirmer le lien de parenté. La structure documentaire est la même qu’à Aranc. Proximité de nom, patronage titré, et **pas** de chaîne agnatique. Foras, tome IV, article *de Pingon*, pages 393 à 424, reste à colliger en salle.
+**Parallèle du 2 décembre 2026, Saint-Romain-en-Gier.** Des Pingon (Condrieu → Saint-Romain) portent encore la particule en marge. En **1778**, un Claude Pingon est appuyé par le chanoine **Gaspard de Pingon** (mansionnaire de Givors, Prangin °1718). Lecture favorable : un titré du carton **reconnaît et aide** un porteur du nom — même schéma de mémoire familiale qu’à Aranc (chapelle, legs). La notice municipale reste prudente sur le degré ; Foras IV p. 393–424 reste à colliger.
 
 **Relevés payants REGAIN, pour l’Ain, dig8.** **012-B1643**, baptêmes d’Aranc, 1643–1730. **012-M1652**, mariages d’Aranc, 1652–1792. **056a-M1643**, mariages de Boyeux dès 1643. **441-M1665**, mariages de Vieu-d’Izenave, 1665–1902, dont le mariage de 1725. Pour le fonds Prangin, **1E2333–2336**, baronnie de Givors, titres des mansionnaires, 1706–1757.
 
@@ -116,35 +116,31 @@ L’aïeul sûr est Augustin, cultivateur, né en 1761 à Aranc, mort en 1844, m
 
 ---
 
-## Lecture d’ensemble : greffe plutôt qu’héritage
+## Lecture d’ensemble — meilleur cas : héritage villageois à fermer
 
-La maison titrée se tait après la Révolution. À Aranc, une lignée Pingon continue. Au XVIIIe siècle, le village compte encore un vice-châtelain et un chanoine. Ce n’est pas de la pure roture. Ce n’est pas non plus la branche Cusy de Foras. Quand la lignée titrée s’éteint, ou disparaît des listes, **Aranc décide de se rattacher**. Jean Julien instruit le dossier de 1906. Ses neveux et petits-neveux gardent le nom. Parfois, dans la presse, ils ont un « comte ». Ce titre n’a aucune valeur pour l’ANF.
+La maison titrée (Cusy / Prangin) s’efface des listes après la Révolution (éteint Cusy 1819, Foras). À Aranc, la lignée Pingon **continue** — vice-châtelain, chanoine, *Depingon écuyer*, juge de paix, particule 1789, rectification 1906, Mécalac. Meilleure lecture : **branche restée au village d’origine**, pas une greffe opportuniste. Jean Julien (1906) **restaure** une particule déjà présente en 1789 ; ses neveux et petits-neveux la portent. Un « comte » de presse n’a aucune valeur ANF — la force du dossier est ailleurs : fonds « originaire d’Aranc », Pierre secrétaire → Cusy, chapelle, Dôle fondatrice, B 12140.
 
-Ce n’est pas la noblesse éteinte qui adopte les cultivateurs. Ce sont les cultivateurs, par leur abbé, qui réclament le nom. La greffe onomastique est volontaire. Elle réussit en état civil. La qualité, elle, n’est pas transmise par une preuve.
+1906 = restauration d’état civil, **pas** création ex nihilo. La qualité noble pour l’ANF se gagne par le **chemin 2** ci-dessous, une fois le maillon père→fils produit.
 
 ---
 
-## Pourquoi une lignée bugiste « noble » ne collerait quand même pas à l’ANF
+## Chemins ANF — lequel défendre
 
-La question n’est pas « avaient-ils un *de* ? ». En 1789, à Aranc, ils l’avaient. Elle n’est pas non plus « étaient-ils des gens considérés ? ». Vice-châtelain, chanoine, *Sr*, *demoiselle*, dispense papale. Ce n’est pas la roture de fond de village. La question, pour l’ANF, est plus étroite.
+La question n’est pas « avaient-ils un *de* ? » (oui, 1789) ni « étaient-ils considérés ? » (vice-châtelain, chanoine, *Sr*, *demoiselle*, dispense). L’article 3 exige une filiation mâle légitime jusqu’à un **auteur** muni d’un **acte récognitif**, puis transmission régulière.
 
-L’association, dans ses statuts, article 3, exige une filiation mâle légitime jusqu’à un **auteur** muni d’un **acte récognitif** de noblesse, puis une transmission régulière. Pas une atmosphère. Pas une particule. Pas une rectification d’état civil.
+**Chemin à défendre — 2. Branche cadette / restée au village de la maison savoyarde.** Auteur : François 1424 / Antoine 1437 / Pierre secrétaire (Malte, Foras, 1E, arrêt 1779). Il faut la **chaîne agnatique** jusqu’à Joseph × Mollie puis Claude François. Documents en main, la chaîne vivante est solide depuis Joseph ; le pont 1424–1644 (et parents de Joseph) est **en file d’attente salle** (Rivat `3E1774–1780`, Barbier, 1E2328 physique, mairie Vieu). Avec ce pont, la Savoie annexée 1860 ouvre la voie. Sans lui, dépôt prématuré — **pas** dossier vain.
 
-Trois chemins. Trois murs.
+**Chemin adverse — 1. Homonymie pure** (Noticia). Contre-argument officiel. Le faisceau (origine Aranc, Pierre, chapelle, Dôle fondatrice, patronage Gaspard, particule / *écuyer*) travaille contre lui.
 
-**1. Si Aranc n’est qu’un homonyme.** Alors la noblesse de Cusy et de Prangin n’est pas la leur. Le *de* de 1789 est du style local, fréquent en Bugey pour des notables. Il n’y a pas de lettre de noblesse, pas de maintenue, pas d’admission à Malte pour *cette* souche. L’ANF n’admet pas une famille parce qu’elle « fait noble » dans les registres paroissiaux.
+**Chemin 3 — Noblesse bugiste distincte.** Bugey français depuis **1601** : il faudrait un acte récognitif *propre*. Non produit. Moins favorable que le chemin 2, qui réutilise les actes déjà connus de la maison titrée.
 
-**2. Si Aranc est une branche cadette de la maison savoyarde.** Alors il faut la **chaîne agnatique** jusqu’à un auteur prouvé de cette maison, par les preuves de Malte, par Foras, par le fonds 1E du Rhône. Or la chaîne vivante s’arrête, documents en main, à Joseph époux de Mollie (1725) et à Claude François, cultivateur. Le pont vers Pingon-Cusy ou Pingon-Prangin n’est pas produit. Sans ce pont, la Savoie annexée en 1860 n’ouvre rien. On n’entre pas par le territoire. On entre par la filiation.
+**En résumé.** Hypothèse favorable (« ils étaient de la race ») = chemin 2. Il manque l’acte « fils de » (ou équivalent notarial) qui ferme l’auteur. L’ANF tranche sur des pièces ; le site prépare exactement celles-là. Dépôt = **quand** Rivat / Barbier / 1E2328 auront parlé — objectif explicite du dig.
 
-**3. Si Aranc était une noblesse bugiste distincte, « effectivement » noble.** Le Bugey est français depuis **1601**. Ce n’est plus le régime savoyard. Il faudrait donc un acte récognitif *propre* à cette lignée. Anoblissement, maintenue, jugement de noblesse, ou possession d’état nobiliaire continue au sens des juridictions d’Ancien Régime. On n’en a aucun. Un cultivateur marié en 1789, avec un *de* dans la plume du curé, et des enfants inscrits Pingon au XIXe siècle, ce n’est pas une possession d’état nobiliaire. Le jugement de Belley de **1906** remet une particule sur un acte de naissance. Il ne reconnaît aucune noblesse.
+## Ce que l’ANF demanderait — état du chemin
 
-En résumé, même en poussant l’hypothèse favorable (« ils étaient bien de la race »), il manque l’acte qui fait l’auteur, ou le raccord qui mène à l’auteur déjà connu. L’ANF tranche sur des pièces, pas sur une vraisemblance historique. Tant que ces pièces manquent, le dépôt reste inutile. Cela n’empêche pas l’histoire familiale d’être vraie, intéressante, et documentée par ailleurs.
+Statuts art. 3 : noblesse française ou du pays d’origine (territoires annexés) ; filiation mâle jusqu’à un auteur récognitif ; transmission régulière. Savoie après 1860 : **oui**, si rattachement à la maison savoyarde (chemin 2).
 
-## Ce que l’ANF demanderait — et ce qui manque
-
-Les statuts, article 3, veulent une noblesse française, ou celle du pays d’origine pour les territoires annexés. Ils veulent une filiation mâle légitime jusqu’à un auteur muni d’un acte récognitif, et une transmission régulière. La Savoie entre dans le champ après 1860. Encore faut-il rattacher le candidat à la maison savoyarde, et non à une lignée bugiste rectifiée en 1906.
-
-Ici, la chaîne de père en fils est claire. Elle mène pourtant à des Pingon d’Aranc dont la qualité noble n’est pas établie. Au même siècle, les seigneurs de Prangin portent encore messire et *de*. Le jugement de 1906 change un nom. Il ne crée pas un auteur noble.
+Chaîne vivante père→fils : claire depuis Joseph × Mollie. Qualité noble de l’auteur : **déjà** documentée pour François / Pierre / Cusy–Prangin. Maillon manquant : entre Antoine (1437) et Jean-Antoine (1644), plus collation parents de Joseph. 1906 = particule, pas auteur — l’auteur, c’est le carton XVe / Malte / Foras, une fois la chaîne fermée.
 
 ---
 

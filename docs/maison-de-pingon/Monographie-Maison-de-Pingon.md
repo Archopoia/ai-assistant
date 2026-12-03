@@ -132,4 +132,4 @@ Les **de Pingon** sont une famille savoyarde de notaires, devenus seigneurs de P
 
 ## Suite ANF
 
-Pour l’éventuelle adhésion à l’Association d’entraide de la noblesse française, voir [`Dossier-ANF-Pingon.md`](./Dossier-ANF-Pingon.md). On y trouve l’état des listes, les critères pour les pays annexés, l’inventaire des actes, et les lacunes. La filiation mâle contemporaine, notamment, n’est pas établie.
+Pour l’adhésion éventuelle à l’ANF, voir [`Dossier-ANF-Pingon.md`](./Dossier-ANF-Pingon.md) : chemin à défendre (branche restée à Aranc → auteur François / Pierre), inventaire des actes, pièces en salle. La filiation vivante est claire ; le maillon 1424–1644 est la prochaine collation.
