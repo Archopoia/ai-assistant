@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 2 déc. 2026, 15 h 32 (Europe/Paris).
+Mise à jour : 3 déc. 2026, ~11 h (Europe/Paris).
 
 ## Colligés (notes dans ce dossier)
 
@@ -29,6 +29,7 @@ Mise à jour : 2 déc. 2026, 15 h 32 (Europe/Paris).
 | Castin noblesse bugiste 1986 | *Le Bugey* n°73 ; AD73 PER634-22 | [`castin-noblesse-bugiste-note.md`](castin-noblesse-bugiste-note.md) |
 | Blason Pingon | Commons / Armorial de France | [`armorial-blason-pingon-note.md`](armorial-blason-pingon-note.md) · `../blason-pingon.png` |
 | AD 13, Gorse, 2 déc. 2026 | [archives13.fr](https://www.archives13.fr/) | [`ad13-gorse-2026-12-02.md`](ad13-gorse-2026-12-02.md). B 1356–1361 sans Pingon. Mayol 1439 : cote 300 E non relevée. L’arrêt de 1779 n’est pas à Aix |
+| Dig online agnatique 3 déc. 2026 | AD Rhône mails + Peter Lang TOC + OCR 1779 | [`dig-agnatique-online-2026-12-03.md`](dig-agnatique-online-2026-12-03.md). Pont non fermé. 1E2328 salle OK. Pas de preuves Malte Antoine. Pierre Lang : section « Descendance postérieure » |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
@@ -36,5 +37,6 @@ PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · bla
 
 | Item | Statut |
 |------|--------|
-| Chapitre Pierre °1952, Peter Lang 2026 | Paywall, DOI [10.3726/b22895](https://www.peterlang.com/document/1561425) |
-| `Pingon - Colloque.pdf` (Gmail Sent 31 VIII 2022) | À uploader (le téléchargement Gmail ne répond pas) |
+| Chapitre Pierre °1952, Peter Lang 2026 | Paywall, DOI [10.3726/b22895](https://www.peterlang.com/document/1561425). TOC publique : « Descendance postérieure » |
+| `Pingon - Colloque.pdf` (Gmail Sent 31 VIII 2022) | Pièce jointe confirmée (117 Ko). Pas d’API download ; absent de Drive sous ce nom |
+| Firecrawl / Context.dev | Crédits 0 ce cycle — Firecrawl refresh ~14h51 Europe/Paris ; Context refill 13 déc. |

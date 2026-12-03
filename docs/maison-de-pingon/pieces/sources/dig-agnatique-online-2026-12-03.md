@@ -1,0 +1,63 @@
+# Dig agnatique en ligne — 3 déc. 2026 (Europe/Paris)
+
+Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Aranc (1424) → Jean-Antoine Pigoz (1644). **Aucun email sortant.** Automatisation : timer horaire `pingon-agnatic-dig` + one-shot Firecrawl resume.
+
+## Verdict de ce cycle
+
+**Pont non prouvé.** Aucun acte de père à fils nouveau entre 1424 et 1644. Les sources en ligne confirment l’état du 2 décembre. Les leviers qui pourraient encore fermer le trou sont **hors ligne** (salle AD Ain / AD Rhône / AD Jura / Turin / Foras papier / Peter Lang paywall).
+
+## Crédits outils
+
+| Outil | État |
+|-------|------|
+| Firecrawl | Crédits épuisés — refresh ~13h51 UTC (14h51 Europe/Paris) |
+| Context.dev | 0 crédit — refill annoncé 13 déc. 2026 |
+| Curl / WebFetch / Gmail lecture / Drive | Utilisés |
+
+## Trouvés / confirmés
+
+### AD Rhône — réponses Emmanuelle Giry (27 XI 2026, Gmail INBOX)
+
+- **1E2328, 1E2339, 1E2377** communicables **en salle**. Pas d’outil inventaire supplémentaire hors site.
+- Malte **48H96/9** (François Hyacinthe Marie de Pingon) numérisé : [ark lgc4jb7s3fmx](https://archives.rhone.fr/ark:/28729/lgc4jb7s3fmx).
+- **Pas de dossier de preuves pour Antoine de Pingon** (1548) dans les inventaires Malte consultés par le service.
+- Quartier Pingon dans l’arbre d’**Hyacinthe de Chivron de Vilette** : [ark 9tbq7zjn3wm4](https://archives.rhone.fr/ark:/28729/9tbq7zjn3wm4). Utile pour la maison titrée, **pas** pour les Pigoz.
+
+### Arrêt 1779 (OCR IA, re-téléchargé)
+
+Confirme : Antoine fils de François × Lyobard 1437 ; Michel chapelain 1457 non dit fils d’Antoine ; branche François **« subsiste encore à Dôle »**. Aucun Pigoz / Boyeux / Benoît.
+
+### Inventaire PDF 1E2328 (re-extrait pypdf)
+
+Identique à la note déjà colligée. La « généalogie … Dôle … fondatrice de la chapelle d’Aranc » reste une **pièce physique** dans le carton.
+
+### Peter Lang DOI 10.3726/b22895 — table des matières (HTML public)
+
+Chapitre d’ouverture de **Pierre de Pingon** :
+
+- *Emmanuel-Philibert de Pingon : Généalogie familiale et carrière professionnelle*
+- sous-sections : **Fin de vie et descendance** → **Descendance directe : ses enfants** → **Descendance postérieure**
+
+C’est la cible littéraire n°1 pour un claim de ligne après Emmanuel-Philibert. **Texte derrière paywall.** Le PDF colloque `Pingon - Colloque.pdf` (117 Ko) est en pièce jointe Gmail Sent 31 VIII 2022 ; **pas d’API download** ici ; absent de Drive sous ce nom.
+
+### REGAIN liste globale (confirmée)
+
+Priorités inchangées : `012-B1643`, `012-M1652`, `056a-M1643`, `441-M1665`.
+
+### Bloqués ce cycle
+
+- Geneanet (`gw.geneanet.org`) : Cloudflare challenge
+- Gallica / AD Ain viewer : 403 / Cloudflare
+- Foras t. IV : pas de PDF libre sur IA/OpenLibrary
+- Devos Revue savoisienne : pas de hit IA utile
+- Images Malte ark : viewer HTML, pas de JPEG brut sans session
+
+## Ce que l’online ne peut pas faire
+
+Fermer 1424→1644. Les minutes Rivat `3 E 1774/1775`, la généalogie Dôle du carton 1E2328, l’arbre annexé Turin 1779, Foras IV papier, et le chapitre Pierre restent les seuls candidats sérieux.
+
+## Suite automatisée
+
+1. Au refresh Firecrawl : scrape Geneanet + Foras + viewer AD Ain.
+2. Timer horaire : retester sources libres, colliger, commit.
+3. Jamais d’email sortant (drafts AD Ain du 1er déc. laissés intacts).
