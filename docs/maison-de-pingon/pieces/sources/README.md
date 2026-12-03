@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~13 h 30 (Europe/Paris).
+Mise à jour : 3 déc. 2026, ~17 h (Europe/Paris).
 
 ## Colligés (notes dans ce dossier)
 
@@ -35,6 +35,7 @@ Mise à jour : 3 déc. 2026, ~13 h 30 (Europe/Paris).
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 | Abbé Pingon testament 1767 | AD 21 `B 12140` | [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md). Legs école à Arrens-en-Bugey (= Aranc) |
 | Thèse connective Bugey | Foras + arrêt + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Cusy ← Pierre ← Aranc ; Pingone/Aix = greffe |
+| Dig pro-maison 3 déc. 2026 | Blasonario + Saint-Cyr + EWIRANDA | [`dig-pro-maison-2026-12-03.md`](dig-pro-maison-2026-12-03.md). Pingone = Cusy/Prangin ; mansionnaire 1753–1790 |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 

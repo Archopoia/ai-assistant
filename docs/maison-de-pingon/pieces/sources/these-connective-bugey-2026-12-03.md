@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 (Europe/Paris).
 
-Le site assemble **tous** les indices positifs qui convergent, y compris contre la lecture « homonyme non noble » de Noticia. Un acte père→fils 1424–1644 manque encore ; le faisceau ci-dessous est l’argument à tester en salle.
+Site **pro-maison**, faits sourcés. Lecture privilégiée : une seule maison bugiste, Aranc à la racine. On assemble **tous** les indices positifs, y compris contre Noticia « homonyme non noble ». Le maillon père→fils 1424–1644 est la prochaine pièce en salle ; le faisceau ci-dessous est déjà l’argument le plus fort disponible.
 
 ## 1. Origine de Cusy = Bugey, pas Aix / Pignone
 
