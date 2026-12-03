@@ -34,7 +34,7 @@ Pas de filiation nouvelle. Confirmé / précisé :
 
 - Note non signée : « titres qui regardent la maison de Pingon, **dont les originaux sont aux archives de la Chambre des comptes de Turin** » — levier salle / ASTo en plus du carton lyonnais.
 - Vente Benoît / Salagnye / Baratonière : toujours **sans année** dans l’analyse.
-- **Baratonière** : aucune occurrence OSM/BAN dans le bbox Bugey/Aranc ce cycle (homonymes ailleurs : Maine-et-Loire, Var…). Cadastre / terrier Aranc en salle.
+- **Baratonière** : candidat soft **Batonnière** (Champdor / Brénod) — voir [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md).
 
 ## 4. Négatifs utiles (ce cycle)
 
@@ -51,6 +51,6 @@ Priorité salle inchangée + précisions :
 
 1. **1E2328** — dater vente Salagnat ; lire généalogie Dôle ; note Turin.
 2. Rivat `3 E 1774–1775` ; Barbier `3 E 42141`.
-3. Cadastre / terrier Aranc : **Baratonière**.
+3. Cadastre / terrier Aranc (+ Champdor / Brénod) : **Baratonière** / **Batonnière**.
 4. ASTo / Chambre des comptes Turin — originaux listés dans la note 1E2328.
 5. Photo / visite (privée) château / hameau Pingon à La Motte-Servolex — corroboration visuelle Malte.

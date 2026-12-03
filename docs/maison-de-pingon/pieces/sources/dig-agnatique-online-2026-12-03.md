@@ -60,7 +60,7 @@ Priorités inchangées : `012-B1643`, `012-M1652`, `056a-M1643`, `441-M1665`.
 
 ## Ce que l’online ne peut pas faire
 
-Fermer 1424→1644. Les minutes Rivat `3 E 1774/1775`, la généalogie Dôle du carton 1E2328, l’arbre annexé Turin 1779, Foras IV papier, et le chapitre Pierre restent les seuls candidats sérieux.
+Fermer 1424→1644. Les minutes Rivat `3 E 1774/1775`, la généalogie Dôle du carton 1E2328, l’arbre annexé Turin 1779, et Foras IV papier restent les seuls candidats sérieux.
 
 ## Suite automatisée
 

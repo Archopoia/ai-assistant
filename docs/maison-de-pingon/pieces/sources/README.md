@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~16h55 (Europe/Paris) — souche Aix Equessery/Germi + Blasonario Appendices6.
+Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — Baratonière ≈ Batonnière (soft).
 
 ## Colligés (notes dans ce dossier)
 
@@ -46,6 +46,7 @@ Mise à jour : 3 déc. 2026, ~16h55 (Europe/Paris) — souche Aix Equessery/Germ
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
 | Contre-dossier Pignone | Malte / Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
 | Salagnye = Salagnat + Apingon 1798 | WP / aranc.info + 1E2328 | [`dig-salagnat-benoit-2026-12-03.md`](dig-salagnat-benoit-2026-12-03.md) |
+| Baratonière ≈ Batonnière (soft) | ZNIEFF Brénod + ferme Champdor-Corcelles | [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md) · Archive `#baratoniere-batonniere` |
 | Toponyme Pingon (La Motte-Servolex) + sceau Gaspard 1768 | OSM / WP / Sigilla 10 G 672 | [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md) |
 | Étymologie Pingon / Pigono + burgonde → FP | Geneanet *pinjon* ; Haubrichs ; Hartmann 2022 ; dossier maison | [`etymologie-pingon-burgonde-2026-12-03.md`](etymologie-pingon-burgonde-2026-12-03.md) |
 | Toponyme Pingon · Pigonnet · Mollard · Arpingon · Begnins | Suter ; OSM ; CIQ Aix ; Montluel ; Pionneins | [`dig-toponyme-pingon-parallele-2026-12-03.md`](dig-toponyme-pingon-parallele-2026-12-03.md) · récit [`chapitres.html#toponymie`](../../chapitres.html#toponymie) · Archive [`?view=pieces#toponymie`](../../recherche.html?view=pieces#toponymie) |
