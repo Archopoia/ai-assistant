@@ -6,7 +6,7 @@
 |----|------|---------|
 | `pierre-1952` | Fils de Pierre-Joseph | Chercheur indépendant (généalogie / histoire familiale). Pas de détail de colloque / mail sur la fiche. |
 | `jean-1952` | Fils de Pierre-Joseph | Ligue savoisienne (déjà documenté). Enfants : `laureline`, `hugues`. |
-| `laureline` | Fille de Jean (premier mariage) | Carte minimale — aucun hit web public utile. |
+| `laureline` | Fille de Jean | Carte minimale — aucun hit web public utile. |
 | `hugues` | Fils de Jean | Discording Tales / OnceLost / BIOCRACY 2025 ; ° 17 III 1996 (Inforegister EE). |
 
 ## Non ajouté (consigne : seulement si trouvé en ligne)

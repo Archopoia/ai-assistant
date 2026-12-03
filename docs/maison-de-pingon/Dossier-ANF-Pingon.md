@@ -56,7 +56,7 @@ Pierre-Joseph Pingon naît à Lyon le 11 juin 1922. Il meurt à Veyrier-du-Lac l
 
 **Pierre (né en 1952)** est chercheur indépendant (généalogie / histoire familiale).
 
-**Hugues William Brenthone de Pingon**, fils de Jean, est lead game designer (OnceLost / *The Wayward Realms*) et créateur de *The Discording Tales* ; master *BIOCRACY* (Linköping, 2025). **Laureline de Pingon** est fille de Jean (premier mariage).
+**Hugues William Brenthone de Pingon**, fils de Jean, est lead game designer (OnceLost / *The Wayward Realms*) et créateur de *The Discording Tales* ; master *BIOCRACY* (Linköping, 2025). **Laureline de Pingon** est fille de Jean.
 
 **L’arrêt de Turin du 19 janvier 1779** (Internet Archive, VEAE082423, colligé) dit ceci. François d’Aranc est l’oncle de Pierre, le secrétaire. Une postérité titrée « **subsiste encore à Dôle** » — **cadette documentée**, sœur de Prangin / Lyon (aînée par Jean). Le **29 janvier 1457**, Pierre donne à **Michel de Pingon, chapelain d’Aranc** : la chapellenie est déjà au village au XVe siècle, en accord avec 1E2328 (« fondatrice de la chapelle d’Aranc »). Les Pingon du village au XVIIe s’inscrivent dans le **même dossier villageois** ; le père→fils formalisé reste à produire. Notes : `pieces/sources/arret-1779-extraits.md`.
 

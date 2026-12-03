@@ -22,7 +22,7 @@ Objectif : tout ce qui est dit **ailleurs** sur des porteurs du nom (morts / viv
 - **jean-1952** — fondateur Ligue savoisienne (1995 / réactivation 2025), *Savoie française*, INA 1996 ; **≠** confusion avec Pierre °1952 (généalogiste).
 - **pierre-1952** — chercheur indépendant (généalogie / histoire familiale).
 - **jean-1952** — Ligue savoisienne ; père de Laureline et Hugues.
-- **laureline** — fille de Jean (premier mariage).
+- **laureline** — fille de Jean.
 - **hugues** — Lead GD OnceLost / Discording Tales ; master BIOCRACY 2025 ; fils de Jean.
 - **maisons** — Maison Pingon Annecy (tourisme / Archi-Wiki / Lake Annecy Story : Antoine-François, clouterie 1637) ; baronie Cusy ; seigneuries Prangin / Sallenôves / Feuillasse.
 - **Aranc XXe–XXIe** — maires Marius / Édouard ; pompiers Denis & Dominique (*Le Progrès* 2015–2019) — cartes provisoires sans parents.
