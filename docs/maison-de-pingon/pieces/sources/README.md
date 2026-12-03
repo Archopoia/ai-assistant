@@ -41,6 +41,7 @@ Mise à jour : 3 déc. 2026, ~17 h (Europe/Paris).
 | Accueil pré-fold (archive) | 2 déc. 2026 | [`archive-accueil-pre-fold-2026-12-02.html`](archive-accueil-pre-fold-2026-12-02.html) — snapshot, pas la voix du site |
 | Dig pro-maison 3 déc. 2026 | Blasonario + Saint-Cyr + EWIRANDA | [`dig-pro-maison-2026-12-03.md`](dig-pro-maison-2026-12-03.md). Pingone = Cusy/Prangin ; mansionnaire 1753–1790 |
 | Antiquité Filiberto restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes — branche `savoy-tradition` dans `family.json` |
+| Dossiers membres | wikis / portraits / Mécalac / presse | [`dig-membres-dossiers-2026-12-03.md`](dig-membres-dossiers-2026-12-03.md) · media `../media/members/` · PDF `members/` |
 | BnF Cabinet des titres | manuscrits@bnf.fr 23 XI 2026 | [`bnf-cabinet-titres-pingon.md`](bnf-cabinet-titres-pingon.md). PO 2284 · DB 525 Pingon/Pingone · DB 524 Pignone |
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
 | Contre-dossier Pignone | Malte / Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
