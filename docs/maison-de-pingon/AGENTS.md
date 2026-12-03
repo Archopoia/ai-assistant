@@ -10,8 +10,8 @@ Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (
 2. **Pro–de Pingon.** While remaining truthful about what is sourced vs tradition vs piste, **read every convergence in the family’s favor.** Critiques (Mareschal, Noticia, “homonyme”) are adversaries to document and beat — not the site’s voice.
 3. **Two writings, both kept.** Malte / La Motte / Aranc / Foras (terrain) **and** Guichenon 27-23 / Filiberto / arrêt 1779 antiquity (Henry, Bermond, Guillaume, Aix 1566). Do not erase Aix tradition as “mere graft.”
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux — tree canvas shows **all** by default; Personnes lists all.
-5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + `preuves.html` tabs + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`.
-6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`.
+5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html?view=pieces` tabs) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)
+6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive (Journal + Pièces si visuel) + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`. Nav label is **Archive** only (Preuves / Recherche merged).
 7. **No outgoing email** unless the human explicitly asks.
 8. **Geneanet = pistes**, never sole proof — but keep and display every useful tree capture.
 9. **Git:** feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push, PR → merge `main` so GitHub Pages updates.
@@ -33,16 +33,16 @@ Cross-links, wherever the structure allows:
 
 - `personnes.html#<id>` and `arbre.html#<id>` for a person
 - `monographie.html#<anchor>` for a section of the récit
-- `preuves.html#<tab>` for a gallery tab
+- `recherche.html?view=pieces#<tab>` for a gallery tab (legacy `preuves.html#<tab>` still redirects)
 
 Do not claim a biological link the act does not state. Soft claims stay soft; unverified claims are named in the PR, not hardened into facts.
 
 ## What stays a list / apparatus
 
-- `recherche.html`: inventory, numbered method, reading-room queue, dated log — keep scannable. Stories may be prose; cotes stay findable. **Never collapse Archive UX** (search, chips, `data-cat`, TOC).
+- `recherche.html` (**Archive**): mode Journal = inventory, numbered method, reading-room queue, dated log — keep scannable. Mode Pièces = gallery tabs. Stories may be prose; cotes stay findable. **Never collapse Archive UX** (search, chips, `data-cat`, TOC, Pièces/Journal modes).
 - `pieces/sources/*.md`: working extracts. Keep quotations and cotes.
 - `data/family.json` → `dateAudit.*`: record conflicts; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Current corpus is **112+** people (not 86).
-- Notes list in `preuves.html` and the source table in `pieces/sources/README.md`.
+- Notes list in Archive · Pièces (`?view=pieces#notes`) and the source table in `pieces/sources/README.md`.
 
 ## Key entry points
 
@@ -51,8 +51,9 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 | `monographie.html` | Récit (tabs Savoie / Aranc). Anchors: `#antiquite`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#anf`, … |
 | `arbre.html` | Canvas pan/zoom, all lines |
 | `personnes.html` | Annuaire ↔ `arbre.html#id`. Right-hand fiche (`#people-detail`) sticks under the header while the roster scrolls — do not put `overflow: hidden` back on `.people-app` (pins the fiche to the list). |
-| `preuves.html` | Gallery — `panels` must include every tab (`geneanet`, `methode`, `armoiries`, …) |
-| `recherche.html` | **Archive** searchable (dig journal + Pignone + esthétique + OCR) |
+| `recherche.html` | **Archive** unifiée — Journal + Pièces (`?view=pieces`; tabs `geneanet`, `methode`, `armoiries`, …) |
+| `archive.html` | Alias → `recherche.html` |
+| `preuves.html` | Redirect → `recherche.html?view=pieces` |
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
 | `branches.html` | Branch map (all ensembles) |
 | `data/family.json` | Source of truth for people |

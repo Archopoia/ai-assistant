@@ -190,7 +190,7 @@
         <div class="btn-row">
           <a class="btn" href="arbre.html#${escapeHtml(p.id)}">Voir dans l’arbre</a>
           <a class="btn btn-ghost" href="monographie.html">Récit</a>
-          <a class="btn btn-ghost" href="preuves.html">Preuves</a>
+          <a class="btn btn-ghost" href="recherche.html?view=pieces">Archive · Pièces</a>
         </div>
       </article>
     `;

@@ -49,7 +49,7 @@ Mise à jour : 3 déc. 2026, ~14 h (Europe/Paris) — merge esthétique + récit
 | Dig 1566 + Nostredame | Arrêt OCR + Google Books | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md) · crops [`nostredame-1614/`](nostredame-1614/) · OCR [`extraits/`](extraits/) |
 | Esthétique / héraldique 3 déc. 2026 | Armorial, Lochieu, Dupra, médaille, Pignone, Mécalac | [`esthetique-heraldique-2026-12-03.md`](esthetique-heraldique-2026-12-03.md) · `../aesthetics/` |
 
-PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
+PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` — exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
 ## Encore bloqués
 
