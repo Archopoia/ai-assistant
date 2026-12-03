@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~11 h (Europe/Paris).
+Mise à jour : 3 déc. 2026, ~12 h (Europe/Paris).
 
 ## Colligés (notes dans ce dossier)
 
@@ -30,6 +30,7 @@ Mise à jour : 3 déc. 2026, ~11 h (Europe/Paris).
 | Blason Pingon | Commons / Armorial de France | [`armorial-blason-pingon-note.md`](armorial-blason-pingon-note.md) · `../blason-pingon.png` |
 | AD 13, Gorse, 2 déc. 2026 | [archives13.fr](https://www.archives13.fr/) | [`ad13-gorse-2026-12-02.md`](ad13-gorse-2026-12-02.md). B 1356–1361 sans Pingon. Mayol 1439 : cote 300 E non relevée. L’arrêt de 1779 n’est pas à Aix |
 | Dig online agnatique 3 déc. 2026 | AD Rhône mails + Peter Lang TOC + OCR 1779 | [`dig-agnatique-online-2026-12-03.md`](dig-agnatique-online-2026-12-03.md). Pont non fermé. 1E2328 salle OK. Pas de preuves Malte Antoine. Pierre Lang : section « Descendance postérieure » |
+| Geneanet Aranc 3 déc. 2026 | lucile1950 / faust3 / dubreuil + Ain Bugey | [`geneanet-aranc-2026-12-03.md`](geneanet-aranc-2026-12-03.md) · captures `../geneanet/` |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
