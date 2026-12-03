@@ -1495,7 +1495,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Il est le fils de Pierre-Joseph.",
+      "summary": "Fils de Pierre-Joseph ; père de Hugues.",
       "tags": [
         "vivante"
       ],
@@ -1503,7 +1503,9 @@
         "pierre-joseph"
       ],
       "spouses": [],
-      "children": []
+      "children": [
+        "hugues"
+      ]
     },
     {
       "id": "pierre-1952",
@@ -1516,11 +1518,13 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Chercheur indépendant (généalogie / histoire familiale)",
-      "summary": "Fils de Pierre-Joseph ; oncle de Hugues.",
+      "summary": "Fils de Pierre-Joseph (° janvier 1952). Chercheur indépendant (généalogie / histoire familiale). Communication au colloque Trinity College Dublin Emmanuel-Philibert de Pingon (16 IX 2022, Zoom) : « Emmanuel Philibert de Pingon : généalogie familiale et carrière professionnelle » — il y remplace Hugues. Chapitre homonyme dans le volume Peter Lang 2026, Emmanuel-Philibert de Pingon (1525–1582) et son temps (éd. Alexandra Corey).",
       "tags": [
         "vivante",
         "auteur",
-        "généalogie familiale"
+        "généalogie familiale",
+        "TCD 2022",
+        "Peter Lang 2026"
       ],
       "parents": [
         "pierre-joseph"
@@ -1528,9 +1532,34 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "pieces/sources/README.md"
+        {
+          "label": "TCD French Department Research Newsletter 2022–23 — Mr Pierre de Pingon, Independent Researcher (16 IX 2022)",
+          "url": "https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf",
+          "kind": "news"
+        },
+        {
+          "label": "Peter Lang — Emmanuel-Philibert de Pingon (1525–1582) et son temps (2026), chapitre Pierre de Pingon",
+          "url": "https://www.peterlang.com/document/1561425",
+          "kind": "book"
+        },
+        {
+          "label": "PDF local TCD newsletter",
+          "url": "pieces/pdfs/tcd-newsletter-2022.pdf",
+          "kind": "archive"
+        }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Peter Lang — chapitre Pierre de Pingon (2026)",
+          "url": "https://www.peterlang.com/document/1561425",
+          "kind": "book"
+        },
+        {
+          "label": "TCD French newsletter 2022–23 (programme colloque)",
+          "url": "https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf",
+          "kind": "news"
+        }
+      ]
     },
     {
       "id": "jean-1952",
@@ -1594,6 +1623,73 @@
           "label": "INA / Mediaclip — La ligue Savoisienne (29 III 1996)",
           "url": "https://mediaclip.ina.fr/fr/grc9603308287-la-ligue-savoisienne.html",
           "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "hugues",
+      "given": "Hugues William Brenthone",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Suisse",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Lead game designer ; directeur créatif (The Discording Tales)",
+      "summary": "Fils de Claude ; neveu de Pierre °1952 et de Jean °1952. Porteur vivant du nom « de Pingon ». Lead game designer chez OnceLost Games (The Wayward Realms) ; créateur et directeur créatif de The Discording Tales (univers ethno-science-fantasy : TTRPG + Action RPG). Master 2025 (Linköping) : BIOCRACY — A Nietzschean Alignment. Fondateur de WorkHub (recrutement gamifié).",
+      "tags": [
+        "vivante",
+        "auteur",
+        "jeu"
+      ],
+      "parents": [
+        "claude-pj"
+      ],
+      "spouses": [],
+      "children": [],
+      "links": [
+        {
+          "label": "The Discording Tales",
+          "url": "https://www.thediscordingtales.com/",
+          "kind": "news"
+        },
+        {
+          "label": "Portfolio Archopoia",
+          "url": "https://archopoia.github.io/Hugues.W.B.dePingon/",
+          "kind": "news"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/hugues-ii-w-b-de-pingon",
+          "kind": "news"
+        },
+        {
+          "label": "Uppsatser — BIOCRACY (master 2025)",
+          "url": "https://www.uppsatser.se/om/Hugues+de+Pingon/",
+          "kind": "wiki"
+        },
+        {
+          "label": "WorkHub",
+          "url": "https://archopoia.github.io/WorkHub/",
+          "kind": "news"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Discording Tales — équipe (créateur / creative director / lead GD)",
+          "url": "https://www.thediscordingtales.com/",
+          "kind": "news"
+        },
+        {
+          "label": "LinkedIn — Hugues William Brenthone de Pingon",
+          "url": "https://linkedin.com/in/hugues-ii-w-b-de-pingon",
+          "kind": "news"
+        },
+        {
+          "label": "Linköping — BIOCRACY master thesis listing (2025)",
+          "url": "https://www.uppsatser.se/om/Hugues+de+Pingon/",
+          "kind": "wiki"
         }
       ]
     },

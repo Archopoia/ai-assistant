@@ -54,7 +54,9 @@ Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles*
 
 Pierre-Joseph Pingon naît à Lyon le 11 juin 1922. Il meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur et industriel, il est derrière les grues Pingon, derrière Transcâble, et il fonde **Mécalac**. Il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
 
-**Pierre (né en 1952)** est l’oncle de Hugues. Chercheur indépendant (généalogie / histoire familiale).
+**Pierre (né en 1952)** est chercheur indépendant (généalogie / histoire familiale) : communication au colloque TCD du 16 IX 2022 (il y remplace Hugues) et chapitre Peter Lang 2026 sur Emmanuel-Philibert (*généalogie familiale et carrière professionnelle*).
+
+**Hugues William Brenthone de Pingon**, fils de Claude, est lead game designer (OnceLost / *The Wayward Realms*) et créateur de *The Discording Tales* ; master *BIOCRACY* (Linköping, 2025).
 
 **L’arrêt de Turin du 19 janvier 1779** (Internet Archive, VEAE082423, colligé) dit ceci. François d’Aranc est l’oncle de Pierre, le secrétaire. Une postérité titrée « **subsiste encore à Dôle** » — **cadette documentée**, sœur de Prangin / Lyon (aînée par Jean). Le **29 janvier 1457**, Pierre donne à **Michel de Pingon, chapelain d’Aranc** : la chapellenie est déjà au village au XVe siècle, en accord avec 1E2328 (« fondatrice de la chapelle d’Aranc »). Les Pingon du village au XVIIe s’inscrivent dans le **même dossier villageois** ; le père→fils formalisé reste à produire. Notes : `pieces/sources/arret-1779-extraits.md`.
 

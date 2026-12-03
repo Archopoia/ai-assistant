@@ -20,7 +20,8 @@ Objectif : tout ce qui est dit **ailleurs** sur des porteurs du nom (morts / viv
 - **gaspard-chanoine-lyon** — Olivier reliures, 1E2329/2331/2377, Saint-Romain-en-Gier 1778, maison canoniale Lyon (OpenEdition Alpara).
 - **pierre-joseph** — grutiers.net, kran-info PDF, Transcâble / France Neige / Mécalac (WP + BASIAS).
 - **jean-1952** — fondateur Ligue savoisienne (1995 / réactivation 2025), *Savoie française*, INA 1996 ; **≠** confusion avec Pierre °1952 (généalogiste).
-- **pierre-1952** — chercheur indépendant ; oncle de Hugues.
+- **pierre-1952** — chercheur indépendant ; colloque TCD 16 IX 2022 + chapitre Peter Lang 2026 (*généalogie familiale et carrière professionnelle*).
+- **hugues** — Lead GD OnceLost / Discording Tales ; master BIOCRACY 2025 ; fils de Claude.
 - **maisons** — Maison Pingon Annecy (tourisme / Archi-Wiki / Lake Annecy Story : Antoine-François, clouterie 1637) ; baronie Cusy ; seigneuries Prangin / Sallenôves / Feuillasse.
 - **Aranc XXe–XXIe** — maires Marius / Édouard ; pompiers Denis & Dominique (*Le Progrès* 2015–2019) — cartes provisoires sans parents.
 
