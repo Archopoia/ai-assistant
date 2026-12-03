@@ -121,3 +121,7 @@ Les vues 12 à 21 et 25–26 ont été lues de moins près. Une seconde passe pe
 **Joseph Marie et Pierre.** Non vus. La requête affirme que Joseph Marie, né le 3 avril 1787, et Pierre, mort en 1854 à Bourg, ont été inscrits « de Pingon ». Le baptême de 1787 est dans le même lot que le mariage, sur une vue antérieure à 108. Le décès de 1854 est à l’état civil de Bourg-en-Bresse. Aucun des deux n’a été ouvert.
 
 **Jugement de 1906.** On a la requête, pas le jugement. Le second feuillet s’arrête sur l’ordonnance du président, Belley, 9 mai 1906 : communication au procureur de la République, Me Caffier nommé juge-rapporteur. Suit l’amorce « Le Tribunal : Vu la requête qui précède et les faits qui y sont énoncés. » Le dispositif, l’accord et les pièces jointes ne sont pas sur ces deux feuillets. Ils sont à demander au greffe civil de Belley, sous-série **3 U** des Archives de l’Ain. Aucune notice en ligne de cette affaire n’a été trouvée.
+
+### Addendum 3 déc. 2026 ~14h — Salagnye = Salagnat
+
+Le pré « de Salagnye » de la vente à Benoît fils de Claude (1E2328) est le hameau **Salagnat** (Aranc ; Siliniaco 1492, Saligniaco 1538). Note : [`dig-salagnat-benoit-2026-12-03.md`](dig-salagnat-benoit-2026-12-03.md). Continuité territoriale Aranc ; année de l’acte toujours en salle.
