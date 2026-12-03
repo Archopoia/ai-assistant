@@ -12,7 +12,8 @@ Dig FranceArchives / IA / Sofa Ain / AD Rhône. **Aucun email.** Geneanet trees 
 |--------|-------------|---------------|
 | AD Rhône titres | [1E2328 FranceArchives](https://francearchives.gouv.fr/fr/facomponent/3d3236931e6ff2a00289904e3d5afe949d2c9d05) · [ark](https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg) | François 1424 → Antoine ; Benoît fils de Claude (sans année) ; généalogie Dôle fondatrice ; rien Pigoz |
 | AD Côte-d’Or inv. B t.IV (IA) | `B 9627` Saint-Germain 1409–13 | Seigneurie La Vallée : Rougemont, Corlier, **Arant**, Izenave |
-| Idem t.IV | `B 9811`, `B 9816`, `B 9833–9834` | Saint-Rambert : four d’Arans, peste à Arant, vallée de Rougemont |
+| Idem t.IV | `B 9811`, `B 9816`, `B 9833–9834` | Saint-Rambert : four d’Arans, peste à Arant, vallée de Rougemont — **aucun Pingon** dans le sommaire |
+| AD Côte-d’Or Parlement | **`B 12140`** Tome LXV fol. 13 | Homologation testament **1767** abbé Pingon → maison d’école aux habitants d’**Arrens-en-Bugey**. Note : [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md) |
 | Idem t.III | `B 8235–8239` Lompnès | Rôles de feux 1435–1451 — **pas** la châtellenie d’Aranc |
 | Idem t.III | `B 8968–8972` Poncin 1457 | Humbert Pingon secrétaire / fermier Luyrieux — Bugey, pas Aranc |
 | AD Ain notaires | `3 E 42141` Barbier Benoît | Minutes Aranc / Châtillon-de-Cornelle / Cerdon, **1583–1589** (salle) |

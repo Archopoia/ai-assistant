@@ -14,6 +14,13 @@ Geneanet traité comme **piste seulement**. Guides / forums colligés (GeneFede,
 
 FranceArchives + inventaire IA série B Côte-d’Or. **Aranc = Saint-Germain / Saint-Rambert / Rougemont** (`B 9627`, `B 9811–9834`), pas Lompnès. Barbier `3 E 42141` 1583–1589. Visite Neuville : Sofa Ain `24.1 CAT`, pas de PDF. Aucun mâle Pingon 1437–1644 nouveau. Note : [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md).
 
+### Cycle B 12140 / Saint-Rambert OCR (~15h Europe/Paris)
+
+- **B 12140** : homologation testament 1767 abbé Pingon → école à Arrens-en-Bugey. Note : [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md).
+- Sommaires Saint-Rambert `B 9811–9834` : Arans/Arant, **pas de Pingon** nommé (OCR inventaire).
+- Poncin `B 8984` (1490) : « Étienne Pinjon » — lecture douteuse, hors Aranc.
+- Gmail : rien de nouveau sur le pont (Gorse AD13 déjà colligé). Pas d’email sortant.
+
 ## Crédits outils
 
 | Outil | État |
