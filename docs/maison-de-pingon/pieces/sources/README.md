@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~17 h (Europe/Paris).
+Mise à jour : 3 déc. 2026, ~13 h 05 (Europe/Paris).
 
 ## Colligés (notes dans ce dossier)
 
@@ -45,6 +45,7 @@ Mise à jour : 3 déc. 2026, ~17 h (Europe/Paris).
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
 | Contre-dossier Pignone | Malte / Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
 | Dig 1566 + Nostredame | Arrêt OCR + Google Books | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md) · crops [`nostredame-1614/`](nostredame-1614/) · OCR [`extraits/`](extraits/) |
+| Dossiers membres (wikis / portraits / maisons / entreprises / presse) | Commons Dupra + Sindon ; WP/Treccani Filiberto ; Mécalac/Transcâble ; Ligue savoisienne ; Le Progrès Aranc | [`dig-membres-dossiers-2026-12-03.md`](dig-membres-dossiers-2026-12-03.md) · médias [`../media/members/`](../media/members/) · PDF [`members/`](members/) · cartes `data/family.json` |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` — exposés dans **`preuves.html`**. Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 

@@ -10,6 +10,7 @@ This folder is the **pro–de Pingon** family website. Future agents must treat 
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux — tree canvas shows **all** by default; Personnes lists all.
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + `preuves.html` tabs + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`.
 6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`.
+6bis. **People cards** (`data/family.json`): when a source mentions a member (wiki, portrait, press, house, company, PDF), add it on **their card** — `sources` (string or `{label,url,kind}`), `media`, `links`, `possessions`, `companies`. The tree drawer (`assets/tree.js`) renders them. Archive media under `pieces/media/` or `pieces/sources/`.
 7. **No outgoing email** unless the human explicitly asks.
 8. **Geneanet = pistes**, never sole proof — but keep and display every useful tree capture.
 9. **Git:** feature branch `cursor/<name>-e4c8`, commit, push, PR → merge `main` so GitHub Pages updates.

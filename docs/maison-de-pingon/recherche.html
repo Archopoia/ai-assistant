@@ -42,11 +42,11 @@
       <button type="button" class="btn-ghost archive-clear" id="archive-clear" hidden>Effacer</button>
     </form>
     <div class="chip-group archive-filters" role="group" aria-label="Filtrer par catégorie">
-    <button type="button" class="chip" data-filter="all" aria-pressed="true">Tout <span class="chip-count">27</span></button>
+    <button type="button" class="chip" data-filter="all" aria-pressed="true">Tout <span class="chip-count">29</span></button>
     <button type="button" class="chip" data-filter="methode" aria-pressed="false">Méthode <span class="chip-count">2</span></button>
-    <button type="button" class="chip" data-filter="famille" aria-pressed="false">Famille / lit. <span class="chip-count">1</span></button>
+    <button type="button" class="chip" data-filter="famille" aria-pressed="false">Famille / lit. <span class="chip-count">2</span></button>
     <button type="button" class="chip" data-filter="vivante" aria-pressed="false">Lignée vivante <span class="chip-count">8</span></button>
-    <button type="button" class="chip" data-filter="agnatique" aria-pressed="false">Pont agnatique <span class="chip-count">3</span></button>
+    <button type="button" class="chip" data-filter="agnatique" aria-pressed="false">Pont agnatique <span class="chip-count">4</span></button>
     <button type="button" class="chip" data-filter="titres" aria-pressed="false">Maison titrée <span class="chip-count">10</span></button>
     <button type="button" class="chip" data-filter="pignone" aria-pressed="false">Pignone ↔ Pingon <span class="chip-count">1</span></button>
     <button type="button" class="chip" data-filter="pistes" aria-pressed="false">Pistes <span class="chip-count">1</span></button>
@@ -54,7 +54,7 @@
     </div>
     <p class="archive-status" id="archive-status" role="status" aria-live="polite"></p>
     <details class="archive-toc">
-      <summary>Sommaire (27 sections)</summary>
+      <summary>Sommaire (29 sections)</summary>
       <nav aria-label="Sommaire de l’archive">
         <ol class="archive-toc-list">
     <li data-cat="methode"><a href="#regle-archives">Règle d’archives (permanente)</a></li>
@@ -84,6 +84,7 @@
     <li data-cat="vivante"><a href="#profondeur-aranc">Profondeur Aranc (Geneanet faust3 + dubreuil + Faure)</a></li>
     <li data-cat="titres"><a href="#gaspard-1e2329">Gaspard — Antoine père, certificat Belley, Blaye (1E2329 / 2331 / 2377)</a></li>
     <li data-cat="pignone"><a href="#pignone-pingon">Archive — Pignone del Carretto ↔ de Ping(on)</a></li>
+    <li data-cat="famille"><a href="#dossiers-membres">Dossiers membres — wikis, portraits, maisons, entreprises, presse</a></li>
     <li data-cat="log"><a href="#log">Log</a></li>
         </ol>
       </nav>
@@ -480,11 +481,55 @@
     <li>Toponyme exact <strong>Campagnola</strong> + actes Giacomo.</li>
   </ol>
 </section>
+<section class="archive-block" data-cat="famille" data-title="Dossiers membres — wikis, portraits, maisons, entreprises, presse" aria-labelledby="dossiers-membres">
+<h2 id="dossiers-membres">Dossiers membres — wikis, portraits, maisons, entreprises, presse</h2>
+<div class="archive-meta"><span class="archive-cat-label">Famille / litt.</span><a class="archive-anchor" href="#dossiers-membres">#dossiers-membres</a></div>
+
+  <p>Dig du 3 déc. 2026 : tout ce qui est dit <strong>ailleurs</strong> sur des porteurs du nom (morts / vivants) est versé dans les cartes <code>data/family.json</code> (champs <code>media</code>, <code>links</code>, <code>possessions</code>, <code>companies</code>, sources riches) et rendu dans le tiroir de <a href="arbre.html">l’arbre</a>. Note : <a href="pieces/sources/dig-membres-dossiers-2026-12-03.md">dig-membres-dossiers-2026-12-03.md</a>.</p>
+
+  <h3>Portraits &amp; livres</h3>
+  <div class="gallery">
+    <figure class="proof"><a href="pieces/media/members/dupra-gaspard-pingon.jpg" target="_blank" rel="noopener"><img src="pieces/media/members/dupra-gaspard-pingon.jpg" alt="Portrait Dupra Gaspard de Pingon" loading="lazy" /></a><figcaption><strong>Dupra 1774</strong> — Aimé-Vincent-Gaspard / Gaspard de Pingon de Prangin · <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Gaspard_de_Pingon_de_Prangin_(by_Giuseppe_Dupra).png">Commons</a> · carte <code>aime-vincent</code></figcaption></figure>
+    <figure class="proof"><a href="pieces/media/members/sindon-evangelica-1581.jpg" target="_blank" rel="noopener"><img src="pieces/media/members/sindon-evangelica-1581.jpg" alt="Sindon evangelica 1581" loading="lazy" /></a><figcaption><strong>Sindon evangelica</strong> 1581 (page de titre) · Filiberto · <a href="https://colenda.library.upenn.edu/catalog/81431-p37d2qq3m">Penn Colenda</a> · carte <code>emmanuel-philibert</code></figcaption></figure>
+  </div>
+  <ul>
+    <li><strong>Emmanuel-Philibert / Filiberto</strong> — <a href="https://it.wikipedia.org/wiki/Filiberto_Pingone">WP IT</a> · <a href="https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/">Treccani DBI Merlotti 2015</a> · *Augusta Taurinorum* 1577 · *Sindon evangelica* 1581 · roman Gramegna *Monsù Pingon*.</li>
+    <li><strong>Aimé-Vincent-Gaspard</strong> — portrait Dupra ; Devos *Revue savoisienne* <a href="https://sabaudia.bibli.fr/index.php?id=10450&amp;lvl=bulletin_display">1994 / 1995</a> ; fonds AD Rhône 1E2328–2397.</li>
+  </ul>
+
+  <h3>Maisons &amp; possessions</h3>
+  <div class="gallery">
+    <figure class="proof"><a href="pieces/media/members/maison-pingon-annecy-1.jpg" target="_blank" rel="noopener"><img src="pieces/media/members/maison-pingon-annecy-1.jpg" alt="Maison Pingon Annecy" loading="lazy" /></a><figcaption><strong>Maison Pingon</strong>, Annecy · <a href="https://www.tourisme-annecy.net/maison-pingon.html">tourisme</a> · <a href="https://www.archi-wiki.org/Adresse:Maison_Pingon_%28Annecy%29">Archi-Wiki</a> · carte <code>antoine-francois-annecy-clouterie</code></figcaption></figure>
+    <figure class="proof"><a href="pieces/media/members/casa-del-pingone.jpg" target="_blank" rel="noopener"><img src="pieces/media/members/casa-del-pingone.jpg" alt="Casa del Pingone Turin" loading="lazy" /></a><figcaption><strong>Casa del Pingone</strong>, Turin · Commons · carte <code>emmanuel-philibert</code></figcaption></figure>
+  </div>
+  <ul>
+    <li><strong>Cusy</strong> — baronie (achat 1560 / fief 1563) : Filiberto → Bérard → Aymé.</li>
+    <li><strong>Prangin / Sallenôves / Feuillasse / La Palière</strong> — Hiacynthe &amp; Aimé-Vincent-Gaspard.</li>
+    <li><strong>Maison canoniale Lyon</strong> — Gaspard chanoine-comte ; travaux 1746–47 (<a href="https://books.openedition.org/alpara/1574">OpenEdition Alpara</a>).</li>
+    <li><strong>Annecy, Maison Pingon</strong> — clouterie d’Antoine-François (~1637) sur le Thiou (<a href="https://lakeannecystory.com/the-story/chapter-six/">Lake Annecy Story</a>). Lien agnatique non fermé → carte collatérale.</li>
+  </ul>
+
+  <h3>Entreprises (Pierre-Joseph)</h3>
+  <ul>
+    <li><strong>Grues Pingon</strong> — <a href="https://www.grutiers.net/les-fabricants-par-pays/pingon/">grutiers.net</a> · PDF <a href="pieces/sources/members/pingon-kran-info-2013.pdf">kran-info Meyer 2013</a> (local) · rachat Manubat 1973.</li>
+    <li><strong>Transcâble / France Neige</strong> — <a href="https://remontees-mecaniques.net/bdd/liste-6-55-transcable.html">remontees-mecaniques.net</a>.</li>
+    <li><strong>Mécalac</strong> — <a href="https://fr.wikipedia.org/wiki/Mecalac">WP</a> · fiche BASIAS <a href="pieces/sources/members/basias-mecalac-rha7400469.pdf">RHA7400469</a> (PDG Pierre de Pingon).</li>
+  </ul>
+
+  <h3>Vivants / presse</h3>
+  <ul>
+    <li><strong>Jean °1952</strong> — fondateur <a href="https://fr.wikipedia.org/wiki/Ligue_savoisienne">Ligue savoisienne</a> (1995 ; réactivation 2025) · <a href="https://www.ligue-savoisienne.com/">site</a> · <a href="https://mediaclip.ina.fr/fr/grc9603308287-la-ligue-savoisienne.html">INA 1996</a> · carte <code>jean-1952</code>.</li>
+    <li><strong>Pierre °1952</strong> — généalogiste / TCD 2022 / Peter Lang 2026 — carte <code>pierre-1952</code>.</li>
+    <li><strong>Denis &amp; Dominique Pingon</strong> (pompiers Aranc) — <em>Le Progrès</em> <a href="https://www.leprogres.fr/ain/2015/02/09/plusieurs-pompiers-ont-ete-mis-a-l-honneur">2015</a>, <a href="https://www.leprogres.fr/ain/2016/05/10/les-sapeurs-pompiers-a-l-honneur">2016</a>, <a href="https://www.leprogres.fr/ain-01-edition-amberieu-et-bas-bugey/2019/05/11/8-mai-1945-trois-decorations-et-medailles-pour-les-pompiers-du-village">2019</a> — cartes provisoires sans parents.</li>
+    <li><strong>Marius / Édouard</strong> — maires d’Aranc (Geneawiki).</li>
+  </ul>
+</section>
 <section class="archive-block" data-cat="log" data-title="Log" aria-labelledby="log">
 <h2 id="log">Log</h2>
 <div class="archive-meta"><span class="archive-cat-label">Journal (log)</span><a class="archive-anchor" href="#log">#log</a></div>
 
   <ul class="timeline">
+    <li><strong>2026-12-03 ~13h05</strong>. <strong>Dossiers membres</strong> : wikis, portraits (Dupra), Sindon 1581, Maison Pingon Annecy, Casa del Pingone, Mécalac/Transcâble/grues, Ligue savoisienne (Jean °1952), pompiers Aranc. Cartes enrichies + médias locaux + tiroir arbre. Note : <a href="pieces/sources/dig-membres-dossiers-2026-12-03.md">dig-membres-dossiers-2026-12-03.md</a> · médias <a href="pieces/media/members/">pieces/media/members/</a>. Rebase sur <code>main</code> après clôture PR #28 / merge #40.</li>
     <li><strong>2026-12-03 ~19h00</strong>. Audit git de tout ce qui avait été aminci : Monographie.md exhaustive restaurée ; <a href="branches.html">Branches</a> page pleine ; captures Geneanet store → <code>pieces/geneanet/</code> ; BnF Cabinet des titres (PO 2284, DB 525/524) ; Antoinette Mayol 1439, Nicolas Mâcon, Claude Saint-Romain, Charlotte Dole, Jeanne Falletans ; <a href="AGENTS.md">AGENTS.md</a> = maximize + pro–de Pingon pour agents futurs. 109 fiches.</li>
     <li><strong>2026-12-03 ~18h40</strong>. Restauration maximale de l’antiquité de maison (Henry 1225, Bermond 1332, Guillaume, Rhodes, contrat Aix 1566) + Malte ascent (Pierre ayeul → Louis Ier → Louis II) + Filiberto détaillé ; branche <em>savoy-tradition</em> ; arbre canvas pan/zoom toutes lignes. Pro-maison.</li>
     <li><strong>2026-12-03 ~17h30</strong>. Onglet <a href="personnes.html">Personnes</a> : annuaire des fiches (charges, faits datés, notices) lié à <code>arbre.html#id</code> et au tiroir de l’arbre.</li>

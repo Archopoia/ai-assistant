@@ -32,7 +32,14 @@
       "Guichenon H 97 pièce 27-23 — Henry Aix 1225, Bermond, Guillaume, contrat Aix 1566",
       "Arrêt 1779 — Bermond 1332 ; Jean 1295 ; Louis & Peyret 1337 ; armes pleines",
       "Blasonario transalpino — Pingone = Cusy/Prangin/Sallenove"
-    ]
+    ],
+    "cardFields": {
+      "sources": "string | {label,url?,kind?}",
+      "media": "[{src,caption,credit?,url?}]",
+      "links": "[{label,url,kind?}]",
+      "possessions": "[{label,place?,note?,url?}]",
+      "companies": "[{label,place?,note?,url?}]"
+    }
   },
   "branches": [
     {
@@ -434,7 +441,19 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "Geneawiki 01012 Aranc"
+        "Geneawiki 01012 Aranc",
+        {
+          "label": "Geneawiki — maires d’Aranc",
+          "url": "https://fr.geneawiki.com/wiki/01012_-_Aranc",
+          "kind": "wiki"
+        }
+      ],
+      "links": [
+        {
+          "label": "Geneawiki Aranc",
+          "url": "https://fr.geneawiki.com/wiki/01012_-_Aranc",
+          "kind": "wiki"
+        }
       ]
     },
     {
@@ -456,7 +475,19 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "Geneawiki 01012 Aranc"
+        "Geneawiki 01012 Aranc",
+        {
+          "label": "Geneawiki — maires d’Aranc",
+          "url": "https://fr.geneawiki.com/wiki/01012_-_Aranc",
+          "kind": "wiki"
+        }
+      ],
+      "links": [
+        {
+          "label": "Geneawiki Aranc",
+          "url": "https://fr.geneawiki.com/wiki/01012_-_Aranc",
+          "kind": "wiki"
+        }
       ]
     },
     {
@@ -487,7 +518,34 @@
         "AD Rhône 1E2328",
         "Wikisource Dict. hist. 1759 Pingon",
         "Geneanet dubreuil",
-        "Man8rove"
+        "Man8rove",
+        {
+          "label": "Devos — La maison Pingon (Revue savoisienne 1995)",
+          "url": "https://sabaudia.bibli.fr/index.php?id=10450&lvl=bulletin_display",
+          "kind": "article"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Comté de Sallenôves",
+          "place": "Sallenôves",
+          "note": "Titre porté par Hiacynthe puis Aimé-Vincent-Gaspard."
+        }
+      ],
+      "links": [
+        {
+          "label": "Wikisource — Grand dictionnaire historique 1759 (Pingon)",
+          "url": "https://fr.wikisource.org/wiki/Le_grand_dictionnaire_historique/%C3%A9d._de_1759/Pingon",
+          "kind": "wiki"
+        }
+      ],
+      "media": [
+        {
+          "src": "pieces/media/members/maison-pingon-annecy-1.jpg",
+          "caption": "Maison Pingon, Annecy (contexte urbain Genevois)",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_1.jpg"
+        }
       ]
     },
     {
@@ -520,7 +578,26 @@
         "AD Rhône 1E2394",
         "AD Rhône 48H inventaire Malte (1762)",
         "Guigue / hospitaliers-saint-jean Feuillets",
-        "Acad. Savoie inventaire Brocard Échelles"
+        "Acad. Savoie inventaire Brocard Échelles",
+        {
+          "label": "Wikisource Dict. hist. 1759 — Pingon",
+          "url": "https://fr.wikisource.org/wiki/Le_grand_dictionnaire_historique/%C3%A9d._de_1759/Pingon",
+          "kind": "wiki"
+        }
+      ],
+      "links": [
+        {
+          "label": "Wikisource 1759",
+          "url": "https://fr.wikisource.org/wiki/Le_grand_dictionnaire_historique/%C3%A9d._de_1759/Pingon",
+          "kind": "wiki"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Commanderie des Feuillets",
+          "place": "Bresse",
+          "note": "Correspondance AD Rhône 1E2394 (1754–1786)."
+        }
       ]
     },
     {
@@ -586,7 +663,32 @@
         "AD Rhône inventaire 1E2329 / 1E2331 / 1E2333–2336 / 1E2377",
         "Wikisource Dict. hist. 1759",
         "saintromainengier.fr / Louis Pingon",
-        "Lombard Déaux 2012 (USHR)"
+        "Lombard Déaux 2012 (USHR)",
+        {
+          "label": "Maison canoniale du comte de Pingon (Lyon) — OpenEdition Alpara",
+          "url": "https://books.openedition.org/alpara/1574",
+          "kind": "article"
+        }
+      ],
+      "links": [
+        {
+          "label": "OpenEdition — remodelage maison Pingon (chapitre Lyon)",
+          "url": "https://books.openedition.org/alpara/1574",
+          "kind": "article"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Maison canoniale (chapitre de Lyon)",
+          "place": "rues Saint-Romain / Archevêché, Lyon",
+          "note": "Travaux 1746–47 ; litiges façade Manécanterie 1767 (AD Rhône 10 G).",
+          "url": "https://books.openedition.org/alpara/1574"
+        },
+        {
+          "label": "Mansionnarie de Givors / baronnie",
+          "place": "Givors",
+          "note": "Titres 1E2333–2336 (1706–1757)."
+        }
       ]
     },
     {
@@ -1278,11 +1380,14 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Ingénieur, industriel (grues, Transcâble, Mécalac)",
-      "summary": "Il est le père de Claude, de Pierre et de Jean. Il fonde les grues Pingon dans les années 1950, puis Mécalac en 1974/75, à Annecy-le-Vieux. Il meurt en 1988. Il ne faut pas le confondre avec son fils Pierre, né en 1952, généalogiste et conférencier à Trinity College Dublin en 2022.",
+      "summary": "Il est le père de Claude, de Pierre et de Jean. Il fonde les grues Pingon dans les années 1950, puis Mécalac en 1974/75, à Annecy-le-Vieux. Il meurt en 1988. Il ne faut pas le confondre avec son fils Pierre, né en 1952, généalogiste et conférencier à Trinity College Dublin en 2022. Bureau d’études Annecy (1949) ; grues Pingon (Tichauer/SCMB Belley ; Manubat 1973) ; France Neige / Transcâble ; Mécalac 1974/75.",
       "tags": [
-        "vivante",
+        "Annecy",
         "Mécalac",
-        "industriel"
+        "Transcâble",
+        "grues",
+        "industriel",
+        "vivante"
       ],
       "parents": [
         "clement"
@@ -1295,7 +1400,95 @@
       ],
       "sources": [
         "Dossier ANF / monographie familiale",
-        "WP Mécalac ; grutiers.net (Pingon / Mécalac)"
+        "WP Mécalac ; grutiers.net (Pingon / Mécalac)",
+        {
+          "label": "grutiers.net — fabricant Pingon",
+          "url": "https://www.grutiers.net/les-fabricants-par-pays/pingon/",
+          "kind": "company"
+        },
+        {
+          "label": "kran-info.ch — PDF histoire Pingon (Meyer 2013/2017)",
+          "url": "https://www.kran-info.ch/hersteller/pingon/pingon.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Archive locale — pingon-kran-info-2013.pdf",
+          "url": "pieces/sources/members/pingon-kran-info-2013.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "remontees-mecaniques.net — Transcâble",
+          "url": "https://remontees-mecaniques.net/bdd/liste-6-55-transcable.html",
+          "kind": "company"
+        },
+        {
+          "label": "Wikipedia FR — Mecalac",
+          "url": "https://fr.wikipedia.org/wiki/Mecalac",
+          "kind": "wiki"
+        },
+        {
+          "label": "BASIAS RHA7400469 — Mécalac / PDG Pierre de Pingon",
+          "url": "https://infosols.developpement-durable.gouv.fr/documents/public/Fiche_BASIAS_d%C3%A9taill%C3%A9e_RHA7400469.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Archive locale — basias-mecalac-rha7400469.pdf",
+          "url": "pieces/sources/members/basias-mecalac-rha7400469.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "grutiers.net — Pingon",
+          "url": "https://www.grutiers.net/les-fabricants-par-pays/pingon/",
+          "kind": "company"
+        },
+        {
+          "label": "PDF kran-info (local)",
+          "url": "pieces/sources/members/pingon-kran-info-2013.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Transcâble",
+          "url": "https://remontees-mecaniques.net/bdd/liste-6-55-transcable.html",
+          "kind": "company"
+        },
+        {
+          "label": "WP Mécalac",
+          "url": "https://fr.wikipedia.org/wiki/Mecalac",
+          "kind": "wiki"
+        },
+        {
+          "label": "BASIAS Mécalac (local)",
+          "url": "pieces/sources/members/basias-mecalac-rha7400469.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "companies": [
+        {
+          "label": "Pingon (grues à tour)",
+          "note": "1949–1973 ; Tichauer / SCMB Belley ; rachat Manubat 1973.",
+          "url": "https://www.grutiers.net/les-fabricants-par-pays/pingon/"
+        },
+        {
+          "label": "France Neige / Transcâble",
+          "note": "Téléskis ; siège Sevrier puis Annecy ; reprise CdF ; faillite ~1976.",
+          "url": "https://remontees-mecaniques.net/bdd/liste-6-55-transcable.html"
+        },
+        {
+          "label": "Mécalac (Mécanique du Lac)",
+          "place": "Annecy-le-Vieux",
+          "note": "Fondée 1974/75 ; terrain 03 I 1975 (BASIAS).",
+          "url": "https://fr.wikipedia.org/wiki/Mecalac"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Usine / siège Mécalac",
+          "place": "2 av. du Pré de Challes, Annecy-le-Vieux",
+          "note": "Fiche BASIAS RHA7400469.",
+          "url": "pieces/sources/members/basias-mecalac-rha7400469.pdf"
+        }
       ]
     },
     {
@@ -1347,7 +1540,29 @@
         "TCD French Dept Research Newsletter 2022–23",
         "Peter Lang DOI 10.3726/b22895 (paywall)",
         "Gmail Corey thread 29–31 VIII 2022 ; attachment Pingon - Colloque.pdf (Sent)",
-        "pieces/sources/README.md"
+        "pieces/sources/README.md",
+        {
+          "label": "TCD French Dept Newsletter 2022–23",
+          "url": "https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Peter Lang — DOI 10.3726/b22895 (paywall)",
+          "url": "https://www.peterlang.com/document/1561425",
+          "kind": "book"
+        }
+      ],
+      "links": [
+        {
+          "label": "TCD newsletter PDF",
+          "url": "https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Peter Lang 2026 (paywall)",
+          "url": "https://www.peterlang.com/document/1561425",
+          "kind": "book"
+        }
       ]
     },
     {
@@ -1360,16 +1575,63 @@
       "place": "Annecy",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "",
-      "summary": "Il est le fils de Pierre-Joseph. Il est un porteur vivant du nom « de Pingon ».",
+      "occupation": "Écrivain / historien ; fondateur de la Ligue savoisienne (1995 ; réactivation 2025)",
+      "summary": "Fils de Pierre-Joseph, frère de Pierre °1952, né à Annecy le 7 janvier 1952. Fondateur de la Ligue savoisienne (1994/1995), mouvement indépendantiste savoisien ; se retire en 2005 après dix ans ; annonce la réactivation en juillet–août 2025. Auteur de « Savoie française — Histoire d’un pays annexé ». Interviews INA (1996). Porteur vivant du nom « de Pingon » — distinct du généalogiste Pierre.",
       "tags": [
+        "Annecy",
+        "Ligue savoisienne",
+        "politique",
         "vivante"
       ],
       "parents": [
         "pierre-joseph"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR — Ligue savoisienne (fondateur Jean de Pingon)",
+          "url": "https://fr.wikipedia.org/wiki/Ligue_savoisienne",
+          "kind": "wiki"
+        },
+        {
+          "label": "Ligue savoisienne — site officiel",
+          "url": "https://www.ligue-savoisienne.com/",
+          "kind": "news"
+        },
+        {
+          "label": "Renaissance Ligue — mai/août 2025",
+          "url": "https://www.ligue-savoisienne.com/elementor-517/",
+          "kind": "news"
+        },
+        {
+          "label": "Miroir Academic — Jean de Pingon (°1952 Annecy)",
+          "url": "https://fr-academic.com/dic.nsf/frwiki/868543",
+          "kind": "wiki"
+        },
+        {
+          "label": "INA / Mediaclip — La ligue Savoisienne (29 III 1996)",
+          "url": "https://mediaclip.ina.fr/fr/grc9603308287-la-ligue-savoisienne.html",
+          "kind": "news"
+        }
+      ],
+      "links": [
+        {
+          "label": "Ligue savoisienne (WP)",
+          "url": "https://fr.wikipedia.org/wiki/Ligue_savoisienne",
+          "kind": "wiki"
+        },
+        {
+          "label": "Site Ligue savoisienne",
+          "url": "https://www.ligue-savoisienne.com/",
+          "kind": "news"
+        },
+        {
+          "label": "INA 1996",
+          "url": "https://mediaclip.ina.fr/fr/grc9603308287-la-ligue-savoisienne.html",
+          "kind": "news"
+        }
+      ]
     },
     {
       "id": "louis-ii",
@@ -1399,6 +1661,27 @@
       "children": [
         "emmanuel-philibert",
         "antoine-malte-1549"
+      ],
+      "sources": [
+        {
+          "label": "Treccani DBI — Louis II, père de Filiberto",
+          "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
+          "kind": "wiki"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Maison forte / lieu dit Pingon",
+          "place": "La Motte, près Chambéry",
+          "note": "Ancrage toponymique « De Pingon » vers 1522."
+        }
+      ],
+      "links": [
+        {
+          "label": "Treccani DBI (Filiberto — père Louis II)",
+          "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
+          "kind": "wiki"
+        }
       ]
     },
     {
@@ -1427,8 +1710,8 @@
       "given": "Emmanuel-Philibert",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1525",
-      "death": "1582",
+      "birth": "1525-01-18",
+      "death": "1582-04-18",
       "place": "Chambéry → Cusy",
       "sex": "M",
       "branch": "savoy",
@@ -1436,15 +1719,17 @@
       "summary": "« Monsù Pingon », Filiberto Pingone (Chambéry 1525 – Turin 1582). Droit à Padoue. Achète Cusy (1560) et le fief (1563) avec Louis. Écrit Sindon evangelica (1581), l’arbor gentilitia des Savoie, Hic vita mea. Porte la généalogie officielle (Aix 1225, Henry, Bermond) que Guichenon recopie (27-23) et que l’arrêt de 1779 et Malte croient encore. Forme italienne Pingone = même maison (Treccani, Blasonario). Gloire intellectuelle et politique de la lignée — à défendre comme mémoire de maison, en parallèle des preuves Malte La Motte 1548–49.",
       "tags": [
         "Cusy",
-        "Malte",
-        "Filiberto",
-        "Pingone",
         "Cusy 1560",
-        "vice-chancelier",
+        "Filiberto",
+        "Malte",
+        "Pingone",
         "Sindon",
-        "tradition Aix",
+        "Treccani",
+        "Turin",
+        "WP",
         "padoue",
-        "Turin"
+        "tradition Aix",
+        "vice-chancelier"
       ],
       "parents": [
         "louis-ii",
@@ -1453,6 +1738,94 @@
       "spouses": [],
       "children": [
         "berard"
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia IT — Filiberto Pingone",
+          "url": "https://it.wikipedia.org/wiki/Filiberto_Pingone",
+          "kind": "wiki"
+        },
+        {
+          "label": "Treccani DBI — Pingone, Filiberto (Merlotti 2015)",
+          "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
+          "kind": "wiki"
+        },
+        {
+          "label": "Sindon evangelica 1581 — Penn Colenda",
+          "url": "https://colenda.library.upenn.edu/catalog/81431-p37d2qq3m",
+          "kind": "book"
+        },
+        {
+          "label": "Sindon evangelica — Columbus Rare Books",
+          "url": "https://www.columbusrarebooks.com/pages/books/909/philibert-de-pingon/sindon-evangelica-accesserunt-hymni-aliquot-insignis-bulla-pontificia",
+          "kind": "book"
+        },
+        {
+          "label": "Biblioteca Reale Torino — notice Sindon",
+          "url": "https://sindone.univoca.org/?portfolio=torino-biblioteca-reale-sindon-evangelica-accesserunt-hymni-aliquot-insignis-bulla-pontifica",
+          "kind": "archive"
+        },
+        {
+          "label": "Commons — Sindon evangelica 1581",
+          "url": "https://commons.wikimedia.org/wiki/File:Pingone_Emanuele_Filiberto._Sindon_Evangelica_Accesserunt_hymni_aliquot,_insignis_bulla_pontificia._Torino,_Eredi_di_Niccol%C3%B2_Bevilaqua,_1581.png",
+          "kind": "portrait"
+        }
+      ],
+      "media": [
+        {
+          "src": "pieces/media/members/sindon-evangelica-1581.jpg",
+          "caption": "Page de titre — Sindon evangelica (Torino, 1581)",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pingone_Emanuele_Filiberto._Sindon_Evangelica_Accesserunt_hymni_aliquot,_insignis_bulla_pontificia._Torino,_Eredi_di_Niccol%C3%B2_Bevilaqua,_1581.png"
+        },
+        {
+          "src": "pieces/media/members/casa-del-pingone.jpg",
+          "caption": "Casa del Pingone, Turin",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Casa_del_Pingone.jpg"
+        },
+        {
+          "src": "pieces/media/members/casa-pingone-1.jpg",
+          "caption": "Casa Pingone (détail 1)",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:CasaPingone1.JPG"
+        },
+        {
+          "src": "pieces/media/members/casa-pingone-2.jpg",
+          "caption": "Casa Pingone (détail 2)",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:CasaPingone2.JPG"
+        }
+      ],
+      "links": [
+        {
+          "label": "Wikipedia IT",
+          "url": "https://it.wikipedia.org/wiki/Filiberto_Pingone",
+          "kind": "wiki"
+        },
+        {
+          "label": "Treccani DBI",
+          "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
+          "kind": "wiki"
+        },
+        {
+          "label": "Sindon 1581 (Penn)",
+          "url": "https://colenda.library.upenn.edu/catalog/81431-p37d2qq3m",
+          "kind": "book"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Baronie de Cusy",
+          "place": "Cusy (Savoie)",
+          "note": "Achat 1560 ; fief 1563 (IA74002481). Aussi Premosello selon WP IT."
+        },
+        {
+          "label": "Casa del Pingone",
+          "place": "Turin",
+          "note": "Maison associée au nom Pingone à Turin (photos Commons).",
+          "url": "https://commons.wikimedia.org/wiki/File:Casa_del_Pingone.jpg"
+        }
       ]
     },
     {
@@ -1476,6 +1849,19 @@
       "spouses": [],
       "children": [
         "ayme"
+      ],
+      "possessions": [
+        {
+          "label": "Baronie de Cusy",
+          "place": "Cusy",
+          "note": "Tombeau à la Quaille ; suite des barons de Cusy."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Inventaire Cusy / monographie familiale",
+          "kind": "archive"
+        }
       ]
     },
     {
@@ -1501,6 +1887,19 @@
       ],
       "children": [
         "jacques-sylvestre-cusy"
+      ],
+      "possessions": [
+        {
+          "label": "Baronie de Cusy",
+          "place": "Cusy",
+          "note": "Inhumé Cusy, chapelle Saint-Georges ; × Suzanne de Montmayeur."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Inventaire Cusy / monographie familiale",
+          "kind": "archive"
+        }
       ]
     },
     {
@@ -1517,13 +1916,15 @@
       "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève. Portrait par Dupra en 1774. Foras date l’extinction de Cusy de 1819. La naissance en 1748 est privilégiée, d’après le titre de Devos en 1994, contre 1753 chez dubreuil. On l’identifie au « Gaspard Vincent de Pingon de Prangin » du dossier d’armes du 19 janvier 1779 (Mola). ABIS : La Palière passe de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994.",
       "tags": [
         "1773",
-        "Prangin",
-        "Lochieu",
+        "Devos 1994",
+        "Dupra",
         "Foras",
-        "extinction 1819",
         "Genève",
         "La Palière",
-        "Devos 1994"
+        "Lochieu",
+        "Prangin",
+        "extinction 1819",
+        "portrait"
       ],
       "parents": [
         "hiacynthe-sallenoves",
@@ -1538,7 +1939,59 @@
         "Devos Revue savoisienne 1994 (tribulations)",
         "Devos Revue savoisienne 1995 (maison Pingon)",
         "contamine-sarzin Sallenove",
-        "ABIS Belley tuilerie La Palière 2014"
+        "ABIS Belley tuilerie La Palière 2014",
+        {
+          "label": "Commons — Portrait Dupra (Gaspard de Pingon de Prangin)",
+          "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Gaspard_de_Pingon_de_Prangin_(by_Giuseppe_Dupra).png",
+          "kind": "portrait"
+        },
+        {
+          "label": "Devos — Tribulations… Aimé-Vincent-Gaspard (Revue savoisienne 1994)",
+          "url": "https://sabaudia.bibli.fr/index.php?id=10450&lvl=bulletin_display",
+          "kind": "article"
+        },
+        {
+          "label": "AD Rhône fonds Pingon de Prangin 1E2328–2397",
+          "kind": "archive"
+        }
+      ],
+      "media": [
+        {
+          "src": "pieces/media/members/dupra-gaspard-pingon.jpg",
+          "caption": "Portrait par Giuseppe Dupra (1774) — Gaspard / Aimé-Vincent de Pingon de Prangin",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Gaspard_de_Pingon_de_Prangin_(by_Giuseppe_Dupra).png"
+        }
+      ],
+      "links": [
+        {
+          "label": "Portrait Dupra (Commons)",
+          "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Gaspard_de_Pingon_de_Prangin_(by_Giuseppe_Dupra).png",
+          "kind": "portrait"
+        },
+        {
+          "label": "Sabaudia — Revue savoisienne (Devos 1994/95)",
+          "url": "https://sabaudia.bibli.fr/index.php?id=10450&lvl=bulletin_display",
+          "kind": "article"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Seigneurie de Prangin",
+          "place": "Lochieu / Bugey",
+          "note": "Titre porté dans l’arrêt d’armes 1779 et le fonds 1E Rhône."
+        },
+        {
+          "label": "Sallenôves / Marlioz / Feuillasse",
+          "place": "Genevois / Gex",
+          "note": "Comté de Sallenôves ; naissance dite à la Feuillasse (Gex)."
+        },
+        {
+          "label": "Tuilerie / domaine La Palière",
+          "place": "Lochieu",
+          "note": "ABIS Belley 2014 — bail 1779, Cottin 1818 autour de l’extinction.",
+          "url": "http://abisbelley.blogspot.com/2014/08/a-propos-de-la-tuilerie-de-la-paliere.html"
+        }
       ]
     },
     {
@@ -1881,7 +2334,19 @@
       "children": [],
       "sources": [
         "e-rara Mémoires",
-        "Martyrologe Goussancourt 1643"
+        "Martyrologe Goussancourt 1643",
+        {
+          "label": "Treccani DBI — frère d’Emmanuel (réception Malte 1548)",
+          "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
+          "kind": "wiki"
+        }
+      ],
+      "links": [
+        {
+          "label": "Treccani (contexte familial)",
+          "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
+          "kind": "wiki"
+        }
       ]
     },
     {
@@ -2989,6 +3454,195 @@
       "parents": [],
       "spouses": [],
       "children": []
+    },
+    {
+      "id": "antoine-francois-annecy-clouterie",
+      "given": "Antoine-François",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Annecy",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Capitaine / sergent d’Annecy ; industriel (clouterie hydraulique, Maison Pingon)",
+      "summary": "Figure du XVIIe siècle liée à la Maison Pingon d’Annecy (21 rue Jean-Jacques Rousseau). D’après le panneau patrimonial et Lake Annecy Story : transforme la maison Suchet en clouterie vers 1637, avec roues sur le Thiou ; litige d’eau avec le couvent Sainte-Catherine ; activité industrielle jusqu’à la fin du XVIIIe. Rattachement agnatique à Cusy/Prangin ou aux Pigoz d’Aranc : non prouvé — carte collatérale.",
+      "tags": [
+        "Annecy",
+        "Maison Pingon",
+        "clouterie",
+        "Thiou",
+        "collateral",
+        "XVIIe"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Tourisme Annecy — Maison Pingon",
+          "url": "https://www.tourisme-annecy.net/maison-pingon.html",
+          "kind": "house"
+        },
+        {
+          "label": "Archi-Wiki — Maison Pingon (Annecy)",
+          "url": "https://www.archi-wiki.org/Adresse:Maison_Pingon_%28Annecy%29",
+          "kind": "house"
+        },
+        {
+          "label": "Lake Annecy Story — ch. 6 (Antoine François Pingon, 1637)",
+          "url": "https://lakeannecystory.com/the-story/chapter-six/",
+          "kind": "article"
+        },
+        {
+          "label": "Commons — Maison Pingon Annecy",
+          "url": "https://commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_1.jpg",
+          "kind": "portrait"
+        }
+      ],
+      "media": [
+        {
+          "src": "pieces/media/members/maison-pingon-annecy-1.jpg",
+          "caption": "Maison Pingon, Annecy — façade",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_1.jpg"
+        },
+        {
+          "src": "pieces/media/members/maison-pingon-annecy-2.jpg",
+          "caption": "Maison Pingon, Annecy — vue 2",
+          "credit": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_2.jpg"
+        }
+      ],
+      "links": [
+        {
+          "label": "Tourisme Annecy",
+          "url": "https://www.tourisme-annecy.net/maison-pingon.html",
+          "kind": "house"
+        },
+        {
+          "label": "Archi-Wiki",
+          "url": "https://www.archi-wiki.org/Adresse:Maison_Pingon_%28Annecy%29",
+          "kind": "house"
+        },
+        {
+          "label": "Lake Annecy Story ch.6",
+          "url": "https://lakeannecystory.com/the-story/chapter-six/",
+          "kind": "article"
+        }
+      ],
+      "possessions": [
+        {
+          "label": "Maison Pingon",
+          "place": "21 rue Jean-Jacques Rousseau / quai de l’Évêché, Annecy",
+          "note": "Reconstruite 1567 (Suchet) ; clouterie XVIIe ; contrefort 1686.",
+          "url": "https://www.tourisme-annecy.net/maison-pingon.html"
+        }
+      ]
+    },
+    {
+      "id": "denis-pingon-aranc",
+      "given": "Denis",
+      "family": "Pingon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Sapeur-pompier volontaire (CPI Aranc)",
+      "summary": "Pompier volontaire d’Aranc cité par Le Progrès : médaille d’or 35 ans (2015) ; prompt secours 2016 ; distinctions 2019. Patronyme Pingon attesté au village au XXIe siècle. Parents / lien avec Marius–Édouard ou la lignée de Pierre-Joseph : non établis dans ce dossier.",
+      "tags": [
+        "vivante",
+        "Aranc",
+        "pompiers",
+        "presse",
+        "homonyme?"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Le Progrès 9 II 2015",
+          "url": "https://www.leprogres.fr/ain/2015/02/09/plusieurs-pompiers-ont-ete-mis-a-l-honneur",
+          "kind": "news"
+        },
+        {
+          "label": "Le Progrès 10 V 2016",
+          "url": "https://www.leprogres.fr/ain/2016/05/10/les-sapeurs-pompiers-a-l-honneur",
+          "kind": "news"
+        },
+        {
+          "label": "Le Progrès 11 V 2019",
+          "url": "https://www.leprogres.fr/ain-01-edition-amberieu-et-bas-bugey/2019/05/11/8-mai-1945-trois-decorations-et-medailles-pour-les-pompiers-du-village",
+          "kind": "news"
+        }
+      ],
+      "links": [
+        {
+          "label": "Le Progrès 9 II 2015",
+          "url": "https://www.leprogres.fr/ain/2015/02/09/plusieurs-pompiers-ont-ete-mis-a-l-honneur",
+          "kind": "news"
+        },
+        {
+          "label": "Le Progrès 10 V 2016",
+          "url": "https://www.leprogres.fr/ain/2016/05/10/les-sapeurs-pompiers-a-l-honneur",
+          "kind": "news"
+        },
+        {
+          "label": "Le Progrès 11 V 2019",
+          "url": "https://www.leprogres.fr/ain-01-edition-amberieu-et-bas-bugey/2019/05/11/8-mai-1945-trois-decorations-et-medailles-pour-les-pompiers-du-village",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "dominique-pingon-aranc",
+      "given": "Dominique",
+      "family": "Pingon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Sapeur-pompier volontaire (CPI Aranc)",
+      "summary": "Pompier volontaire d’Aranc cité par Le Progrès : médaille de vermeil 29 ans (2015) ; médaille d’or (2016). Patronyme Pingon attesté au village au XXIe siècle. Parents / lien avec Marius–Édouard ou la lignée de Pierre-Joseph : non établis dans ce dossier.",
+      "tags": [
+        "vivante",
+        "Aranc",
+        "pompiers",
+        "presse",
+        "homonyme?"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Le Progrès 9 II 2015",
+          "url": "https://www.leprogres.fr/ain/2015/02/09/plusieurs-pompiers-ont-ete-mis-a-l-honneur",
+          "kind": "news"
+        },
+        {
+          "label": "Le Progrès 10 V 2016",
+          "url": "https://www.leprogres.fr/ain/2016/05/10/les-sapeurs-pompiers-a-l-honneur",
+          "kind": "news"
+        }
+      ],
+      "links": [
+        {
+          "label": "Le Progrès 9 II 2015",
+          "url": "https://www.leprogres.fr/ain/2015/02/09/plusieurs-pompiers-ont-ete-mis-a-l-honneur",
+          "kind": "news"
+        },
+        {
+          "label": "Le Progrès 10 V 2016",
+          "url": "https://www.leprogres.fr/ain/2016/05/10/les-sapeurs-pompiers-a-l-honneur",
+          "kind": "news"
+        }
+      ]
     }
   ],
   "focusLine": [
