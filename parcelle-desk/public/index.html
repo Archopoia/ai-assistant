@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parcelle Desk — fiche terrain France</title>
+    <meta
+      name="description"
+      content="Une adresse → parcelle, ventes, zonage, DPE, risques et règles PLU citées."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="top">
+      <p class="brand">Parcelle Desk</p>
+      <p class="tag">Fiche terrain · France · sources publiques</p>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Une adresse.<br />Toute la fiche.</h1>
+        <p class="lede">
+          Cadastre, ventes voisines, zonage, DPE, risques — et le PLU avec pages du
+          PDF officiel si Pluia est branché.
+        </p>
+
+        <form id="lookup-form" class="search" autocomplete="street-address">
+          <label class="sr-only" for="address">Adresse</label>
+          <input
+            id="address"
+            name="address"
+            type="text"
+            placeholder="12 rue de l'Yvette, 91430 Igny"
+            required
+          />
+          <label class="analyze">
+            <input type="checkbox" id="analyze" name="analyze" />
+            Lire le règlement Pluia
+            <span class="hint">(1 dossier si clé configurée)</span>
+          </label>
+          <div class="actions">
+            <button type="submit" class="primary">Interroger</button>
+            <button type="button" class="ghost" id="sample-btn">Voir un exemple</button>
+          </div>
+        </form>
+        <p id="status" class="status" role="status"></p>
+      </section>
+
+      <section id="results" class="results" hidden>
+        <div class="meta-row">
+          <div>
+            <p class="kicker">Adresse</p>
+            <h2 id="r-address">—</h2>
+          </div>
+          <div id="sample-badge" class="badge" hidden>Données d'exemple</div>
+        </div>
+
+        <div class="grid">
+          <article class="block">
+            <h3>Parcelle</h3>
+            <dl id="r-parcel"></dl>
+          </article>
+          <article class="block">
+            <h3>Zonage (GPU)</h3>
+            <dl id="r-zoning"></dl>
+          </article>
+          <article class="block">
+            <h3>DPE</h3>
+            <dl id="r-dpe"></dl>
+          </article>
+          <article class="block">
+            <h3>Risques</h3>
+            <dl id="r-risks"></dl>
+          </article>
+        </div>
+
+        <article class="block wide">
+          <h3>Ventes proches (DVF)</h3>
+          <div id="r-sales" class="table-wrap"></div>
+        </article>
+
+        <article class="block wide plu">
+          <div class="plu-head">
+            <h3>Règles PLU (Pluia)</h3>
+            <p id="r-pluia-note" class="note"></p>
+          </div>
+          <div id="r-rules"></div>
+        </article>
+
+        <article class="block wide tools">
+          <h3>Aller plus loin</h3>
+          <ul id="r-links" class="links"></ul>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Lecture seule · pas un certificat d'urbanisme · confirmez à la mairie avant
+        dépôt. Sources : IGN, DGFiP/DVF, ADEME, Géorisques, Géoportail, Pluia.
+      </p>
+    </footer>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

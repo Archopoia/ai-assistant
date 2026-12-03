@@ -8,10 +8,11 @@ Published at <https://archopoia.github.io/ai-assistant/docs/maison-de-pingon/> (
 
 1. **Maximize information.** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe.
 2. **Pro–de Pingon.** While remaining truthful about what is sourced vs tradition vs piste, **read every convergence in the family’s favor.** Critiques (Mareschal, Noticia, “homonyme”) are adversaries to document and beat — not the site’s voice.
-3. **Two writings, both kept.** Malte / La Motte / Aranc / Foras (terrain) **and** Guichenon 27-23 / Filiberto / arrêt 1779 antiquity (Henry, Bermond, Guillaume, Aix 1566). Do not erase Aix tradition as “mere graft.”
+3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity — treat it as true unless an original contradicts it. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. **Foras** is an adversary / side note only (not the site’s stem). Do not call Aix a “greffe,” “légende,” or “mere memory.”
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux — tree canvas shows **all** by default; Personnes lists all.
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html?view=pieces` tabs) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)
-6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive (Journal + Pièces si visuel) + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`. Nav label is **Archive** only (Preuves / Recherche merged).
+6. **Archive everything in `recherche.html`.** Read **`REGLE-ARCHIVES.md`**: every find (citation, OCR, crop, URL, négatif utile) goes into Archive (Journal + Pièces si visuel) + `pieces/` in the same commit. Keep `data-cat` blocks for `assets/archive-search.js`. Nav label is **Archive** only (Preuves / Recherche merged). **Every gallery figcaption must include a Source: link to the original URL** (not only the local `pieces/` path).
+6b. **Toast « dernières recherches ».** Every dig / smart-merge that lands on `main` **must** rewrite `data/latest-changes.json` in the same commit: new unique `id`, ISO `at` (Europe/Paris offset), short `title`, 1–2 sentence `summary`, and `href` into Archive (or the touched page). The site-wide popup (`assets/site-ux.js`) reads only that file on refresh.
 7. **No outgoing email** unless the human explicitly asks.
 8. **Primary sources first.** Site voice cites AD / BMS / notaires / arrêts / inventaires. **Geneanet (and similar trees) = guidance only**, never essential, never sole proof, never the spine of a récit paragraph. Keep captures in `pieces/geneanet/` as optional apparatus, clearly labeled *piste*. **Do not use « Pigoz » as a lineage name** in site voice — at most a one-line side note that BMS/Geneanet sometimes show graphie/alias `pigoz`/`pingoz` for **Pingon**.
 9. **Git:** feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push, PR → merge `main` so GitHub Pages updates.
@@ -50,7 +51,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 | Path | Role |
 |------|------|
 | `monographie.html` | Récit (tabs Savoie / Aranc). Anchors: `#antiquite`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#anf`, … Do not break the tab maps (`#aranc` opens the Aranc panel). |
-| `chapitres.html` | Récits complémentaires, liés du récit et de la nav : `#aix` (Nostredame, Memorie 1792, 1566, Pigono, Pignone, BnF), `#lieux` (châtellenies, offices, Malte/Feuillets, Gaspard, Givors, Jura), `#village` (praticiens, BMS, REGAIN, XXe), `#armes-lieux`, `#methode`. |
+| `chapitres.html` | Récits complémentaires, liés du récit et de la nav : `#aix` (Nostredame, Memorie 1792, 1566, Pigono, Pignone, BnF), `#toponymie` (Pingon La Motte, Pigonnet/Roi René, Mollard Pingon, `#pinget`, `#archives-lieu` AD13/AD73/Gros, Arpingon, Begnins/*Binningos*, Pionneins, parallèles), `#lieux` (châtellenies, offices, Malte/Feuillets, Gaspard, Givors, Jura), `#village` (praticiens, BMS, REGAIN, XXe), `#armes-lieux`, `#methode`. |
 | `arbre.html` | Canvas pan/zoom, all lines |
 | `personnes.html` | Annuaire ↔ `arbre.html#id`. Right-hand fiche (`#people-detail`) sticks under the header while the roster scrolls — do not put `overflow: hidden` back on `.people-app` (pins the fiche to the list). |
 | `recherche.html` | **Archive** unifiée — Journal + Pièces (`?view=pieces`; tabs `geneanet`, `methode`, `armoiries`, …) |
@@ -59,6 +60,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
 | `branches.html` | Branch map (all ensembles) |
 | `data/family.json` | Source of truth for people |
+| `data/latest-changes.json` | One-entry payload for the bottom-right refresh toast (update on every dig merge) |
 | `Dossier-ANF-Pingon.md` | ANF chemin (best case = branche restée à Aranc) |
 | `Monographie-Maison-de-Pingon.md` | Long-form synthesis (keep exhaustive) |
 | `pieces/aesthetics/` | Heraldic / aesthetic captures |
@@ -69,7 +71,7 @@ Stripped or thinned in past commits and **restored or flagged**:
 
 - Accueil/Branches fold (`1ae8684`) → Branches page restored; Accueil snapshot archived under `pieces/sources/archive-accueil-pre-fold-2026-12-02.html` (old ANF “ne se justifie pas” is **not** site voice)
 - `Monographie-Maison-de-Pingon.md` halved (`aefd6f6`) then restored exhaustive
-- Aix / Filiberto dismissed as “greffe” → reframed as **mémoire d’antiquité conservée**
+- Aix / Filiberto dismissed as “greffe” → then as “mémoire” → **stem aixoise** (arrêt 1779 + Equessery 1332 / Germi 1337) ; Foras = side note only
 - Geneanet captures + OCR dumps → `pieces/geneanet/` + `pieces/sources/geneanet-dumps/`
 - Method OCR texts → `pieces/sources/method-dumps/`
 - BnF Cabinet des titres → `bnf-cabinet-titres-pingon.md` + Ulysse Robert store copy

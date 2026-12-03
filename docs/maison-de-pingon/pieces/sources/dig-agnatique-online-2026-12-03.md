@@ -60,13 +60,14 @@ Priorités inchangées : `012-B1643`, `012-M1652`, `056a-M1643`, `441-M1665`.
 
 ## Ce que l’online ne peut pas faire
 
-Fermer 1424→1644. Les minutes Rivat `3 E 1774/1775`, la généalogie Dôle du carton 1E2328, l’arbre annexé Turin 1779, Foras IV papier, et le chapitre Pierre restent les seuls candidats sérieux.
+Fermer 1424→1644. Les minutes Rivat `3 E 1774/1775`, la généalogie Dôle du carton 1E2328, l’arbre annexé Turin 1779, et Foras IV papier restent les seuls candidats sérieux.
 
 ## Suite automatisée
 
 1. Au refresh Firecrawl : scrape Geneanet + Foras + viewer AD Ain.
 2. Timer **horaire** (3600 s) : retester sources libres, colliger, commit, merge main.
-3. Jamais d’email sortant (drafts AD Ain du 1er déc. laissés intacts).
+3. À **chaque** merge : mettre à jour `data/latest-changes.json` (toast bas-droite au refresh) + entrée de log Archive.
+4. Jamais d’email sortant (drafts AD Ain du 1er déc. laissés intacts).
 
 ### Cycle bilan page (~16h Europe/Paris)
 

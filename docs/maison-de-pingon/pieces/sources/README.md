@@ -1,12 +1,13 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — voix site = Pingon + actes ; Geneanet = guidance ; pigoz = note marginale.
+Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — Pingon + actes (Geneanet guidance) ; Baratonière ≈ Batonnière ; pigoz = note marginale.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
-| Arrêt Turin 19 I 1779 | [IA VEAE082423](https://archive.org/details/VEAE082423) | [`arret-1779-extraits.md`](arret-1779-extraits.md). Aranc mène à Dôle. Michel est chapelain en 1457 |
+| Equessery 1332 + Germi 1337 (carte) | Arrêt 1779 + AD13 30x E / AST | [`ad13-equessery-1332-germi-1337-map.md`](ad13-equessery-1332-germi-1337-map.md) · OCR [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arret-1779-equessery-germi-ocr.txt). Originaux salle |
+| Arrêt Turin 19 I 1779 | [IA VEAE082423](https://archive.org/details/VEAE082423) | [`arret-1779-extraits.md`](arret-1779-extraits.md). Souche Aix + Aranc → Dôle. Michel chapelain 1457 |
 | Perrillat 2018 | [HAL hal-04916109](https://hal.science/hal-04916109/document) | [`perrillat-2018-note.md`](perrillat-2018-note.md) |
 | Cadette Dôle / Étrepigney 1698 | Inventaire AD Rhône 1E2328 + arrêt | [`dole-etrepigney-note.md`](dole-etrepigney-note.md) |
 | Vieu 1725 lacune AD | FranceGenWeb commune | [`vieu-1725-lacune-note.md`](vieu-1725-lacune-note.md) |
@@ -19,9 +20,9 @@ Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — voix site = Pingon + actes 
 | Falletans 1749 | AD Jura `3E/383` | Jeanne épouse Lance. À colliger (voir la note Dôle) |
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md). C.F. Depingon, écuyer. J.B., juge de paix |
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
-| Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Non lu. 1819 contre 1823 |
+| Foras IV *de Pingon* (side note) | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Adversaire / hors ligne. 1819 vs 1823 |
 | Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Fils à Aranc : Antoine (1424), Benoît fils de Claude (sans année). Vue 30 : Joseph pigoz (= graphie Pingon). Pont non fait |
-| Pigoz → Pingon (vérif. + relance) | LOT2471 crops + Geneanet Pingon-only | [`pigoz-graphie-pingon-2026-12-03.md`](pigoz-graphie-pingon-2026-12-03.md) · `extraits/lot2471-graphie/` · `../geneanet/pingon-only-rebridge/`. Pas de famille Pigoz distincte ; pont toujours ouvert ; piste Jean †1532 |
+| Graphie pigoz (note marginale) | LOT2471 crops | [`pigoz-graphie-pingon-2026-12-03.md`](pigoz-graphie-pingon-2026-12-03.md) · `extraits/lot2471-graphie/` · `../geneanet/pingon-only-rebridge/` (guidance). Pas de famille Pigoz ; pont ouvert |
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
 | Baronnie Givors | AD Rhône 1E2333–2336 | [`givors-baronie-1e2333-note.md`](givors-baronie-1e2333-note.md) |
@@ -34,7 +35,7 @@ Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — voix site = Pingon + actes 
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 | Abbé Pingon testament 1767 | AD 21 `B 12140` | [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md). Legs école à Arrens-en-Bugey (= Aranc) |
-| Thèse connective Bugey | Foras + arrêt + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Cusy ← Pierre ← Aranc ; Aix = mémoire 27-23 conservée |
+| Thèse connective Bugey | Arrêt + Equessery/Germi + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Souche Aix ; bras Aranc → Cusy ; Foras = side note |
 | BnF Ulysse Robert (store) | manuscrits@bnf.fr | [`bnf-cabinet-titres-pingon-ulysse-robert.md`](bnf-cabinet-titres-pingon-ulysse-robert.md) |
 | Preuves always-fill | règle agent | [`pingon-preuves-always-fill.md`](pingon-preuves-always-fill.md) |
 | Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) — 37 textes |
@@ -46,10 +47,15 @@ Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — voix site = Pingon + actes 
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
 | Contre-dossier Pignone | Malte / Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
 | Salagnye = Salagnat + Apingon 1798 | WP / aranc.info + 1E2328 | [`dig-salagnat-benoit-2026-12-03.md`](dig-salagnat-benoit-2026-12-03.md) |
+| Baratonière ≈ Batonnière (soft) | ZNIEFF Brénod + ferme Champdor-Corcelles | [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md) · Archive `#baratoniere-batonniere` |
 | Toponyme Pingon (La Motte-Servolex) + sceau Gaspard 1768 | OSM / WP / Sigilla 10 G 672 | [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md) |
+| Étymologie Pingon / Pigono + burgonde → FP | Geneanet *pinjon* ; Haubrichs ; Hartmann 2022 ; dossier maison | [`etymologie-pingon-burgonde-2026-12-03.md`](etymologie-pingon-burgonde-2026-12-03.md) |
+| Toponyme Pingon · Pigonnet · Mollard · Arpingon · Begnins | Suter ; OSM ; CIQ Aix ; Montluel ; Pionneins | [`dig-toponyme-pingon-parallele-2026-12-03.md`](dig-toponyme-pingon-parallele-2026-12-03.md) · récit [`chapitres.html#toponymie`](../../chapitres.html#toponymie) · Archive [`?view=pieces#toponymie`](../../recherche.html?view=pieces#toponymie) |
+| Pinget savoyard · AD13 Pigonnet · AD73 &lt;1480 · Gros | Geneanet ; Fenouillet ; suisse-romande ; WP Mollard | [`dig-pinget-ad13-ad73-gros-2026-12-03.md`](dig-pinget-ad13-ad73-gros-2026-12-03.md) · `#pinget` · `#archives-lieu` |
 | Memorie Pingon 1792 | IA TO0E047504 | [`dig-memorie-pingon-1792-2026-12-03.md`](dig-memorie-pingon-1792-2026-12-03.md) · OCR [`extraits/memorie-pingon-1792-antiquite-ocr.txt`](extraits/memorie-pingon-1792-antiquite-ocr.txt) |
 | Dig 1566 + Nostredame | Arrêt OCR + Google Books | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md) · crops [`nostredame-1614/`](nostredame-1614/) · OCR [`extraits/`](extraits/) |
 | Esthétique / héraldique 3 déc. 2026 | Armorial, Lochieu, Dupra, médaille, Pignone, Mécalac | [`esthetique-heraldique-2026-12-03.md`](esthetique-heraldique-2026-12-03.md) · `../aesthetics/` |
+| Blasonario Appendices6 — Pingon | [blasonariosubalpino.it](https://www.blasonariosubalpino.it/Appendices6.html) | [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) · HTML [`extraits/blasonario-appendices6-pingon.html`](extraits/blasonario-appendices6-pingon.html) · 4 planches `../aesthetics/blasonario-*` |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` — exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 

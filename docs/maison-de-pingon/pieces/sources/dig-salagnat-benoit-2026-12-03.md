@@ -16,7 +16,7 @@ Inventaire AD Rhône **1E2328** (analyse PDF fonds constitués) : vente à *nobl
 
 **Lecture connective.** La vente ancre Benoît × Claude **dans le finage d’Aranc** (pas une seigneurie lointaine). Un Pingon noble fils de Claude achète encore du pré à Salagnat après le plancher 1424 — **continuité territoriale** entre la souche François/Antoine et le village où vivent les Pigoz. Ça **ne date pas** Claude/Benoît et **ne dit pas** le père de Jean-Antoine 1644 ; ça **renforce** le scénario « branche restée au village » à tester en salle (lire l’acte pour l’année + qualités).
 
-« Baratonière » : non identifié en ligne ce cycle (à colliger cadastre / terrier Aranc).
+« Baratonière » : candidat soft **Batonnière** (Champdor-Corcelles / Brénod) — [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md).
 
 ## 2. Maison Givaudan — inscription **Apingon** 1798
 

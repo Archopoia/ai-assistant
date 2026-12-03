@@ -132,4 +132,8 @@ Objection humaine retenue : **Pigoz n’est pas une famille distincte.** Relu `L
 
 ### Addendum 3 déc. 2026 ~15h — toponyme Pingon (La Motte) vivant
 
-Le « château de Pingon, paroisse de La Motte » des preuves Malte 1548–49 correspond encore à un **quartier OSM nommé Pingon** à La Motte-Servolex, avec **Chemin Louis de Pingon** ; maison-forte ~1480 attribuée à Louis Ier. Renforce Aranc/Poncin → La Motte → Cusy. **Ne ferme pas** Pigoz 1644. Note : [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md). Baratonière toujours non localisée en ligne.
+Le « château de Pingon, paroisse de La Motte » des preuves Malte 1548–49 correspond encore à un **quartier OSM nommé Pingon** à La Motte-Servolex, avec **Chemin Louis de Pingon** ; maison-forte ~1480 attribuée à Louis Ier. Renforce Aranc/Poncin → La Motte → Cusy. **Ne ferme pas** Pigoz 1644. Note : [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md).
+
+### Addendum 3 déc. 2026 ~16h — Baratonière ≈ Batonnière (soft)
+
+Candidat plateau : ferme **La Batonnière** (Champdor-Corcelles, ~8 km) + **Marais de la Batonnière** (ZNIEFF Brénod, ~10 km). Graphie inventaire *Baratonière* ↔ *Batonnière* (+ *-ra-*) = **hypothèse soft** ; finage exact en salle. Note : [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md).
