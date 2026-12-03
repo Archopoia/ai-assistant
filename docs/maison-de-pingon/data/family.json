@@ -1516,7 +1516,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Chercheur indépendant (généalogie / histoire familiale)",
-      "summary": "Fils de Pierre-Joseph ; oncle de Hugues.",
+      "summary": "Fils de Pierre-Joseph. Chercheur indépendant (généalogie / histoire familiale).",
       "tags": [
         "vivante",
         "auteur",
@@ -1551,7 +1551,10 @@
         "pierre-joseph"
       ],
       "spouses": [],
-      "children": [],
+      "children": [
+        "laureline",
+        "hugues"
+      ],
       "links": [
         {
           "label": "Ligue savoisienne (WP)",
@@ -1594,6 +1597,96 @@
           "label": "INA / Mediaclip — La ligue Savoisienne (29 III 1996)",
           "url": "https://mediaclip.ina.fr/fr/grc9603308287-la-ligue-savoisienne.html",
           "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "laureline",
+      "given": "Laureline",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Fille de Jean.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "jean-1952"
+      ],
+      "spouses": [],
+      "children": [],
+      "links": [],
+      "sources": []
+    },
+    {
+      "id": "hugues",
+      "given": "Hugues William Brenthone",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1996-03-17",
+      "death": "",
+      "place": "Suisse",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Lead game designer ; directeur créatif (The Discording Tales)",
+      "summary": "Porteur vivant du nom « de Pingon ». Lead game designer chez OnceLost Games (The Wayward Realms) ; créateur et directeur créatif de The Discording Tales (univers ethno-science-fantasy : TTRPG + Action RPG). Master 2025 (Linköping) : BIOCRACY — A Nietzschean Alignment. Fondateur de WorkHub (recrutement gamifié).",
+      "tags": [
+        "vivante",
+        "auteur",
+        "jeu"
+      ],
+      "parents": [
+        "jean-1952"
+      ],
+      "spouses": [],
+      "children": [],
+      "links": [
+        {
+          "label": "The Discording Tales",
+          "url": "https://www.thediscordingtales.com/",
+          "kind": "news"
+        },
+        {
+          "label": "Portfolio Archopoia",
+          "url": "https://archopoia.github.io/Hugues.W.B.dePingon/",
+          "kind": "news"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/hugues-ii-w-b-de-pingon",
+          "kind": "news"
+        },
+        {
+          "label": "Uppsatser — BIOCRACY (master 2025)",
+          "url": "https://www.uppsatser.se/om/Hugues+de+Pingon/",
+          "kind": "wiki"
+        },
+        {
+          "label": "WorkHub",
+          "url": "https://archopoia.github.io/WorkHub/",
+          "kind": "news"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Discording Tales — équipe (créateur / creative director / lead GD)",
+          "url": "https://www.thediscordingtales.com/",
+          "kind": "news"
+        },
+        {
+          "label": "LinkedIn — Hugues William Brenthone de Pingon",
+          "url": "https://linkedin.com/in/hugues-ii-w-b-de-pingon",
+          "kind": "news"
+        },
+        {
+          "label": "Linköping — BIOCRACY master thesis listing (2025)",
+          "url": "https://www.uppsatser.se/om/Hugues+de+Pingon/",
+          "kind": "wiki"
         }
       ]
     },
