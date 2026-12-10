@@ -1,0 +1,24 @@
+/* Additions on top of the Roll20 sheet. They do not restack or resize it. */
+
+@media (prefers-reduced-motion: reduce) {
+  .charsheet *,
+  .charsheet *::before,
+  .charsheet *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.charsheet button:focus-visible,
+.charsheet input:focus-visible,
+.charsheet select:focus-visible,
+.charsheet textarea:focus-visible {
+  outline: 2px solid #1f6f5b;
+  outline-offset: 1px;
+}
+
+/* The second Syn plate sat on the Kin / Him buttons. This parks it in the panel. */
+.charsheet .sheet-TR_1 .sheet-rilie-plate-b {
+  margin-top: -250px !important;
+}
