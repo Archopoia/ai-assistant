@@ -1,0 +1,36 @@
+/* Preview-only. The sheet CSS is the Roll20 sheet.
+   Chrome refuses to paint a layer whose z-index is above 2147483647,
+   so those values are remapped in CSS.css / HTML (order preserved).
+   Do not flatten z-index here: the parchment, glow bars and popouts
+   are a stack, not a flow. */
+
+.charsheet {
+  height: auto !important;
+  min-height: 1600px;
+  overflow: visible;
+}
+
+/* Roll20's dialog sets border-box on sheet controls and hides number spinners. */
+.ui-dialog .charsheet input,
+.ui-dialog .charsheet textarea,
+.ui-dialog .charsheet select,
+.ui-dialog .charsheet button {
+  box-sizing: border-box;
+}
+
+.charsheet input[type="number"]::-webkit-inner-spin-button,
+.charsheet input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.charsheet input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* Roll20 repeating sections are a positioning context. Without that,
+   the language X marks (position:absolute) jump onto the section title. */
+.charsheet fieldset.repeating_skills {
+  position: relative;
+}
