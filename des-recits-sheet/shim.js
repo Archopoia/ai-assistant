@@ -205,7 +205,8 @@
       if (cs.display === "inline") el.style.display = "inline-block";
     }
     el.style.content = "none";
-    el.style.backgroundImage = 'url("' + url + '")';
+    const file = url.split("/").pop();
+    el.style.backgroundImage = 'url("img/' + file + '")';
     el.style.backgroundRepeat = "no-repeat";
     el.style.backgroundSize = "100% 100%";
     el.style.backgroundPosition = "center";

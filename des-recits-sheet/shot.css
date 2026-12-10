@@ -34,3 +34,13 @@
 .charsheet fieldset.repeating_skills {
   position: relative;
 }
+
+/* Roll20 paints content:url() at the image's intrinsic size. Chrome keeps
+   the gradient and drops the image, so the attribute columns stay flat. */
+.charsheet .sheet-AttrTrail::before {
+  content: "" !important;
+  background-image: url("img/xv7GOy4.png") !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  background-position: center top !important;
+}
